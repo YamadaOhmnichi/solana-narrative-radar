@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T07:51:14+00:00",
+ "generated_at": "2026-11-28T20:05:25+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 791.6,
+   "score": 397.1,
    "confidence": "High",
    "evidence": {
-    "github_repos": 49,
-    "github_top_velocity": 735.6,
+    "github_repos": 46,
+    "github_top_velocity": 341.09,
     "headline_hits": 7,
     "sample_headlines": [
      "Formation Securities plans Solana stock trading venue under SEC exemption",
@@ -24,34 +24,34 @@
      "url": "https://github.com/Alessio87221/solana-sniper-bot"
     },
     {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 142.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "ademgokce1/solana-token-swap-tutorial",
-     "stars_per_day": 141.0,
-     "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
-    },
-    {
      "full_name": "burke06/solana-jito-shredstream-mev-arbi-cli-suite",
      "stars_per_day": 138.0,
      "url": "https://github.com/burke06/solana-jito-shredstream-mev-arbi-cli-suite"
     },
     {
-     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 118.0,
-     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
+     "full_name": "ValidatorStack/solana-vigil",
+     "stars_per_day": 9.11,
+     "url": "https://github.com/ValidatorStack/solana-vigil"
+    },
+    {
+     "full_name": "sicknature-x/warlock-v2",
+     "stars_per_day": 5.33,
+     "url": "https://github.com/sicknature-x/warlock-v2"
+    },
+    {
+     "full_name": "h100envy/gem-search",
+     "stars_per_day": 4.37,
+     "url": "https://github.com/h100envy/gem-search"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 639.3,
+   "score": 356.5,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 55,
-    "github_top_velocity": 639.31,
+    "github_repos": 53,
+    "github_top_velocity": 356.53,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -60,18 +60,8 @@
    "member_repos": [
     {
      "full_name": "martins3793/trojan-on-solana-cli-suite",
-     "stars_per_day": 186.0,
+     "stars_per_day": 185.0,
      "url": "https://github.com/martins3793/trojan-on-solana-cli-suite"
-    },
-    {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 142.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "ademgokce1/solana-token-swap-tutorial",
-     "stars_per_day": 141.0,
-     "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
     },
     {
      "full_name": "burke06/solana-jito-shredstream-mev-arbi-cli-suite",
@@ -80,22 +70,32 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 13.38,
+     "stars_per_day": 12.0,
      "url": "https://github.com/setyamickala/airdrop-agent"
+    },
+    {
+     "full_name": "floatdotxyz/float",
+     "stars_per_day": 5.74,
+     "url": "https://github.com/floatdotxyz/float"
+    },
+    {
+     "full_name": "trustless-engineering/only-blocks",
+     "stars_per_day": 4.0,
+     "url": "https://github.com/trustless-engineering/only-blocks"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 488.2,
-   "confidence": "High",
+   "score": 215.1,
+   "confidence": "Medium",
    "evidence": {
-    "github_repos": 18,
-    "github_top_velocity": 471.62,
+    "github_repos": 16,
+    "github_top_velocity": 214.01,
     "headline_hits": 0,
     "sample_headlines": [],
-    "market_avg_7d_pct": 8.31,
-    "sources_confirming": 2
+    "market_avg_7d_pct": 0.54,
+    "sources_confirming": 1
    },
    "member_repos": [
     {
@@ -104,78 +104,120 @@
      "url": "https://github.com/Alessio87221/solana-sniper-bot"
     },
     {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 142.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 118.0,
-     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
-    },
-    {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 13.38,
+     "stars_per_day": 12.0,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "QuantumOrb/QuantOrb",
-     "stars_per_day": 9.31,
+     "stars_per_day": 9.5,
      "url": "https://github.com/QuantumOrb/QuantOrb"
+    },
+    {
+     "full_name": "floatdotxyz/float",
+     "stars_per_day": 5.74,
+     "url": "https://github.com/floatdotxyz/float"
+    },
+    {
+     "full_name": "h100envy/gem-search",
+     "stars_per_day": 4.37,
+     "url": "https://github.com/h100envy/gem-search"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 191.0,
+   "score": 55.3,
    "confidence": "High",
    "evidence": {
-    "github_repos": 19,
-    "github_top_velocity": 167.02,
-    "headline_hits": 3,
+    "github_repos": 18,
+    "github_top_velocity": 23.28,
+    "headline_hits": 4,
     "sample_headlines": [
+     "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
      "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-     "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
-     "BNB Chain details new layer-1 for trading, private finance and AI"
+     "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
    },
    "member_repos": [
     {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 142.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 13.38,
+     "stars_per_day": 12.0,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "teraus111/web3-agent-kit-solana-trading",
-     "stars_per_day": 4.18,
+     "stars_per_day": 4.11,
      "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
     },
     {
      "full_name": "SpaceDataRig/space-data-rig",
-     "stars_per_day": 3.21,
+     "stars_per_day": 3.14,
      "url": "https://github.com/SpaceDataRig/space-data-rig"
     },
     {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 2.0,
+     "stars_per_day": 1.67,
      "url": "https://github.com/GuiBibeau/artex-program"
+    },
+    {
+     "full_name": "askglyph/glyph",
+     "stars_per_day": 1.19,
+     "url": "https://github.com/askglyph/glyph"
+    }
+   ]
+  },
+  {
+   "narrative": "Wallets & UX",
+   "score": 45.6,
+   "confidence": "Medium",
+   "evidence": {
+    "github_repos": 19,
+    "github_top_velocity": 37.56,
+    "headline_hits": 1,
+    "sample_headlines": [
+     "DTCC Plans Solana Expansion as Wallet Rules Limit Access"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 1
+   },
+   "member_repos": [
+    {
+     "full_name": "setyamickala/airdrop-agent",
+     "stars_per_day": 12.0,
+     "url": "https://github.com/setyamickala/airdrop-agent"
+    },
+    {
+     "full_name": "arnabbhowmik07/Ghost",
+     "stars_per_day": 6.78,
+     "url": "https://github.com/arnabbhowmik07/Ghost"
+    },
+    {
+     "full_name": "miloslavatangen/Checker-Mnemonic",
+     "stars_per_day": 6.06,
+     "url": "https://github.com/miloslavatangen/Checker-Mnemonic"
+    },
+    {
+     "full_name": "floatdotxyz/float",
+     "stars_per_day": 5.74,
+     "url": "https://github.com/floatdotxyz/float"
+    },
+    {
+     "full_name": "h100envy/gem-search",
+     "stars_per_day": 4.37,
+     "url": "https://github.com/h100envy/gem-search"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 185.7,
+   "score": 43.3,
    "confidence": "High",
    "evidence": {
-    "github_repos": 9,
-    "github_top_velocity": 145.66,
+    "github_repos": 8,
+    "github_top_velocity": 3.33,
     "headline_hits": 5,
     "sample_headlines": [
      "Crypto investigators flag suspected $106M theft, $786K Solana bot drain",
@@ -187,13 +229,8 @@
    },
    "member_repos": [
     {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 142.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 2.0,
+     "stars_per_day": 1.67,
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
@@ -210,106 +247,26 @@
      "full_name": "startgameauthor/contingency",
      "stars_per_day": 0.18,
      "url": "https://github.com/startgameauthor/contingency"
-    }
-   ]
-  },
-  {
-   "narrative": "Wallets & UX",
-   "score": 47.8,
-   "confidence": "Medium",
-   "evidence": {
-    "github_repos": 19,
-    "github_top_velocity": 39.83,
-    "headline_hits": 1,
-    "sample_headlines": [
-     "DTCC Plans Solana Expansion as Wallet Rules Limit Access"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 1
-   },
-   "member_repos": [
-    {
-     "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 13.38,
-     "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
-     "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 7.38,
-     "url": "https://github.com/arnabbhowmik07/Ghost"
-    },
-    {
-     "full_name": "miloslavatangen/Checker-Mnemonic",
-     "stars_per_day": 6.06,
-     "url": "https://github.com/miloslavatangen/Checker-Mnemonic"
-    },
-    {
-     "full_name": "floatdotxyz/float",
-     "stars_per_day": 5.79,
-     "url": "https://github.com/floatdotxyz/float"
-    },
-    {
-     "full_name": "h100envy/gem-search",
-     "stars_per_day": 4.43,
-     "url": "https://github.com/h100envy/gem-search"
-    }
-   ]
-  },
-  {
-   "narrative": "Payments & Stablecoins",
-   "score": 24.5,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 7,
-    "github_top_velocity": 8.47,
-    "headline_hits": 2,
-    "sample_headlines": [
-     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-     "Zelle picks Solana for ZelleUSD stablecoin and international payments"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 7.38,
-     "url": "https://github.com/arnabbhowmik07/Ghost"
-    },
-    {
-     "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.33,
-     "url": "https://github.com/makedotfun/prize-escrow"
-    },
-    {
-     "full_name": "orrery-node/orrery",
-     "stars_per_day": 0.27,
-     "url": "https://github.com/orrery-node/orrery"
-    },
-    {
-     "full_name": "startgameauthor/contingency",
-     "stars_per_day": 0.18,
-     "url": "https://github.com/startgameauthor/contingency"
-    },
-    {
-     "full_name": "blueshift-gg/solana-pull-program",
-     "stars_per_day": 0.16,
-     "url": "https://github.com/blueshift-gg/solana-pull-program"
+     "full_name": "BadmonLano/meme-sniper",
+     "stars_per_day": 0.14,
+     "url": "https://github.com/BadmonLano/meme-sniper"
     }
    ]
   },
   {
    "narrative": "RWA & Tokenization",
-   "score": 24.4,
+   "score": 32.4,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 4,
-    "github_top_velocity": 0.38,
-    "headline_hits": 3,
+    "github_top_velocity": 0.36,
+    "headline_hits": 4,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-     "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
-     "RWA protocol stUSDT winds down 3 years after $2.3B TVL peak"
+     "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+     "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 1
@@ -317,7 +274,7 @@
    "member_repos": [
     {
      "full_name": "FoundationStoneAlgorithms/TokenWork",
-     "stars_per_day": 0.22,
+     "stars_per_day": 0.2,
      "url": "https://github.com/FoundationStoneAlgorithms/TokenWork"
     },
     {
@@ -338,34 +295,76 @@
    ]
   },
   {
+   "narrative": "Payments & Stablecoins",
+   "score": 31.9,
+   "confidence": "High",
+   "evidence": {
+    "github_repos": 7,
+    "github_top_velocity": 7.89,
+    "headline_hits": 3,
+    "sample_headlines": [
+     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
+     "Zelle picks Solana for ZelleUSD stablecoin and international payments",
+     "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 2
+   },
+   "member_repos": [
+    {
+     "full_name": "arnabbhowmik07/Ghost",
+     "stars_per_day": 6.78,
+     "url": "https://github.com/arnabbhowmik07/Ghost"
+    },
+    {
+     "full_name": "makedotfun/prize-escrow",
+     "stars_per_day": 0.35,
+     "url": "https://github.com/makedotfun/prize-escrow"
+    },
+    {
+     "full_name": "orrery-node/orrery",
+     "stars_per_day": 0.27,
+     "url": "https://github.com/orrery-node/orrery"
+    },
+    {
+     "full_name": "startgameauthor/contingency",
+     "stars_per_day": 0.18,
+     "url": "https://github.com/startgameauthor/contingency"
+    },
+    {
+     "full_name": "blueshift-gg/solana-pull-program",
+     "stars_per_day": 0.16,
+     "url": "https://github.com/blueshift-gg/solana-pull-program"
+    }
+   ]
+  },
+  {
    "narrative": "Consumer & Social",
-   "score": 24.3,
+   "score": 14.7,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 16.29,
-    "headline_hits": 1,
-    "sample_headlines": [
-     "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown"
-    ],
+    "github_top_velocity": 14.69,
+    "headline_hits": 0,
+    "sample_headlines": [],
     "market_avg_7d_pct": null,
     "sources_confirming": 1
    },
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 13.38,
+     "stars_per_day": 12.0,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
-     "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 1.29,
-     "url": "https://github.com/nibblescreative-afk/darkseek"
+     "full_name": "askglyph/glyph",
+     "stars_per_day": 1.19,
+     "url": "https://github.com/askglyph/glyph"
     },
     {
-     "full_name": "askglyph/glyph",
-     "stars_per_day": 1.24,
-     "url": "https://github.com/askglyph/glyph"
+     "full_name": "nibblescreative-afk/darkseek",
+     "stars_per_day": 1.12,
+     "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
      "full_name": "startgameauthor/contingency",
@@ -381,22 +380,20 @@
   },
   {
    "narrative": "DePIN & Physical Infra",
-   "score": 9.1,
+   "score": 1.1,
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 1.1,
-    "headline_hits": 1,
-    "sample_headlines": [
-     "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown"
-    ],
+    "github_top_velocity": 1.06,
+    "headline_hits": 0,
+    "sample_headlines": [],
     "market_avg_7d_pct": null,
     "sources_confirming": 0
    },
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 1.1,
+     "stars_per_day": 1.06,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

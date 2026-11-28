@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+  "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot",
+  "description": "Community-built Solana Pump.fun and Raydium sniper with Jito bundles, 0-block execution, anti-rug fi",
+  "stars": 213,
+  "created": "2026-11-26T23:56:36Z",
+  "language": "HTML",
+  "stars_per_day": 213.0,
+  "age_days": 1,
+  "topics": [
+   "algorithmic-trading-quantitative",
+   "api-client",
+   "crypto-ai-2026",
+   "crypto-ai-agent",
+   "crypto-ai-desk",
+   "crypto-trade-automator",
+   "crypto-trading-bot-2026",
+   "crypto-trading-bot-latest"
+  ],
+  "flag": "velocity-anomaly"
+ },
+ {
+  "full_name": "ademgokce1/solana-token-swap-tutorial",
+  "url": "https://github.com/ademgokce1/solana-token-swap-tutorial",
+  "description": "Solana Token Swap Tutorial: Jupiter V6, Jito bundles, ALTs, dynamic fees",
+  "stars": 212,
+  "created": "2026-11-26T23:56:06Z",
+  "language": "HTML",
+  "stars_per_day": 212.0,
+  "age_days": 1,
+  "topics": [
+   "astralane",
+   "async-rust",
+   "axiom-client",
+   "axiom-trade",
+   "bash",
+   "eigenlayer",
+   "pushover-notifications",
+   "real-time-data"
+  ],
+  "flag": "velocity-anomaly"
+ },
+ {
+  "full_name": "apexwukong23-lgtm/blockrazor-docs",
+  "url": "https://github.com/apexwukong23-lgtm/blockrazor-docs",
+  "description": "BlockRazor Docs: English Guide to Solana, BNB Smart Chain, and Ethereum Transaction Infrastructure",
+  "stars": 211,
+  "created": "2026-11-26T20:38:32Z",
+  "language": "HTML",
+  "stars_per_day": 211.0,
+  "age_days": 1,
+  "topics": [
+   "backrun",
+   "base",
+   "blockchain",
+   "blockrazor",
+   "bnb-chain",
+   "bsc",
+   "ducumentation",
+   "ethereum"
+  ],
+  "flag": "velocity-anomaly"
+ }
+]

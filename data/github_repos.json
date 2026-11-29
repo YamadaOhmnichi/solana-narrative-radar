@@ -1,52 +1,74 @@
 [
  {
-  "full_name": "martins3793/trojan-on-solana-cli-suite",
-  "url": "https://github.com/martins3793/trojan-on-solana-cli-suite",
-  "description": "Trojan on Solana \u2014 Trojan on Solana Portable & Windows Setup",
-  "stars": 185,
-  "created": "2026-11-28T02:21:23Z",
-  "language": "Go",
-  "stars_per_day": 185.0,
-  "age_days": 1,
+  "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+  "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot",
+  "description": "Community-built Solana Pump.fun and Raydium sniper with Jito bundles, 0-block execution, anti-rug fi",
+  "stars": 213,
+  "created": "2026-11-26T23:56:36Z",
+  "language": "HTML",
+  "stars_per_day": 106.5,
+  "age_days": 2,
   "topics": [
-   "trojan-on-solana",
-   "trojan-on-solana-portable",
-   "trojan-on-solana-windows",
-   "windows-10",
-   "windows-11"
+   "algorithmic-trading-quantitative",
+   "api-client",
+   "crypto-ai-2026",
+   "crypto-ai-agent",
+   "crypto-ai-desk",
+   "crypto-trade-automator",
+   "crypto-trading-bot-2026",
+   "crypto-trading-bot-latest"
   ]
  },
  {
-  "full_name": "Alessio87221/solana-sniper-bot",
-  "url": "https://github.com/Alessio87221/solana-sniper-bot",
-  "description": "Solana Sniper Bot \u2014 Solana Sniper Bot",
-  "stars": 169,
-  "created": "2026-11-28T05:40:35Z",
-  "language": "Go",
-  "stars_per_day": 169.0,
-  "age_days": 1,
+  "full_name": "ademgokce1/solana-token-swap-tutorial",
+  "url": "https://github.com/ademgokce1/solana-token-swap-tutorial",
+  "description": "Solana Token Swap Tutorial: Jupiter V6, Jito bundles, ALTs, dynamic fees",
+  "stars": 212,
+  "created": "2026-11-26T23:56:06Z",
+  "language": "HTML",
+  "stars_per_day": 106.0,
+  "age_days": 2,
   "topics": [
-   "solana",
-   "solana-bot",
-   "solana-sniper-bot"
+   "astralane",
+   "async-rust",
+   "axiom-client",
+   "axiom-trade",
+   "bash",
+   "eigenlayer",
+   "pushover-notifications",
+   "real-time-data"
   ]
  },
  {
-  "full_name": "burke06/solana-jito-shredstream-mev-arbi-cli-suite",
-  "url": "https://github.com/burke06/solana-jito-shredstream-mev-arbi-cli-suite",
-  "description": "Solana Jito Shredstream MEV Arbitrage Bot \u2014 Solana Jito Shredstream MEV Arbitrage Bot Portable & Windows Setup",
-  "stars": 138,
-  "created": "2026-11-28T02:17:31Z",
-  "language": "Go",
-  "stars_per_day": 138.0,
-  "age_days": 1,
+  "full_name": "apexwukong23-lgtm/blockrazor-docs",
+  "url": "https://github.com/apexwukong23-lgtm/blockrazor-docs",
+  "description": "BlockRazor Docs: English Guide to Solana, BNB Smart Chain, and Ethereum Transaction Infrastructure",
+  "stars": 211,
+  "created": "2026-11-26T20:38:32Z",
+  "language": "HTML",
+  "stars_per_day": 105.5,
+  "age_days": 2,
   "topics": [
-   "solana-jito-shredstream-me",
-   "solana-jito-shredstream-me-portable",
-   "solana-jito-shredstream-me-windows",
-   "windows-10",
-   "windows-11"
+   "backrun",
+   "base",
+   "blockchain",
+   "blockrazor",
+   "bnb-chain",
+   "bsc",
+   "ducumentation",
+   "ethereum"
   ]
+ },
+ {
+  "full_name": "zolanacom/solana0",
+  "url": "https://github.com/zolanacom/solana0",
+  "description": "Private execution channels for Solana assets.",
+  "stars": 34,
+  "created": "2026-11-28T19:28:02Z",
+  "language": "Rust",
+  "stars_per_day": 34.0,
+  "age_days": 1,
+  "topics": []
  },
  {
   "full_name": "aeyakovenko/lean-svm",
@@ -94,10 +116,10 @@
   "full_name": "ValidatorStack/solana-vigil",
   "url": "https://github.com/ValidatorStack/solana-vigil",
   "description": "Solana validator health in 60 seconds: score, leader duties, rewards, disk forecast, Prometheus. One static binary, read-only, never touches your keys.",
-  "stars": 164,
+  "stars": 154,
   "created": "2026-11-10T15:47:25Z",
   "language": "Go",
-  "stars_per_day": 9.11,
+  "stars_per_day": 8.56,
   "age_days": 18,
   "topics": [
    "alerting",
@@ -135,8 +157,8 @@
   "stars": 97,
   "created": "2026-11-11T20:13:52Z",
   "language": "Python",
-  "stars_per_day": 6.06,
-  "age_days": 16,
+  "stars_per_day": 5.71,
+  "age_days": 17,
   "topics": [
    "address-balance-tool",
    "bip39-mnemonic-codes",
@@ -152,11 +174,11 @@
   "full_name": "floatdotxyz/float",
   "url": "https://github.com/floatdotxyz/float",
   "description": "Official docs, SDK, CLI and Anchor reference program for Float on Solana (Raydium LaunchLab/CPMM). ",
-  "stars": 109,
+  "stars": 101,
   "created": "2026-11-08T22:59:51Z",
   "language": "TypeScript",
-  "stars_per_day": 5.74,
-  "age_days": 19,
+  "stars_per_day": 5.05,
+  "age_days": 20,
   "topics": [
    "crypto",
    "launchpad",
@@ -170,8 +192,8 @@
   "stars": 32,
   "created": "2026-11-22T05:55:38Z",
   "language": "JavaScript",
-  "stars_per_day": 5.33,
-  "age_days": 6,
+  "stars_per_day": 4.57,
+  "age_days": 7,
   "topics": []
  },
  {
@@ -196,10 +218,10 @@
   "full_name": "teraus111/web3-agent-kit-solana-trading",
   "url": "https://github.com/teraus111/web3-agent-kit-solana-trading",
   "description": "Build autonomous AI agents that interact with blockchains \u2014 in minutes, not months.",
-  "stars": 189,
+  "stars": 191,
   "created": "2026-10-13T19:59:48Z",
   "language": "Python",
-  "stars_per_day": 4.11,
+  "stars_per_day": 4.15,
   "age_days": 46,
   "topics": [
    "agent",
@@ -211,17 +233,6 @@
    "launchpad",
    "llm"
   ]
- },
- {
-  "full_name": "trustless-engineering/only-blocks",
-  "url": "https://github.com/trustless-engineering/only-blocks",
-  "description": "Historical Solana getBlock JSON-RPC in a single process, 0 disk bytes, 2 HTTP Range reads, and 0 dependencies \u2014 implemented from scratch across 23 programming languages.",
-  "stars": 8,
-  "created": "2026-11-25T20:39:54Z",
-  "language": "Rust",
-  "stars_per_day": 4.0,
-  "age_days": 2,
-  "topics": []
  },
  {
   "full_name": "h100envy/crawl-hive",
@@ -247,22 +258,33 @@
   "full_name": "SpaceDataRig/space-data-rig",
   "url": "https://github.com/SpaceDataRig/space-data-rig",
   "description": "Autonomous five-seat AI science rig: reproducible exoplanet transit detection on NASA Exoplanet Archive data, with Solana mainnet provenance anchoring.",
-  "stars": 154,
+  "stars": 153,
   "created": "2026-10-10T11:47:32Z",
   "language": "TypeScript",
-  "stars_per_day": 3.14,
+  "stars_per_day": 3.12,
   "age_days": 49,
+  "topics": []
+ },
+ {
+  "full_name": "trustless-engineering/only-blocks",
+  "url": "https://github.com/trustless-engineering/only-blocks",
+  "description": "Historical Solana getBlock JSON-RPC in a single process, 0 disk bytes, 2 HTTP Range reads, and 0 dependencies \u2014 implemented from scratch across 23 programming languages.",
+  "stars": 8,
+  "created": "2026-11-25T20:39:54Z",
+  "language": "Rust",
+  "stars_per_day": 2.67,
+  "age_days": 3,
   "topics": []
  },
  {
   "full_name": "mAphrica/solana-foundation-kora",
   "url": "https://github.com/mAphrica/solana-foundation-kora",
   "description": "Implementation of a Solana relayer. Provides a lib and cli crate in order to enable signing experiences on Solana",
-  "stars": 83,
+  "stars": 82,
   "created": "2026-10-28T03:14:46Z",
   "language": "Rust",
-  "stars_per_day": 2.68,
-  "age_days": 31,
+  "stars_per_day": 2.56,
+  "age_days": 32,
   "topics": []
  },
  {
@@ -272,8 +294,8 @@
   "stars": 66,
   "created": "2026-10-29T21:56:03Z",
   "language": "Python",
-  "stars_per_day": 2.28,
-  "age_days": 29,
+  "stars_per_day": 2.2,
+  "age_days": 30,
   "topics": [
    "defi",
    "hip-3",
@@ -284,17 +306,6 @@
    "perpetuals",
    "pump-fun"
   ]
- },
- {
-  "full_name": "chadandyou/jrames",
-  "url": "https://github.com/chadandyou/jrames",
-  "description": "JRAMES \u2014 an engraved graphic novel on the web and a live app that explains why Solana memecoins move. React \u00b7 Three.js \u00b7 GLSL \u00b7 Web Audio.",
-  "stars": 48,
-  "created": "2026-11-03T12:40:28Z",
-  "language": "TypeScript",
-  "stars_per_day": 1.92,
-  "age_days": 25,
-  "topics": []
  },
  {
   "full_name": "forkwiki/fork",
@@ -315,6 +326,17 @@
    "jupiter",
    "memes"
   ]
+ },
+ {
+  "full_name": "chadandyou/jrames",
+  "url": "https://github.com/chadandyou/jrames",
+  "description": "JRAMES \u2014 an engraved graphic novel on the web and a live app that explains why Solana memecoins move. React \u00b7 Three.js \u00b7 GLSL \u00b7 Web Audio.",
+  "stars": 47,
+  "created": "2026-11-03T12:40:28Z",
+  "language": "TypeScript",
+  "stars_per_day": 1.88,
+  "age_days": 25,
+  "topics": []
  },
  {
   "full_name": "sicknature-x/Sol-Warlock-Meteora-LP-Bot",
@@ -352,8 +374,8 @@
   "stars": 22,
   "created": "2026-11-12T20:36:08Z",
   "language": "Rust",
-  "stars_per_day": 1.47,
-  "age_days": 15,
+  "stars_per_day": 1.38,
+  "age_days": 16,
   "topics": [
    "escrow-service",
    "escrow-service-bot",
@@ -439,18 +461,18 @@
   "stars": 33,
   "created": "2026-10-28T03:13:57Z",
   "language": "Rust",
-  "stars_per_day": 1.06,
-  "age_days": 31,
+  "stars_per_day": 1.03,
+  "age_days": 32,
   "topics": []
  },
  {
   "full_name": "getkenning/kenning",
   "url": "https://github.com/getkenning/kenning",
   "description": "Stop sending crypto to the wrong address. Kenning checks every wallet address you copy and catches address poisoning and clipboard-hijacking malware before you paste.",
-  "stars": 46,
+  "stars": 47,
   "created": "2026-10-10T13:22:25Z",
   "language": "TypeScript",
-  "stars_per_day": 0.94,
+  "stars_per_day": 0.96,
   "age_days": 49,
   "topics": [
    "address-poisoning",
@@ -475,6 +497,17 @@
   "topics": []
  },
  {
+  "full_name": "AndrewBrick56/Loreforge-Ai",
+  "url": "https://github.com/AndrewBrick56/Loreforge-Ai",
+  "description": "AI character creation and memecoin branding tools built with Next.js, Supabase, OpenAI and Solana.",
+  "stars": 22,
+  "created": "2026-10-22T11:29:57Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.59,
+  "age_days": 37,
+  "topics": []
+ },
+ {
   "full_name": "DiracQuantum/dirac_quantum",
   "url": "https://github.com/DiracQuantum/dirac_quantum",
   "description": "Post-quantum identity for Solana: passports, seals, encrypted inboxes and quantum playgrounds.",
@@ -483,17 +516,6 @@
   "language": "TypeScript",
   "stars_per_day": 0.49,
   "age_days": 47,
-  "topics": []
- },
- {
-  "full_name": "renato-osec/goonfi-v2-decompiled",
-  "url": "https://github.com/renato-osec/goonfi-v2-decompiled",
-  "description": "Byte-identical decompiled Rust source of the closed-source GoonFi V2 Solana program (research)",
-  "stars": 20,
-  "created": "2026-10-02T03:23:51Z",
-  "language": "Rust",
-  "stars_per_day": 0.35,
-  "age_days": 57,
   "topics": []
  },
  {
@@ -515,24 +537,15 @@
   ]
  },
  {
-  "full_name": "orrery-node/orrery",
-  "url": "https://github.com/orrery-node/orrery",
-  "description": "AI inference, peer to peer. A router on your computer pays providers directly on Solana. Zero cut in between.",
-  "stars": 6,
-  "created": "2026-11-06T05:31:45Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.27,
-  "age_days": 22,
-  "topics": [
-   "ai",
-   "anchor",
-   "decentralized-ai",
-   "inference",
-   "llm",
-   "openai-compatible",
-   "p2p",
-   "payment-channels"
-  ]
+  "full_name": "renato-osec/goonfi-v2-decompiled",
+  "url": "https://github.com/renato-osec/goonfi-v2-decompiled",
+  "description": "Byte-identical decompiled Rust source of the closed-source GoonFi V2 Solana program (research)",
+  "stars": 20,
+  "created": "2026-10-02T03:23:51Z",
+  "language": "Rust",
+  "stars_per_day": 0.34,
+  "age_days": 58,
+  "topics": []
  },
  {
   "full_name": "helius-labs/watchtower",
@@ -551,6 +564,37 @@
   ]
  },
  {
+  "full_name": "orrery-node/orrery",
+  "url": "https://github.com/orrery-node/orrery",
+  "description": "AI inference, peer to peer. A router on your computer pays providers directly on Solana. Zero cut in between.",
+  "stars": 6,
+  "created": "2026-11-06T05:31:45Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.26,
+  "age_days": 23,
+  "topics": [
+   "ai",
+   "anchor",
+   "decentralized-ai",
+   "inference",
+   "llm",
+   "openai-compatible",
+   "p2p",
+   "payment-channels"
+  ]
+ },
+ {
+  "full_name": "MetalLegBob/pipeline",
+  "url": "https://github.com/MetalLegBob/pipeline",
+  "description": "Permissionless router for experimental Solana markets: build any AMM, list it once, and every market is tradable through one program.",
+  "stars": 5,
+  "created": "2026-11-08T17:22:24Z",
+  "language": "Rust",
+  "stars_per_day": 0.25,
+  "age_days": 20,
+  "topics": []
+ },
+ {
   "full_name": "barestate-ai/oms",
   "url": "https://github.com/barestate-ai/oms",
   "description": "OMS: a local Solana coding harness",
@@ -564,17 +608,6 @@
    "solana",
    "surfpool"
   ]
- },
- {
-  "full_name": "MetalLegBob/pipeline",
-  "url": "https://github.com/MetalLegBob/pipeline",
-  "description": "Permissionless router for experimental Solana markets: build any AMM, list it once, and every market is tradable through one program.",
-  "stars": 4,
-  "created": "2026-11-08T17:22:24Z",
-  "language": "Rust",
-  "stars_per_day": 0.2,
-  "age_days": 20,
-  "topics": []
  },
  {
   "full_name": "ultratestbro/anywalletkit",
@@ -594,6 +627,26 @@
    "hermes",
    "near",
    "react-native"
+  ]
+ },
+ {
+  "full_name": "oscarbol09/solwatch",
+  "url": "https://github.com/oscarbol09/solwatch",
+  "description": "Read-only Solana wallet monitor and multi-channel alert router built with TypeScript, @solana/kit, and Node 24 SQLite",
+  "stars": 1,
+  "created": "2026-11-23T18:44:30Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.2,
+  "age_days": 5,
+  "topics": [
+   "alerting",
+   "crypto",
+   "defi",
+   "good-first-issues",
+   "hacktoberfest",
+   "help-wanted",
+   "hono",
+   "monitoring"
   ]
  },
  {
@@ -624,7 +677,7 @@
   "created": "2026-10-07T04:08:56Z",
   "language": "Go",
   "stars_per_day": 0.19,
-  "age_days": 52,
+  "age_days": 53,
   "topics": [
    "compiler",
    "fogo",
@@ -668,15 +721,23 @@
   ]
  },
  {
-  "full_name": "startgameauthor/contingency",
-  "url": "https://github.com/startgameauthor/contingency",
-  "description": "Offline-first payments on Solana: signed vouchers, an Anchor settlement program, and a wallet that pays by QR with no signal. Devnet only, unaudited.",
+  "full_name": "integral-830/tokenscope",
+  "url": "https://github.com/integral-830/tokenscope",
+  "description": "Adversarial Token-2022 security scanner for Solana \u2014 paste any Program ID to run un-mocked Mollusk SVM bytecode audits, get a 0\u2013100 Safety Score and SARIF 2.1.0 report.",
   "stars": 2,
-  "created": "2026-11-17T06:52:26Z",
-  "language": null,
+  "created": "2026-11-18T01:21:29Z",
+  "language": "Rust",
   "stars_per_day": 0.18,
   "age_days": 11,
-  "topics": []
+  "topics": [
+   "anchor",
+   "mollusk-svm",
+   "rust",
+   "sarif",
+   "security-scanner",
+   "solana-programmable",
+   "token-2022"
+  ]
  },
  {
   "full_name": "zostaff/chart-cult",
@@ -719,6 +780,17 @@
   ]
  },
  {
+  "full_name": "startgameauthor/contingency",
+  "url": "https://github.com/startgameauthor/contingency",
+  "description": "Offline-first payments on Solana: signed vouchers, an Anchor settlement program, and a wallet that pays by QR with no signal. Devnet only, unaudited.",
+  "stars": 2,
+  "created": "2026-11-17T06:52:26Z",
+  "language": null,
+  "stars_per_day": 0.17,
+  "age_days": 12,
+  "topics": []
+ },
+ {
   "full_name": "blueshift-gg/solana-pull-program",
   "url": "https://github.com/blueshift-gg/solana-pull-program",
   "description": "Pull payments for Solana: an owner sets what may go out and what must come in, as a policy on chain or a signed one-time intent, and the program enforces it",
@@ -737,7 +809,7 @@
   "created": "2026-10-27T22:41:14Z",
   "language": "Python",
   "stars_per_day": 0.16,
-  "age_days": 31,
+  "age_days": 32,
   "topics": [
    "ai-agent",
    "autonomous-agents",
@@ -777,30 +849,13 @@
   "created": "2026-11-11T22:44:42Z",
   "language": null,
   "stars_per_day": 0.12,
-  "age_days": 16,
+  "age_days": 17,
   "topics": [
    "anchor",
    "course",
    "rust",
    "solana",
    "tutorial"
-  ]
- },
- {
-  "full_name": "farooq13/amm-program",
-  "url": "https://github.com/farooq13/amm-program",
-  "description": "Experimental Solana AMM built with Anchor. Implements constant-product swaps, SPL-token liquidity deposits and withdrawals, slippage protection, and protocol-fee collection with dependency-free checke",
-  "stars": 1,
-  "created": "2026-11-19T22:38:30Z",
-  "language": "Rust",
-  "stars_per_day": 0.12,
-  "age_days": 8,
-  "topics": [
-   "amm",
-   "anchor",
-   "defi",
-   "rust",
-   "solana"
   ]
  },
  {
@@ -851,7 +906,7 @@
   "created": "2026-10-04T07:19:39Z",
   "language": "TypeScript",
   "stars_per_day": 0.11,
-  "age_days": 55,
+  "age_days": 56,
   "topics": [
    "anchor",
    "devnet",
@@ -871,7 +926,7 @@
   "created": "2026-10-29T00:30:02Z",
   "language": "Rust",
   "stars_per_day": 0.1,
-  "age_days": 30,
+  "age_days": 31,
   "topics": []
  },
  {
@@ -893,7 +948,7 @@
   "created": "2026-10-10T20:45:30Z",
   "language": "JavaScript",
   "stars_per_day": 0.1,
-  "age_days": 48,
+  "age_days": 49,
   "topics": [
    "avatar",
    "claude-code-plugin",
@@ -906,37 +961,6 @@
   ]
  },
  {
-  "full_name": "Lamport-Robotics/lamport-vault",
-  "url": "https://github.com/Lamport-Robotics/lamport-vault",
-  "description": "Post-quantum custody for Solana: hash-based (LMS, RFC 8554) vault and registry programs, SDK and vectors",
-  "stars": 4,
-  "created": "2026-10-12T05:26:00Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.09,
-  "age_days": 47,
-  "topics": [
-   "anchor-framework",
-   "hash-based-signatures",
-   "lms",
-   "post-quantum-cryptography",
-   "quantum-resistant",
-   "rfc8554",
-   "smart-contracts",
-   "solana"
-  ]
- },
- {
-  "full_name": "aetelierxyz/aetelier-clarion",
-  "url": "https://github.com/aetelierxyz/aetelier-clarion",
-  "description": "Commit-reveal attestation of off-chain datasets on Solana: program, formulae and offline verifier",
-  "stars": 2,
-  "created": "2026-11-05T07:08:39Z",
-  "language": "Rust",
-  "stars_per_day": 0.09,
-  "age_days": 23,
-  "topics": []
- },
- {
   "full_name": "HandcuffAttorney/yieldboard",
   "url": "https://github.com/HandcuffAttorney/yieldboard",
   "description": "yieldboard - open source utility, updated 2026-10-04",
@@ -944,7 +968,7 @@
   "created": "2026-10-04T03:40:40Z",
   "language": "C++",
   "stars_per_day": 0.09,
-  "age_days": 55,
+  "age_days": 56,
   "topics": [
    "apy",
    "arbitrum",
@@ -977,6 +1001,37 @@
   ]
  },
  {
+  "full_name": "Lamport-Robotics/lamport-vault",
+  "url": "https://github.com/Lamport-Robotics/lamport-vault",
+  "description": "Post-quantum custody for Solana: hash-based (LMS, RFC 8554) vault and registry programs, SDK and vectors",
+  "stars": 4,
+  "created": "2026-10-12T05:26:00Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.08,
+  "age_days": 48,
+  "topics": [
+   "anchor-framework",
+   "hash-based-signatures",
+   "lms",
+   "post-quantum-cryptography",
+   "quantum-resistant",
+   "rfc8554",
+   "smart-contracts",
+   "solana"
+  ]
+ },
+ {
+  "full_name": "aetelierxyz/aetelier-clarion",
+  "url": "https://github.com/aetelierxyz/aetelier-clarion",
+  "description": "Commit-reveal attestation of off-chain datasets on Solana: program, formulae and offline verifier",
+  "stars": 2,
+  "created": "2026-11-05T07:08:39Z",
+  "language": "Rust",
+  "stars_per_day": 0.08,
+  "age_days": 24,
+  "topics": []
+ },
+ {
   "full_name": "Hymetdotfun/hymet",
   "url": "https://github.com/Hymetdotfun/hymet",
   "description": "HYMET: HYPE-only token launchpad on Solana. Meteora DBC launches, locked DAMM v2 liquidity, on-chain fee sharing with creators and holders.",
@@ -1004,7 +1059,7 @@
   "created": "2026-10-15T02:56:26Z",
   "language": "Shell",
   "stars_per_day": 0.07,
-  "age_days": 44,
+  "age_days": 45,
   "topics": []
  },
  {
@@ -1015,7 +1070,7 @@
   "created": "2026-10-18T02:52:58Z",
   "language": "Python",
   "stars_per_day": 0.07,
-  "age_days": 41,
+  "age_days": 42,
   "topics": [
    "blockchain",
    "bpf",
@@ -1035,18 +1090,7 @@
   "created": "2026-10-15T01:26:51Z",
   "language": "Rust",
   "stars_per_day": 0.07,
-  "age_days": 44,
-  "topics": []
- },
- {
-  "full_name": "fixtheonchain/fix-solana",
-  "url": "https://github.com/fixtheonchain/fix-solana",
-  "description": "The Solana program behind fix. ",
-  "stars": 2,
-  "created": "2026-10-28T21:09:18Z",
-  "language": "Rust",
-  "stars_per_day": 0.07,
-  "age_days": 30,
+  "age_days": 45,
   "topics": []
  },
  {
@@ -1057,7 +1101,7 @@
   "created": "2026-10-30T06:54:33Z",
   "language": "Rust",
   "stars_per_day": 0.07,
-  "age_days": 29,
+  "age_days": 30,
   "topics": []
  },
  {
@@ -1099,6 +1143,17 @@
   ]
  },
  {
+  "full_name": "fixtheonchain/fix-solana",
+  "url": "https://github.com/fixtheonchain/fix-solana",
+  "description": "The Solana program behind fix. ",
+  "stars": 2,
+  "created": "2026-10-28T21:09:18Z",
+  "language": "Rust",
+  "stars_per_day": 0.06,
+  "age_days": 31,
+  "topics": []
+ },
+ {
   "full_name": "princedotrs/solana-audit",
   "url": "https://github.com/princedotrs/solana-audit",
   "description": "Agent skill for auditing Solana programs: checklists and known attack vectors.",
@@ -1123,7 +1178,7 @@
   "created": "2026-10-28T07:14:57Z",
   "language": "Rust",
   "stars_per_day": 0.06,
-  "age_days": 31,
+  "age_days": 32,
   "topics": [
    "litesvm",
    "security",
@@ -1140,7 +1195,7 @@
   "created": "2026-11-12T00:59:54Z",
   "language": "HTML",
   "stars_per_day": 0.06,
-  "age_days": 16,
+  "age_days": 17,
   "topics": []
  },
  {
@@ -1151,7 +1206,7 @@
   "created": "2026-11-10T21:27:34Z",
   "language": "TypeScript",
   "stars_per_day": 0.06,
-  "age_days": 17,
+  "age_days": 18,
   "topics": [
    "anchor",
    "defi",
@@ -1181,25 +1236,6 @@
   "stars_per_day": 0.05,
   "age_days": 44,
   "topics": []
- },
- {
-  "full_name": "switch-afk/sol-pda",
-  "url": "https://github.com/switch-afk/sol-pda",
-  "description": "Derive Solana program derived addresses (PDAs) offline from your terminal",
-  "stars": 2,
-  "created": "2026-10-14T21:12:13Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.05,
-  "age_days": 44,
-  "topics": [
-   "cli",
-   "nodejs",
-   "pda",
-   "program-derived-address",
-   "solana",
-   "web3",
-   "zero-dependency"
-  ]
  },
  {
   "full_name": "Seeryx/seeryx-python",
@@ -1249,7 +1285,7 @@
   "created": "2026-10-20T22:57:29Z",
   "language": "Swift",
   "stars_per_day": 0.05,
-  "age_days": 38,
+  "age_days": 39,
   "topics": [
    "ai-agent",
    "ai-wallet",
@@ -1269,7 +1305,7 @@
   "created": "2026-10-21T23:27:24Z",
   "language": "JavaScript",
   "stars_per_day": 0.05,
-  "age_days": 37,
+  "age_days": 38,
   "topics": [
    "anchor",
    "developer-tools",
@@ -1286,7 +1322,7 @@
   "created": "2026-10-10T04:38:06Z",
   "language": "C",
   "stars_per_day": 0.04,
-  "age_days": 49,
+  "age_days": 50,
   "topics": [
    "bpf",
    "c",
@@ -1316,6 +1352,25 @@
    "solana",
    "solana-program",
    "upgrade-authority"
+  ]
+ },
+ {
+  "full_name": "switch-afk/sol-pda",
+  "url": "https://github.com/switch-afk/sol-pda",
+  "description": "Derive Solana program derived addresses (PDAs) offline from your terminal",
+  "stars": 2,
+  "created": "2026-10-14T21:12:13Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.04,
+  "age_days": 45,
+  "topics": [
+   "cli",
+   "nodejs",
+   "pda",
+   "program-derived-address",
+   "solana",
+   "web3",
+   "zero-dependency"
   ]
  },
  {
@@ -1415,7 +1470,7 @@
   "created": "2026-11-04T20:13:16Z",
   "language": "Rust",
   "stars_per_day": 0.04,
-  "age_days": 23,
+  "age_days": 24,
   "topics": [
    "anchor",
    "defi",
@@ -1509,7 +1564,7 @@
   "created": "2026-10-06T04:55:46Z",
   "language": "TypeScript",
   "stars_per_day": 0.02,
-  "age_days": 53,
+  "age_days": 54,
   "topics": [
    "copy-trading",
    "defi",
@@ -1549,7 +1604,7 @@
   "created": "2026-10-17T03:09:58Z",
   "language": "Python",
   "stars_per_day": 0.02,
-  "age_days": 42,
+  "age_days": 43,
   "topics": []
  },
  {
@@ -1560,7 +1615,7 @@
   "created": "2026-10-01T23:30:11Z",
   "language": "Rust",
   "stars_per_day": 0.02,
-  "age_days": 57,
+  "age_days": 58,
   "topics": [
    "backtesting",
    "debugging",
@@ -1581,17 +1636,6 @@
   "language": "TypeScript",
   "stars_per_day": 0.02,
   "age_days": 47,
-  "topics": []
- },
- {
-  "full_name": "kkainatAMIR/ronin-rewards",
-  "url": "https://github.com/kkainatAMIR/ronin-rewards",
-  "description": "Ronin Rewards Solana program (Anchor)",
-  "stars": 1,
-  "created": "2026-10-01T15:33:23Z",
-  "language": "Rust",
-  "stars_per_day": 0.02,
-  "age_days": 58,
   "topics": []
  }
 ]

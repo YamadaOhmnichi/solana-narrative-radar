@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-28T20:05:25+00:00",
+ "generated_at": "2026-11-29T07:29:41+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 397.1,
+   "score": 299.9,
    "confidence": "High",
    "evidence": {
-    "github_repos": 46,
-    "github_top_velocity": 341.09,
+    "github_repos": 47,
+    "github_top_velocity": 243.91,
     "headline_hits": 7,
     "sample_headlines": [
      "Formation Securities plans Solana stock trading venue under SEC exemption",
@@ -19,23 +19,23 @@
    },
    "member_repos": [
     {
-     "full_name": "Alessio87221/solana-sniper-bot",
-     "stars_per_day": 169.0,
-     "url": "https://github.com/Alessio87221/solana-sniper-bot"
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 106.5,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
-     "full_name": "burke06/solana-jito-shredstream-mev-arbi-cli-suite",
-     "stars_per_day": 138.0,
-     "url": "https://github.com/burke06/solana-jito-shredstream-mev-arbi-cli-suite"
+     "full_name": "ademgokce1/solana-token-swap-tutorial",
+     "stars_per_day": 106.0,
+     "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
     },
     {
      "full_name": "ValidatorStack/solana-vigil",
-     "stars_per_day": 9.11,
+     "stars_per_day": 8.56,
      "url": "https://github.com/ValidatorStack/solana-vigil"
     },
     {
      "full_name": "sicknature-x/warlock-v2",
-     "stars_per_day": 5.33,
+     "stars_per_day": 4.57,
      "url": "https://github.com/sicknature-x/warlock-v2"
     },
     {
@@ -47,11 +47,11 @@
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 356.5,
+   "score": 243.9,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 53,
-    "github_top_velocity": 356.53,
+    "github_top_velocity": 243.87,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -59,14 +59,14 @@
    },
    "member_repos": [
     {
-     "full_name": "martins3793/trojan-on-solana-cli-suite",
-     "stars_per_day": 185.0,
-     "url": "https://github.com/martins3793/trojan-on-solana-cli-suite"
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 106.5,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
-     "full_name": "burke06/solana-jito-shredstream-mev-arbi-cli-suite",
-     "stars_per_day": 138.0,
-     "url": "https://github.com/burke06/solana-jito-shredstream-mev-arbi-cli-suite"
+     "full_name": "ademgokce1/solana-token-swap-tutorial",
+     "stars_per_day": 106.0,
+     "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
@@ -75,33 +75,77 @@
     },
     {
      "full_name": "floatdotxyz/float",
-     "stars_per_day": 5.74,
+     "stars_per_day": 5.05,
      "url": "https://github.com/floatdotxyz/float"
     },
     {
-     "full_name": "trustless-engineering/only-blocks",
-     "stars_per_day": 4.0,
-     "url": "https://github.com/trustless-engineering/only-blocks"
+     "full_name": "h100envy/crawl-hive",
+     "stars_per_day": 3.18,
+     "url": "https://github.com/h100envy/crawl-hive"
+    }
+   ]
+  },
+  {
+   "narrative": "AI Agents on Solana",
+   "score": 162.0,
+   "confidence": "High",
+   "evidence": {
+    "github_repos": 20,
+    "github_top_velocity": 130.04,
+    "headline_hits": 4,
+    "sample_headlines": [
+     "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+     "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
+     "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 2
+   },
+   "member_repos": [
+    {
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 106.5,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "setyamickala/airdrop-agent",
+     "stars_per_day": 12.0,
+     "url": "https://github.com/setyamickala/airdrop-agent"
+    },
+    {
+     "full_name": "teraus111/web3-agent-kit-solana-trading",
+     "stars_per_day": 4.15,
+     "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
+    },
+    {
+     "full_name": "SpaceDataRig/space-data-rig",
+     "stars_per_day": 3.12,
+     "url": "https://github.com/SpaceDataRig/space-data-rig"
+    },
+    {
+     "full_name": "GuiBibeau/artex-program",
+     "stars_per_day": 1.67,
+     "url": "https://github.com/GuiBibeau/artex-program"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 215.1,
+   "score": 152.3,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 16,
-    "github_top_velocity": 214.01,
+    "github_repos": 17,
+    "github_top_velocity": 150.74,
     "headline_hits": 0,
     "sample_headlines": [],
-    "market_avg_7d_pct": 0.54,
+    "market_avg_7d_pct": 0.8,
     "sources_confirming": 1
    },
    "member_repos": [
     {
-     "full_name": "Alessio87221/solana-sniper-bot",
-     "stars_per_day": 169.0,
-     "url": "https://github.com/Alessio87221/solana-sniper-bot"
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 106.5,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
@@ -115,7 +159,7 @@
     },
     {
      "full_name": "floatdotxyz/float",
-     "stars_per_day": 5.74,
+     "stars_per_day": 5.05,
      "url": "https://github.com/floatdotxyz/float"
     },
     {
@@ -126,36 +170,26 @@
    ]
   },
   {
-   "narrative": "AI Agents on Solana",
-   "score": 55.3,
+   "narrative": "Security & Threats",
+   "score": 150.0,
    "confidence": "High",
    "evidence": {
-    "github_repos": 18,
-    "github_top_velocity": 23.28,
-    "headline_hits": 4,
+    "github_repos": 10,
+    "github_top_velocity": 110.02,
+    "headline_hits": 5,
     "sample_headlines": [
-     "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-     "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-     "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS"
+     "Crypto investigators flag suspected $106M theft, $786K Solana bot drain",
+     "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
+     "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
    },
    "member_repos": [
     {
-     "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 12.0,
-     "url": "https://github.com/setyamickala/airdrop-agent"
-    },
-    {
-     "full_name": "teraus111/web3-agent-kit-solana-trading",
-     "stars_per_day": 4.11,
-     "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
-    },
-    {
-     "full_name": "SpaceDataRig/space-data-rig",
-     "stars_per_day": 3.14,
-     "url": "https://github.com/SpaceDataRig/space-data-rig"
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 106.5,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "GuiBibeau/artex-program",
@@ -163,19 +197,29 @@
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
-     "full_name": "askglyph/glyph",
-     "stars_per_day": 1.19,
-     "url": "https://github.com/askglyph/glyph"
+     "full_name": "getkenning/kenning",
+     "stars_per_day": 0.96,
+     "url": "https://github.com/getkenning/kenning"
+    },
+    {
+     "full_name": "Phat1911/Tributary",
+     "stars_per_day": 0.18,
+     "url": "https://github.com/Phat1911/Tributary"
+    },
+    {
+     "full_name": "integral-830/tokenscope",
+     "stars_per_day": 0.18,
+     "url": "https://github.com/integral-830/tokenscope"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 45.6,
+   "score": 44.6,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 19,
-    "github_top_velocity": 37.56,
+    "github_repos": 20,
+    "github_top_velocity": 36.56,
     "headline_hits": 1,
     "sample_headlines": [
      "DTCC Plans Solana Expansion as Wallet Rules Limit Access"
@@ -196,62 +240,18 @@
     },
     {
      "full_name": "miloslavatangen/Checker-Mnemonic",
-     "stars_per_day": 6.06,
+     "stars_per_day": 5.71,
      "url": "https://github.com/miloslavatangen/Checker-Mnemonic"
     },
     {
      "full_name": "floatdotxyz/float",
-     "stars_per_day": 5.74,
+     "stars_per_day": 5.05,
      "url": "https://github.com/floatdotxyz/float"
     },
     {
      "full_name": "h100envy/gem-search",
      "stars_per_day": 4.37,
      "url": "https://github.com/h100envy/gem-search"
-    }
-   ]
-  },
-  {
-   "narrative": "Security & Threats",
-   "score": 43.3,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 8,
-    "github_top_velocity": 3.33,
-    "headline_hits": 5,
-    "sample_headlines": [
-     "Crypto investigators flag suspected $106M theft, $786K Solana bot drain",
-     "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-     "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 1.67,
-     "url": "https://github.com/GuiBibeau/artex-program"
-    },
-    {
-     "full_name": "getkenning/kenning",
-     "stars_per_day": 0.94,
-     "url": "https://github.com/getkenning/kenning"
-    },
-    {
-     "full_name": "Phat1911/Tributary",
-     "stars_per_day": 0.18,
-     "url": "https://github.com/Phat1911/Tributary"
-    },
-    {
-     "full_name": "startgameauthor/contingency",
-     "stars_per_day": 0.18,
-     "url": "https://github.com/startgameauthor/contingency"
-    },
-    {
-     "full_name": "BadmonLano/meme-sniper",
-     "stars_per_day": 0.14,
-     "url": "https://github.com/BadmonLano/meme-sniper"
     }
    ]
   },
@@ -300,7 +300,7 @@
    "confidence": "High",
    "evidence": {
     "github_repos": 7,
-    "github_top_velocity": 7.89,
+    "github_top_velocity": 7.87,
     "headline_hits": 3,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
@@ -323,12 +323,12 @@
     },
     {
      "full_name": "orrery-node/orrery",
-     "stars_per_day": 0.27,
+     "stars_per_day": 0.26,
      "url": "https://github.com/orrery-node/orrery"
     },
     {
      "full_name": "startgameauthor/contingency",
-     "stars_per_day": 0.18,
+     "stars_per_day": 0.17,
      "url": "https://github.com/startgameauthor/contingency"
     },
     {
@@ -340,11 +340,11 @@
   },
   {
    "narrative": "Consumer & Social",
-   "score": 14.7,
+   "score": 14.6,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 6,
-    "github_top_velocity": 14.69,
+    "github_repos": 5,
+    "github_top_velocity": 14.56,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -368,13 +368,13 @@
     },
     {
      "full_name": "startgameauthor/contingency",
-     "stars_per_day": 0.18,
+     "stars_per_day": 0.17,
      "url": "https://github.com/startgameauthor/contingency"
     },
     {
-     "full_name": "farooq13/amm-program",
-     "stars_per_day": 0.12,
-     "url": "https://github.com/farooq13/amm-program"
+     "full_name": "Hymetdotfun/hymet",
+     "stars_per_day": 0.08,
+     "url": "https://github.com/Hymetdotfun/hymet"
     }
    ]
   },

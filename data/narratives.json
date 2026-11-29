@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T07:29:41+00:00",
+ "generated_at": "2026-11-29T20:33:11+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 299.9,
+   "score": 299.1,
    "confidence": "High",
    "evidence": {
-    "github_repos": 47,
-    "github_top_velocity": 243.91,
+    "github_repos": 48,
+    "github_top_velocity": 243.13,
     "headline_hits": 7,
     "sample_headlines": [
      "Formation Securities plans Solana stock trading venue under SEC exemption",
@@ -30,7 +30,7 @@
     },
     {
      "full_name": "ValidatorStack/solana-vigil",
-     "stars_per_day": 8.56,
+     "stars_per_day": 8.11,
      "url": "https://github.com/ValidatorStack/solana-vigil"
     },
     {
@@ -40,18 +40,18 @@
     },
     {
      "full_name": "h100envy/gem-search",
-     "stars_per_day": 4.37,
+     "stars_per_day": 4.29,
      "url": "https://github.com/h100envy/gem-search"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 243.9,
+   "score": 242.1,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 53,
-    "github_top_velocity": 243.87,
+    "github_top_velocity": 242.06,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -70,7 +70,7 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 12.0,
+     "stars_per_day": 10.8,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -80,23 +80,23 @@
     },
     {
      "full_name": "h100envy/crawl-hive",
-     "stars_per_day": 3.18,
+     "stars_per_day": 3.12,
      "url": "https://github.com/h100envy/crawl-hive"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 162.0,
+   "score": 168.5,
    "confidence": "High",
    "evidence": {
-    "github_repos": 20,
-    "github_top_velocity": 130.04,
-    "headline_hits": 4,
+    "github_repos": 21,
+    "github_top_velocity": 128.46,
+    "headline_hits": 5,
     "sample_headlines": [
+     "What Is Qwen? A Guide to Alibaba\u2019s AI Model Family",
      "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-     "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-     "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS"
+     "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -109,36 +109,36 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 12.0,
+     "stars_per_day": 10.8,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "teraus111/web3-agent-kit-solana-trading",
-     "stars_per_day": 4.15,
+     "stars_per_day": 4.06,
      "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
     },
     {
      "full_name": "SpaceDataRig/space-data-rig",
-     "stars_per_day": 3.12,
+     "stars_per_day": 3.08,
      "url": "https://github.com/SpaceDataRig/space-data-rig"
     },
     {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 1.67,
+     "stars_per_day": 1.25,
      "url": "https://github.com/GuiBibeau/artex-program"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 152.3,
+   "score": 153.0,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 17,
-    "github_top_velocity": 150.74,
+    "github_top_velocity": 148.76,
     "headline_hits": 0,
     "sample_headlines": [],
-    "market_avg_7d_pct": 0.8,
+    "market_avg_7d_pct": 2.11,
     "sources_confirming": 1
    },
    "member_repos": [
@@ -149,12 +149,12 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 12.0,
+     "stars_per_day": 10.8,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "QuantumOrb/QuantOrb",
-     "stars_per_day": 9.5,
+     "stars_per_day": 9.3,
      "url": "https://github.com/QuantumOrb/QuantOrb"
     },
     {
@@ -164,23 +164,23 @@
     },
     {
      "full_name": "h100envy/gem-search",
-     "stars_per_day": 4.37,
+     "stars_per_day": 4.29,
      "url": "https://github.com/h100envy/gem-search"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 150.0,
+   "score": 141.6,
    "confidence": "High",
    "evidence": {
     "github_repos": 10,
-    "github_top_velocity": 110.02,
-    "headline_hits": 5,
+    "github_top_velocity": 109.57,
+    "headline_hits": 4,
     "sample_headlines": [
      "Crypto investigators flag suspected $106M theft, $786K Solana bot drain",
      "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-     "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack"
+     "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -193,33 +193,33 @@
     },
     {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 1.67,
+     "stars_per_day": 1.25,
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
      "full_name": "getkenning/kenning",
-     "stars_per_day": 0.96,
+     "stars_per_day": 0.94,
      "url": "https://github.com/getkenning/kenning"
-    },
-    {
-     "full_name": "Phat1911/Tributary",
-     "stars_per_day": 0.18,
-     "url": "https://github.com/Phat1911/Tributary"
     },
     {
      "full_name": "integral-830/tokenscope",
      "stars_per_day": 0.18,
      "url": "https://github.com/integral-830/tokenscope"
+    },
+    {
+     "full_name": "Phat1911/Tributary",
+     "stars_per_day": 0.17,
+     "url": "https://github.com/Phat1911/Tributary"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 44.6,
+   "score": 42.5,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 20,
-    "github_top_velocity": 36.56,
+    "github_repos": 21,
+    "github_top_velocity": 34.53,
     "headline_hits": 1,
     "sample_headlines": [
      "DTCC Plans Solana Expansion as Wallet Rules Limit Access"
@@ -230,17 +230,17 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 12.0,
+     "stars_per_day": 10.8,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 6.78,
+     "stars_per_day": 6.3,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "miloslavatangen/Checker-Mnemonic",
-     "stars_per_day": 5.71,
+     "stars_per_day": 5.39,
      "url": "https://github.com/miloslavatangen/Checker-Mnemonic"
     },
     {
@@ -250,18 +250,18 @@
     },
     {
      "full_name": "h100envy/gem-search",
-     "stars_per_day": 4.37,
+     "stars_per_day": 4.29,
      "url": "https://github.com/h100envy/gem-search"
     }
    ]
   },
   {
    "narrative": "RWA & Tokenization",
-   "score": 32.4,
+   "score": 32.3,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 4,
-    "github_top_velocity": 0.36,
+    "github_top_velocity": 0.34,
     "headline_hits": 4,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
@@ -274,7 +274,7 @@
    "member_repos": [
     {
      "full_name": "FoundationStoneAlgorithms/TokenWork",
-     "stars_per_day": 0.2,
+     "stars_per_day": 0.18,
      "url": "https://github.com/FoundationStoneAlgorithms/TokenWork"
     },
     {
@@ -296,11 +296,11 @@
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 31.9,
+   "score": 31.4,
    "confidence": "High",
    "evidence": {
     "github_repos": 7,
-    "github_top_velocity": 7.87,
+    "github_top_velocity": 7.41,
     "headline_hits": 3,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
@@ -313,12 +313,12 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 6.78,
+     "stars_per_day": 6.3,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.35,
+     "stars_per_day": 0.38,
      "url": "https://github.com/makedotfun/prize-escrow"
     },
     {
@@ -333,18 +333,18 @@
     },
     {
      "full_name": "blueshift-gg/solana-pull-program",
-     "stars_per_day": 0.16,
+     "stars_per_day": 0.15,
      "url": "https://github.com/blueshift-gg/solana-pull-program"
     }
    ]
   },
   {
    "narrative": "Consumer & Social",
-   "score": 14.6,
+   "score": 13.2,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 14.56,
+    "github_top_velocity": 13.2,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -353,17 +353,17 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 12.0,
+     "stars_per_day": 10.8,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 1.19,
+     "stars_per_day": 1.15,
      "url": "https://github.com/askglyph/glyph"
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 1.12,
+     "stars_per_day": 1.0,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
@@ -380,11 +380,11 @@
   },
   {
    "narrative": "DePIN & Physical Infra",
-   "score": 1.1,
+   "score": 1.0,
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 1.06,
+    "github_top_velocity": 1.03,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -393,7 +393,7 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 1.06,
+     "stars_per_day": 1.03,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

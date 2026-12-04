@@ -3,11 +3,11 @@
   "full_name": "Wangdev0/ebti",
   "url": "https://github.com/Wangdev0/ebti",
   "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-  "stars": 1159,
+  "stars": 1160,
   "created": "2026-11-30T16:12:36Z",
   "language": "TypeScript",
-  "stars_per_day": 579.5,
-  "age_days": 2,
+  "stars_per_day": 386.67,
+  "age_days": 3,
   "topics": [
    "blockchain",
    "cli",
@@ -19,5 +19,17 @@
    "solana"
   ],
   "flag": "velocity-anomaly"
+ },
+ {
+  "full_name": "qubitsolana/solanaqubit",
+  "url": "https://github.com/qubitsolana/solanaqubit",
+  "description": "Solana Qubit payment backend, protected vault programs, and client SDK.",
+  "stars": 147,
+  "created": "2026-12-03T07:57:07Z",
+  "language": "TypeScript",
+  "stars_per_day": 147.0,
+  "age_days": 1,
+  "topics": [],
+  "flag": "brand-impersonation"
  }
 ]

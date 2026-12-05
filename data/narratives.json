@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T07:48:36+00:00",
+ "generated_at": "2026-12-05T20:31:00+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 165.3,
+   "score": 161.8,
    "confidence": "High",
    "evidence": {
     "github_repos": 49,
-    "github_top_velocity": 109.3,
+    "github_top_velocity": 105.82,
     "headline_hits": 7,
     "sample_headlines": [
      "Formation Securities plans Solana stock trading venue under SEC exemption",
@@ -19,14 +19,14 @@
    },
    "member_repos": [
     {
-     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 25.29,
-     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
-    },
-    {
      "full_name": "muhammad-a-khan/sqlana",
      "stars_per_day": 23.5,
      "url": "https://github.com/muhammad-a-khan/sqlana"
+    },
+    {
+     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+     "stars_per_day": 22.12,
+     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
      "full_name": "ademgokce1/solana-token-swap-tutorial",
@@ -40,18 +40,104 @@
     },
     {
      "full_name": "ValidatorStack/solana-vigil",
-     "stars_per_day": 6.38,
+     "stars_per_day": 6.12,
      "url": "https://github.com/ValidatorStack/solana-vigil"
     }
    ]
   },
   {
+   "narrative": "Meme & Speculation",
+   "score": 111.9,
+   "confidence": "High",
+   "evidence": {
+    "github_repos": 16,
+    "github_top_velocity": 70.58,
+    "headline_hits": 1,
+    "sample_headlines": [
+     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
+    ],
+    "market_avg_7d_pct": -16.68,
+    "sources_confirming": 2
+   },
+   "member_repos": [
+    {
+     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+     "stars_per_day": 22.12,
+     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
+    },
+    {
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 20.5,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "QuantumOrb/QuantOrb",
+     "stars_per_day": 8.53,
+     "url": "https://github.com/QuantumOrb/QuantOrb"
+    },
+    {
+     "full_name": "setyamickala/airdrop-agent",
+     "stars_per_day": 7.12,
+     "url": "https://github.com/setyamickala/airdrop-agent"
+    },
+    {
+     "full_name": "teraus111/web3-agent-kit-solana-trading",
+     "stars_per_day": 3.81,
+     "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
+    }
+   ]
+  },
+  {
+   "narrative": "Security & Threats",
+   "score": 71.7,
+   "confidence": "High",
+   "evidence": {
+    "github_repos": 12,
+    "github_top_velocity": 39.74,
+    "headline_hits": 4,
+    "sample_headlines": [
+     "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
+     "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+     "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 2
+   },
+   "member_repos": [
+    {
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 20.5,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "EmberNetworkio/gcoin",
+     "stars_per_day": 17.0,
+     "url": "https://github.com/EmberNetworkio/gcoin"
+    },
+    {
+     "full_name": "getkenning/kenning",
+     "stars_per_day": 0.91,
+     "url": "https://github.com/getkenning/kenning"
+    },
+    {
+     "full_name": "GuiBibeau/artex-program",
+     "stars_per_day": 0.7,
+     "url": "https://github.com/GuiBibeau/artex-program"
+    },
+    {
+     "full_name": "Phat1911/Tributary",
+     "stars_per_day": 0.15,
+     "url": "https://github.com/Phat1911/Tributary"
+    }
+   ]
+  },
+  {
    "narrative": "Wallets & UX",
-   "score": 116.2,
+   "score": 69.4,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 21,
-    "github_top_velocity": 108.23,
+    "github_top_velocity": 61.44,
     "headline_hits": 1,
     "sample_headlines": [
      "DTCC Plans Solana Expansion as Wallet Rules Limit Access"
@@ -62,17 +148,17 @@
    "member_repos": [
     {
      "full_name": "ninamoll2023/Checker-Mnemonic",
-     "stars_per_day": 92.0,
+     "stars_per_day": 46.0,
      "url": "https://github.com/ninamoll2023/Checker-Mnemonic"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 7.6,
+     "stars_per_day": 7.12,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 4.33,
+     "stars_per_day": 4.06,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
@@ -88,103 +174,17 @@
    ]
   },
   {
-   "narrative": "Meme & Speculation",
-   "score": 108.9,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 16,
-    "github_top_velocity": 74.56,
-    "headline_hits": 1,
-    "sample_headlines": [
-     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
-    ],
-    "market_avg_7d_pct": -13.16,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 25.29,
-     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
-    },
-    {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 20.5,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "QuantumOrb/QuantOrb",
-     "stars_per_day": 8.67,
-     "url": "https://github.com/QuantumOrb/QuantOrb"
-    },
-    {
-     "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 7.6,
-     "url": "https://github.com/setyamickala/airdrop-agent"
-    },
-    {
-     "full_name": "teraus111/web3-agent-kit-solana-trading",
-     "stars_per_day": 3.88,
-     "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
-    }
-   ]
-  },
-  {
-   "narrative": "Security & Threats",
-   "score": 80.8,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 12,
-    "github_top_velocity": 56.83,
-    "headline_hits": 3,
-    "sample_headlines": [
-     "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-     "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-     "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "EmberNetworkio/gcoin",
-     "stars_per_day": 34.0,
-     "url": "https://github.com/EmberNetworkio/gcoin"
-    },
-    {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 20.5,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "getkenning/kenning",
-     "stars_per_day": 0.91,
-     "url": "https://github.com/getkenning/kenning"
-    },
-    {
-     "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 0.78,
-     "url": "https://github.com/GuiBibeau/artex-program"
-    },
-    {
-     "full_name": "Phat1911/Tributary",
-     "stars_per_day": 0.16,
-     "url": "https://github.com/Phat1911/Tributary"
-    }
-   ]
-  },
-  {
    "narrative": "AI Agents on Solana",
-   "score": 61.6,
+   "score": 68.8,
    "confidence": "High",
    "evidence": {
     "github_repos": 20,
-    "github_top_velocity": 37.6,
-    "headline_hits": 3,
+    "github_top_velocity": 36.84,
+    "headline_hits": 4,
     "sample_headlines": [
+     "If an AI Helps Hack Your Company, Who Pays? Big Companies Don\u2019t Really Know",
      "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-     "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-     "BNB Chain details new layer-1 for trading, private finance and AI"
+     "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -197,33 +197,33 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 7.6,
+     "stars_per_day": 7.12,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "teraus111/web3-agent-kit-solana-trading",
-     "stars_per_day": 3.88,
+     "stars_per_day": 3.81,
      "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
     },
     {
      "full_name": "SpaceDataRig/space-data-rig",
-     "stars_per_day": 2.82,
+     "stars_per_day": 2.77,
      "url": "https://github.com/SpaceDataRig/space-data-rig"
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.97,
+     "stars_per_day": 0.94,
      "url": "https://github.com/askglyph/glyph"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 59.9,
+   "score": 59.3,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 55,
-    "github_top_velocity": 59.94,
+    "github_top_velocity": 59.34,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -242,17 +242,17 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 7.6,
+     "stars_per_day": 7.12,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "SpaceDataRig/space-data-rig",
-     "stars_per_day": 2.82,
+     "stars_per_day": 2.77,
      "url": "https://github.com/SpaceDataRig/space-data-rig"
     },
     {
      "full_name": "h100envy/crawl-hive",
-     "stars_per_day": 2.8,
+     "stars_per_day": 2.75,
      "url": "https://github.com/h100envy/crawl-hive"
     }
    ]
@@ -293,11 +293,11 @@
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 21.1,
+   "score": 20.8,
    "confidence": "High",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 5.09,
+    "github_top_velocity": 4.78,
     "headline_hits": 2,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
@@ -309,12 +309,12 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 4.33,
+     "stars_per_day": 4.06,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.41,
+     "stars_per_day": 0.37,
      "url": "https://github.com/makedotfun/prize-escrow"
     },
     {
@@ -336,11 +336,11 @@
   },
   {
    "narrative": "Consumer & Social",
-   "score": 9.4,
+   "score": 8.9,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 9.45,
+    "github_top_velocity": 8.9,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -349,17 +349,17 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 7.6,
+     "stars_per_day": 7.12,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.97,
+     "stars_per_day": 0.94,
      "url": "https://github.com/askglyph/glyph"
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.64,
+     "stars_per_day": 0.6,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
@@ -380,7 +380,7 @@
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 0.89,
+    "github_top_velocity": 0.87,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -389,7 +389,7 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 0.89,
+     "stars_per_day": 0.87,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

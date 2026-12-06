@@ -24,10 +24,10 @@
   "full_name": "qubitsolana/solanaqubit",
   "url": "https://github.com/qubitsolana/solanaqubit",
   "description": "Solana Qubit payment backend, protected vault programs, and client SDK.",
-  "stars": 147,
+  "stars": 146,
   "created": "2026-12-03T07:57:07Z",
   "language": "TypeScript",
-  "stars_per_day": 73.5,
+  "stars_per_day": 73.0,
   "age_days": 2,
   "topics": [],
   "flag": "brand-impersonation"

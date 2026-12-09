@@ -6,8 +6,8 @@
   "stars": 145,
   "created": "2026-12-03T07:57:07Z",
   "language": "TypeScript",
-  "stars_per_day": 29.0,
-  "age_days": 5,
+  "stars_per_day": 24.17,
+  "age_days": 6,
   "topics": [],
   "flag": "brand-impersonation"
  },
@@ -18,8 +18,8 @@
   "stars": 49,
   "created": "2026-12-04T03:44:00Z",
   "language": "Python",
-  "stars_per_day": 12.25,
-  "age_days": 4,
+  "stars_per_day": 9.8,
+  "age_days": 5,
   "topics": [
    "auto-withdraw-bot",
    "bot-crypto",

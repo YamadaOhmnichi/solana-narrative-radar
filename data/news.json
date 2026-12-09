@@ -1,6 +1,11 @@
 {
  "cointelegraph": [
   {
+   "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+   "pub": "Wed, 09 Dec 2026 03:20:41 +0000",
+   "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
    "pub": "Fri, 04 Dec 2026 20:39:45 +0000",
    "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
@@ -54,14 +59,81 @@
    "title": "Formation Securities plans Solana stock trading venue under SEC exemption",
    "pub": "Mon, 09 Nov 2026 19:52:34 +0000",
    "link": "https://cointelegraph.com/news/formation-securities-solana-stock-trading-venue-sec-exemption?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  }
+ ],
+ "decrypt": [
+  {
+   "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "pub": "Wed, 09 Dec 2026 09:49:02 +0000",
+   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
   },
   {
-   "title": "Solana\u2019s Shanghai event halted over unauthorized promotion: Report",
-   "pub": "Fri, 06 Nov 2026 12:15:28 +0000",
-   "link": "https://cointelegraph.com/news/solana-shanghai-event-halted-unauthorized-promotion?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "pub": "Tue, 08 Dec 2026 21:46:03 +0000",
+   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash"
+  },
+  {
+   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "pub": "Tue, 08 Dec 2026 20:36:02 +0000",
+   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security"
+  },
+  {
+   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+   "pub": "Tue, 08 Dec 2026 19:46:03 +0000",
+   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
+  },
+  {
+   "title": "The Fed Will Decide on Interest Rates Tomorrow: Here\u2019s What to Expect",
+   "pub": "Tue, 08 Dec 2026 19:16:03 +0000",
+   "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+  },
+  {
+   "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+   "pub": "Tue, 08 Dec 2026 18:36:03 +0000",
+   "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development"
+  },
+  {
+   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "pub": "Tue, 08 Dec 2026 17:54:43 +0000",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt"
+  },
+  {
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "pub": "Tue, 08 Dec 2026 16:17:19 +0000",
+   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend"
+  },
+  {
+   "title": "MetaMask Wants to Be Where Your Paycheck Lands\u2014Starting in Brazil and the US",
+   "pub": "Tue, 08 Dec 2026 14:01:02 +0000",
+   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us"
+  },
+  {
+   "title": "Morning Minute: The Institutions Back Bitcoin\u2019s Quantum Defense Plan",
+   "pub": "Tue, 08 Dec 2026 13:18:00 +0000",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+  },
+  {
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "pub": "Tue, 08 Dec 2026 11:59:29 +0000",
+   "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report"
+  },
+  {
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "pub": "Tue, 08 Dec 2026 10:52:16 +0000",
+   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+   "pub": "Wed, 09 Dec 2026 10:51:03 +0000",
+   "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+   "pub": "Tue, 08 Dec 2026 19:36:24 +0000",
+   "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "France\u2019s DeFi liability proposal could leave platforms paying",
    "pub": "Sun, 06 Dec 2026 14:00:00 +0000",
@@ -111,16 +183,6 @@
    "title": "Sky lender proposes buyback of up to $50M to fund stUSDS withdrawals",
    "pub": "Tue, 24 Nov 2026 13:43:46 +0000",
    "link": "https://cointelegraph.com/news/sky-community-proposes-50m-buybacks-stusds-liquidity-crisis?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "The future of onchain FX could start with users, not institutional liquidity",
-   "pub": "Sun, 22 Nov 2026 14:30:00 +0000",
-   "link": "https://cointelegraph.com/opinion/future-onchain-fx-could-start-with-users-not-institutional-liquidity?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Ethereum\u2019s new DeFi security tool raises questions over censorship",
-   "pub": "Thu, 19 Nov 2026 13:30:00 +0000",
-   "link": "https://cointelegraph.com/magazine/ethereums-new-defi-security-tool-raises-questions-over-censorship?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

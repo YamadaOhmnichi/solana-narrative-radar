@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T03:04:06+00:00",
+ "generated_at": "2026-12-10T22:47:04+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 253.7,
+   "score": 238.4,
    "confidence": "High",
    "evidence": {
     "github_repos": 50,
-    "github_top_velocity": 189.72,
+    "github_top_velocity": 174.44,
     "headline_hits": 8,
     "sample_headlines": [
      "Formation Securities plans Solana stock trading venue under SEC exemption",
@@ -20,12 +20,12 @@
    "member_repos": [
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 128.11,
+     "stars_per_day": 115.2,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 14.75,
+     "stars_per_day": 13.62,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
@@ -40,18 +40,18 @@
     },
     {
      "full_name": "muhammad-a-khan/sqlana",
-     "stars_per_day": 8.17,
+     "stars_per_day": 7.0,
      "url": "https://github.com/muhammad-a-khan/sqlana"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 209.0,
+   "score": 180.6,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 52,
-    "github_top_velocity": 209.02,
+    "github_top_velocity": 180.64,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -60,18 +60,13 @@
    "member_repos": [
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 128.11,
+     "stars_per_day": 115.2,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
      "full_name": "sPennington55/solana-pumpfun-jito-sniper",
-     "stars_per_day": 27.0,
+     "stars_per_day": 18.0,
      "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
-    },
-    {
-     "full_name": "sPennington55/solana-rent-reclaim-cli-sniper",
-     "stars_per_day": 16.5,
-     "url": "https://github.com/sPennington55/solana-rent-reclaim-cli-sniper"
     },
     {
      "full_name": "ademgokce1/solana-token-swap-tutorial",
@@ -82,37 +77,37 @@
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
      "stars_per_day": 12.62,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "sPennington55/solana-rent-reclaim-cli-sniper",
+     "stars_per_day": 11.0,
+     "url": "https://github.com/sPennington55/solana-rent-reclaim-cli-sniper"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 123.7,
+   "score": 100.8,
    "confidence": "High",
    "evidence": {
     "github_repos": 16,
-    "github_top_velocity": 90.34,
+    "github_top_velocity": 74.19,
     "headline_hits": 1,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
     ],
-    "market_avg_7d_pct": -12.67,
+    "market_avg_7d_pct": -9.28,
     "sources_confirming": 2
    },
    "member_repos": [
     {
      "full_name": "sPennington55/solana-pumpfun-jito-sniper",
-     "stars_per_day": 27.0,
+     "stars_per_day": 18.0,
      "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
     },
     {
-     "full_name": "sPennington55/solana-rent-reclaim-cli-sniper",
-     "stars_per_day": 16.5,
-     "url": "https://github.com/sPennington55/solana-rent-reclaim-cli-sniper"
-    },
-    {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 14.75,
+     "stars_per_day": 13.62,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
@@ -121,19 +116,24 @@
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
+     "full_name": "sPennington55/solana-rent-reclaim-cli-sniper",
+     "stars_per_day": 11.0,
+     "url": "https://github.com/sPennington55/solana-rent-reclaim-cli-sniper"
+    },
+    {
      "full_name": "QuantumOrb/QuantOrb",
-     "stars_per_day": 8.05,
+     "stars_per_day": 7.91,
      "url": "https://github.com/QuantumOrb/QuantOrb"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 91.8,
+   "score": 70.1,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 21,
-    "github_top_velocity": 83.83,
+    "github_repos": 22,
+    "github_top_velocity": 62.12,
     "headline_hits": 1,
     "sample_headlines": [
      "DTCC Plans Solana Expansion as Wallet Rules Limit Access"
@@ -144,43 +144,43 @@
    "member_repos": [
     {
      "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 57.5,
+     "stars_per_day": 38.33,
      "url": "https://github.com/groupatagde1982/cairnbook"
     },
     {
      "full_name": "ninamoll2023/Checker-Mnemonic",
-     "stars_per_day": 15.33,
+     "stars_per_day": 13.14,
      "url": "https://github.com/ninamoll2023/Checker-Mnemonic"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 6.0,
+     "stars_per_day": 5.76,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 3.25,
+     "stars_per_day": 3.1,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
-     "full_name": "falqonwallet/falqon",
-     "stars_per_day": 0.5,
-     "url": "https://github.com/falqonwallet/falqon"
+     "full_name": "nibblescreative-afk/darkseek",
+     "stars_per_day": 0.45,
+     "url": "https://github.com/nibblescreative-afk/darkseek"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 50.8,
+   "score": 58.7,
    "confidence": "High",
    "evidence": {
-    "github_repos": 19,
-    "github_top_velocity": 26.77,
-    "headline_hits": 3,
+    "github_repos": 20,
+    "github_top_velocity": 26.7,
+    "headline_hits": 4,
     "sample_headlines": [
-     "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
-     "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-     "BNB Chain details new layer-1 for trading, private finance and AI"
+     "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+     "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+     "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -193,38 +193,38 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 6.0,
+     "stars_per_day": 5.76,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "teraus111/web3-agent-kit-solana-trading",
-     "stars_per_day": 3.53,
+     "stars_per_day": 3.45,
      "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
     },
     {
-     "full_name": "fonecc/web3-agent-skills",
-     "stars_per_day": 1.5,
-     "url": "https://github.com/fonecc/web3-agent-skills"
+     "full_name": "57blocks/ai-security-audit",
+     "stars_per_day": 1.86,
+     "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
-     "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 1.08,
-     "url": "https://github.com/57blocks/ai-security-audit"
+     "full_name": "fonecc/web3-agent-skills",
+     "stars_per_day": 1.0,
+     "url": "https://github.com/fonecc/web3-agent-skills"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 40.3,
+   "score": 48.5,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 16.29,
-    "headline_hits": 3,
+    "github_top_velocity": 16.53,
+    "headline_hits": 4,
     "sample_headlines": [
      "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-     "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-     "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report"
+     "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+     "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -236,18 +236,18 @@
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
-     "full_name": "fonecc/web3-agent-skills",
-     "stars_per_day": 1.5,
-     "url": "https://github.com/fonecc/web3-agent-skills"
-    },
-    {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 1.08,
+     "stars_per_day": 1.86,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
+     "full_name": "fonecc/web3-agent-skills",
+     "stars_per_day": 1.0,
+     "url": "https://github.com/fonecc/web3-agent-skills"
+    },
+    {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 0.5,
+     "stars_per_day": 0.47,
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
@@ -258,17 +258,45 @@
    ]
   },
   {
+   "narrative": "RWA & Tokenization",
+   "score": 32.1,
+   "confidence": "Medium",
+   "evidence": {
+    "github_repos": 2,
+    "github_top_velocity": 0.14,
+    "headline_hits": 4,
+    "sample_headlines": [
+     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
+     "Morning Minute: The Fed Hikes, Provides Forward Guidance"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 1
+   },
+   "member_repos": [
+    {
+     "full_name": "FoundationStoneAlgorithms/TokenWork",
+     "stars_per_day": 0.09,
+     "url": "https://github.com/FoundationStoneAlgorithms/TokenWork"
+    },
+    {
+     "full_name": "Hymetdotfun/hymet",
+     "stars_per_day": 0.05,
+     "url": "https://github.com/Hymetdotfun/hymet"
+    }
+   ]
+  },
+  {
    "narrative": "Payments & Stablecoins",
-   "score": 28.1,
+   "score": 20.0,
    "confidence": "High",
    "evidence": {
-    "github_repos": 7,
-    "github_top_velocity": 4.07,
-    "headline_hits": 3,
+    "github_repos": 8,
+    "github_top_velocity": 4.0,
+    "headline_hits": 2,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-     "Zelle picks Solana for ZelleUSD stablecoin and international payments",
-     "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad"
+     "Zelle picks Solana for ZelleUSD stablecoin and international payments"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -276,12 +304,12 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 3.25,
+     "stars_per_day": 3.1,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.33,
+     "stars_per_day": 0.35,
      "url": "https://github.com/makedotfun/prize-escrow"
     },
     {
@@ -291,7 +319,7 @@
     },
     {
      "full_name": "tata870333-sudo/solana-rebalancer-python",
-     "stars_per_day": 0.14,
+     "stars_per_day": 0.12,
      "url": "https://github.com/tata870333-sudo/solana-rebalancer-python"
     },
     {
@@ -302,41 +330,12 @@
    ]
   },
   {
-   "narrative": "RWA & Tokenization",
-   "score": 24.2,
-   "confidence": "Medium",
-   "evidence": {
-    "github_repos": 2,
-    "github_top_velocity": 0.16,
-    "headline_hits": 3,
-    "sample_headlines": [
-     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
-     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-     "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 1
-   },
-   "member_repos": [
-    {
-     "full_name": "FoundationStoneAlgorithms/TokenWork",
-     "stars_per_day": 0.1,
-     "url": "https://github.com/FoundationStoneAlgorithms/TokenWork"
-    },
-    {
-     "full_name": "Hymetdotfun/hymet",
-     "stars_per_day": 0.06,
-     "url": "https://github.com/Hymetdotfun/hymet"
-    }
-   ]
-  },
-  {
    "narrative": "Consumer & Social",
-   "score": 7.5,
+   "score": 7.2,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 7.46,
+    "github_top_velocity": 7.17,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -345,17 +344,17 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 6.0,
+     "stars_per_day": 5.76,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.84,
+     "stars_per_day": 0.82,
      "url": "https://github.com/askglyph/glyph"
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.47,
+     "stars_per_day": 0.45,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
@@ -365,7 +364,7 @@
     },
     {
      "full_name": "Hymetdotfun/hymet",
-     "stars_per_day": 0.06,
+     "stars_per_day": 0.05,
      "url": "https://github.com/Hymetdotfun/hymet"
     }
    ]
@@ -376,7 +375,7 @@
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 0.79,
+    "github_top_velocity": 0.77,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -385,7 +384,7 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 0.79,
+     "stars_per_day": 0.77,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

@@ -6,8 +6,8 @@
   "stars": 144,
   "created": "2026-12-03T07:57:07Z",
   "language": "TypeScript",
-  "stars_per_day": 20.57,
-  "age_days": 7,
+  "stars_per_day": 18.0,
+  "age_days": 8,
   "topics": [],
   "flag": "brand-impersonation"
  },
@@ -18,8 +18,8 @@
   "stars": 49,
   "created": "2026-12-04T03:44:00Z",
   "language": "Python",
-  "stars_per_day": 8.17,
-  "age_days": 6,
+  "stars_per_day": 7.0,
+  "age_days": 7,
   "topics": [
    "auto-withdraw-bot",
    "bot-crypto",
@@ -31,5 +31,17 @@
    "sushiswap-pool-drainer-2025"
   ],
   "flag": "malware-pattern"
+ },
+ {
+  "full_name": "solana-program/pq-key-registry",
+  "url": "https://github.com/solana-program/pq-key-registry",
+  "description": "Solana's Post-Quantum key registry program",
+  "stars": 2,
+  "created": "2026-12-01T19:21:25Z",
+  "language": "Rust",
+  "stars_per_day": 0.22,
+  "age_days": 9,
+  "topics": [],
+  "flag": "brand-impersonation"
  }
 ]

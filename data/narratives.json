@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T09:36:52+00:00",
+ "generated_at": "2026-12-13T04:28:28+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 218.5,
+   "score": 294.1,
    "confidence": "High",
    "evidence": {
-    "github_repos": 49,
-    "github_top_velocity": 154.48,
+    "github_repos": 50,
+    "github_top_velocity": 230.1,
     "headline_hits": 8,
     "sample_headlines": [
      "Formation Securities plans Solana stock trading venue under SEC exemption",
@@ -20,38 +20,38 @@
    "member_repos": [
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 104.64,
+     "stars_per_day": 95.83,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
+     "full_name": "blsssdsavip/ai-trading-desk",
+     "stars_per_day": 90.0,
+     "url": "https://github.com/blsssdsavip/ai-trading-desk"
+    },
+    {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 12.57,
+     "stars_per_day": 11.73,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 11.0,
+     "stars_per_day": 10.31,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "ademgokce1/solana-token-swap-tutorial",
-     "stars_per_day": 10.93,
+     "stars_per_day": 10.25,
      "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
-    },
-    {
-     "full_name": "muhammad-a-khan/sqlana",
-     "stars_per_day": 4.56,
-     "url": "https://github.com/muhammad-a-khan/sqlana"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 153.6,
+   "score": 232.5,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 51,
-    "github_top_velocity": 153.59,
+    "github_repos": 54,
+    "github_top_velocity": 232.54,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -60,18 +60,13 @@
    "member_repos": [
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 104.64,
+     "stars_per_day": 95.83,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 11.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "ademgokce1/solana-token-swap-tutorial",
-     "stars_per_day": 10.93,
-     "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
+     "full_name": "blsssdsavip/ai-trading-desk",
+     "stars_per_day": 90.0,
+     "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "sPennington55/solana-pumpfun-jito-sniper",
@@ -79,36 +74,80 @@
      "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
     },
     {
-     "full_name": "sPennington55/solana-rent-reclaim-cli-sniper",
-     "stars_per_day": 6.6,
-     "url": "https://github.com/sPennington55/solana-rent-reclaim-cli-sniper"
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 10.31,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "ademgokce1/solana-token-swap-tutorial",
+     "stars_per_day": 10.25,
+     "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
+    }
+   ]
+  },
+  {
+   "narrative": "AI Agents on Solana",
+   "score": 151.1,
+   "confidence": "High",
+   "evidence": {
+    "github_repos": 21,
+    "github_top_velocity": 111.08,
+    "headline_hits": 5,
+    "sample_headlines": [
+     "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+     "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+     "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 2
+   },
+   "member_repos": [
+    {
+     "full_name": "blsssdsavip/ai-trading-desk",
+     "stars_per_day": 90.0,
+     "url": "https://github.com/blsssdsavip/ai-trading-desk"
+    },
+    {
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 10.31,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "setyamickala/airdrop-agent",
+     "stars_per_day": 5.26,
+     "url": "https://github.com/setyamickala/airdrop-agent"
+    },
+    {
+     "full_name": "57blocks/ai-security-audit",
+     "stars_per_day": 2.46,
+     "url": "https://github.com/57blocks/ai-security-audit"
+    },
+    {
+     "full_name": "askglyph/glyph",
+     "stars_per_day": 0.78,
+     "url": "https://github.com/askglyph/glyph"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 78.0,
+   "score": 69.1,
    "confidence": "High",
    "evidence": {
-    "github_repos": 17,
-    "github_top_velocity": 59.49,
+    "github_repos": 16,
+    "github_top_velocity": 46.94,
     "headline_hits": 1,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
     ],
-    "market_avg_7d_pct": 5.23,
+    "market_avg_7d_pct": 7.1,
     "sources_confirming": 2
    },
    "member_repos": [
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 12.57,
+     "stars_per_day": 11.73,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
-    },
-    {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 11.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "sPennington55/solana-pumpfun-jito-sniper",
@@ -116,24 +155,29 @@
      "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
     },
     {
-     "full_name": "QuantumOrb/QuantOrb",
-     "stars_per_day": 7.81,
-     "url": "https://github.com/QuantumOrb/QuantOrb"
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 10.31,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "sPennington55/solana-rent-reclaim-cli-sniper",
      "stars_per_day": 6.6,
      "url": "https://github.com/sPennington55/solana-rent-reclaim-cli-sniper"
+    },
+    {
+     "full_name": "setyamickala/airdrop-agent",
+     "stars_per_day": 5.26,
+     "url": "https://github.com/setyamickala/airdrop-agent"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 58.2,
+   "score": 51.0,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 20,
-    "github_top_velocity": 50.24,
+    "github_top_velocity": 42.95,
     "headline_hits": 1,
     "sample_headlines": [
      "DTCC Plans Solana Expansion as Wallet Rules Limit Access"
@@ -144,12 +188,12 @@
    "member_repos": [
     {
      "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 28.75,
+     "stars_per_day": 23.0,
      "url": "https://github.com/groupatagde1982/cairnbook"
     },
     {
      "full_name": "ninamoll2023/Checker-Mnemonic",
-     "stars_per_day": 11.62,
+     "stars_per_day": 10.33,
      "url": "https://github.com/ninamoll2023/Checker-Mnemonic"
     },
     {
@@ -159,67 +203,23 @@
     },
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 3.0,
+     "stars_per_day": 2.87,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.43,
+     "stars_per_day": 0.41,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     }
    ]
   },
   {
-   "narrative": "AI Agents on Solana",
-   "score": 57.0,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 20,
-    "github_top_velocity": 25.01,
-    "headline_hits": 4,
-    "sample_headlines": [
-     "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-     "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-     "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 11.0,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 5.26,
-     "url": "https://github.com/setyamickala/airdrop-agent"
-    },
-    {
-     "full_name": "teraus111/web3-agent-kit-solana-trading",
-     "stars_per_day": 3.39,
-     "url": "https://github.com/teraus111/web3-agent-kit-solana-trading"
-    },
-    {
-     "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.38,
-     "url": "https://github.com/57blocks/ai-security-audit"
-    },
-    {
-     "full_name": "askglyph/glyph",
-     "stars_per_day": 0.79,
-     "url": "https://github.com/askglyph/glyph"
-    }
-   ]
-  },
-  {
    "narrative": "Security & Threats",
-   "score": 47.1,
+   "score": 46.3,
    "confidence": "High",
    "evidence": {
     "github_repos": 14,
-    "github_top_velocity": 15.12,
+    "github_top_velocity": 14.33,
     "headline_hits": 4,
     "sample_headlines": [
      "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
@@ -232,22 +232,22 @@
    "member_repos": [
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 11.0,
+     "stars_per_day": 10.31,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.38,
+     "stars_per_day": 2.46,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
      "full_name": "fonecc/web3-agent-skills",
-     "stars_per_day": 0.75,
+     "stars_per_day": 0.6,
      "url": "https://github.com/fonecc/web3-agent-skills"
     },
     {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 0.44,
+     "stars_per_day": 0.41,
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
@@ -263,7 +263,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 2,
-    "github_top_velocity": 0.14,
+    "github_top_velocity": 0.13,
     "headline_hits": 3,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
@@ -276,7 +276,7 @@
    "member_repos": [
     {
      "full_name": "FoundationStoneAlgorithms/TokenWork",
-     "stars_per_day": 0.09,
+     "stars_per_day": 0.08,
      "url": "https://github.com/FoundationStoneAlgorithms/TokenWork"
     },
     {
@@ -288,11 +288,11 @@
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 19.8,
+   "score": 19.6,
    "confidence": "High",
    "evidence": {
-    "github_repos": 7,
-    "github_top_velocity": 3.82,
+    "github_repos": 6,
+    "github_top_velocity": 3.65,
     "headline_hits": 2,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
@@ -304,12 +304,12 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 3.0,
+     "stars_per_day": 2.87,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.34,
+     "stars_per_day": 0.33,
      "url": "https://github.com/makedotfun/prize-escrow"
     },
     {
@@ -319,7 +319,7 @@
     },
     {
      "full_name": "tata870333-sudo/solana-rebalancer-python",
-     "stars_per_day": 0.11,
+     "stars_per_day": 0.1,
      "url": "https://github.com/tata870333-sudo/solana-rebalancer-python"
     },
     {
@@ -335,7 +335,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 6.61,
+    "github_top_velocity": 6.58,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -349,12 +349,12 @@
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.79,
+     "stars_per_day": 0.78,
      "url": "https://github.com/askglyph/glyph"
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.43,
+     "stars_per_day": 0.41,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {

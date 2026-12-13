@@ -6,8 +6,8 @@
   "stars": 143,
   "created": "2026-12-03T07:57:07Z",
   "language": "TypeScript",
-  "stars_per_day": 15.89,
-  "age_days": 9,
+  "stars_per_day": 14.3,
+  "age_days": 10,
   "topics": [],
   "flag": "brand-impersonation"
  },
@@ -39,8 +39,8 @@
   "stars": 2,
   "created": "2026-12-01T19:21:25Z",
   "language": "Rust",
-  "stars_per_day": 0.18,
-  "age_days": 11,
+  "stars_per_day": 0.17,
+  "age_days": 12,
   "topics": [],
   "flag": "brand-impersonation"
  }

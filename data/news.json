@@ -1,6 +1,11 @@
 {
  "cointelegraph": [
   {
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
+   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
    "pub": "Wed, 09 Dec 2026 03:20:41 +0000",
    "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
@@ -54,14 +59,14 @@
    "title": "DTCC Plans Solana Expansion as Wallet Rules Limit Access",
    "pub": "Thu, 12 Nov 2026 20:07:41 +0000",
    "link": "https://cointelegraph.com/news/dtcc-plans-solana-expansion-wallet-rules-limit-access?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Formation Securities plans Solana stock trading venue under SEC exemption",
-   "pub": "Mon, 09 Nov 2026 19:52:34 +0000",
-   "link": "https://cointelegraph.com/news/formation-securities-solana-stock-trading-venue-sec-exemption?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
   }
  ],
  "decrypt": [
+  {
+   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "pub": "Sun, 13 Dec 2026 15:01:03 +0000",
+   "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix"
+  },
   {
    "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
    "pub": "Sat, 12 Dec 2026 15:01:03 +0000",
@@ -116,14 +121,14 @@
    "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
    "pub": "Thu, 10 Dec 2026 19:16:03 +0000",
    "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training"
-  },
-  {
-   "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-   "pub": "Thu, 10 Dec 2026 18:36:04 +0000",
-   "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
+   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "pub": "Wed, 09 Dec 2026 10:51:03 +0000",
@@ -178,11 +183,6 @@
    "title": "Sky proposes emergency vote on $25M transfer amid liquidity stress",
    "pub": "Thu, 26 Nov 2026 05:29:26 +0000",
    "link": "https://cointelegraph.com/news/sky-emergency-vote-25m-transfer-stusds-liquidity-stress?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Sky lender proposes buyback of up to $50M to fund stUSDS withdrawals",
-   "pub": "Tue, 24 Nov 2026 13:43:46 +0000",
-   "link": "https://cointelegraph.com/news/sky-community-proposes-50m-buybacks-stusds-liquidity-crisis?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

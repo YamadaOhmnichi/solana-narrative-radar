@@ -1,6 +1,11 @@
 {
  "cointelegraph": [
   {
+   "title": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market",
+   "pub": "Mon, 14 Dec 2026 10:50:07 +0000",
+   "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
@@ -54,14 +59,34 @@
    "title": "Zelle picks Solana for ZelleUSD stablecoin and international payments",
    "pub": "Mon, 16 Nov 2026 14:55:46 +0000",
    "link": "https://cointelegraph.com/news/zelle-solana-zelleusd-stablecoin-international-payments?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "DTCC Plans Solana Expansion as Wallet Rules Limit Access",
-   "pub": "Thu, 12 Nov 2026 20:07:41 +0000",
-   "link": "https://cointelegraph.com/news/dtcc-plans-solana-expansion-wallet-rules-limit-access?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
   }
  ],
  "decrypt": [
+  {
+   "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+   "pub": "Mon, 14 Dec 2026 13:28:36 +0000",
+   "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
+  },
+  {
+   "title": "Morning Minute: Washington Turns AI on the Hackers",
+   "pub": "Mon, 14 Dec 2026 13:03:28 +0000",
+   "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers"
+  },
+  {
+   "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+   "pub": "Mon, 14 Dec 2026 12:20:45 +0000",
+   "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware"
+  },
+  {
+   "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+   "pub": "Mon, 14 Dec 2026 11:28:37 +0000",
+   "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak"
+  },
+  {
+   "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+   "pub": "Mon, 14 Dec 2026 11:08:52 +0000",
+   "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility"
+  },
   {
    "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
    "pub": "Sun, 13 Dec 2026 15:01:03 +0000",
@@ -96,31 +121,6 @@
    "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
    "pub": "Fri, 11 Dec 2026 11:35:15 +0000",
    "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"
-  },
-  {
-   "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-   "pub": "Fri, 11 Dec 2026 10:01:56 +0000",
-   "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
-  },
-  {
-   "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-   "pub": "Thu, 10 Dec 2026 22:16:03 +0000",
-   "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
-  },
-  {
-   "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-   "pub": "Thu, 10 Dec 2026 21:07:22 +0000",
-   "link": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china"
-  },
-  {
-   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-   "pub": "Thu, 10 Dec 2026 19:46:03 +0000",
-   "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
-  },
-  {
-   "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-   "pub": "Thu, 10 Dec 2026 19:16:03 +0000",
-   "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training"
   }
  ],
  "cryptonews": [

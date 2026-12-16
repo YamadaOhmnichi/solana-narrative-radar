@@ -12,35 +12,14 @@
   "flag": "brand-impersonation"
  },
  {
-  "full_name": "jckhdhuat86/Solana-Drainer-Tool",
-  "url": "https://github.com/jckhdhuat86/Solana-Drainer-Tool",
-  "description": "Crypto Clipper is a cross-platform clipboard monitoring and builder tool for BTC, ETH, SOL, TRX, LTC, and DOGE address detection. Features include regex matching, address validation, activity logs, cu",
-  "stars": 49,
-  "created": "2026-12-04T03:44:00Z",
-  "language": "Python",
-  "stars_per_day": 4.08,
-  "age_days": 12,
-  "topics": [
-   "auto-withdraw-bot",
-   "bot-crypto",
-   "drainer-tools",
-   "guide-setup-auto-withdraw-bot",
-   "how-to-setup-auto-withdraw-bot",
-   "solana-crypto-draining",
-   "solflare",
-   "sushiswap-pool-drainer-2025"
-  ],
-  "flag": "malware-pattern"
- },
- {
   "full_name": "solana-program/pq-key-registry",
   "url": "https://github.com/solana-program/pq-key-registry",
   "description": "Solana's Post-Quantum key registry program",
   "stars": 2,
   "created": "2026-12-01T19:21:25Z",
   "language": "Rust",
-  "stars_per_day": 0.14,
-  "age_days": 14,
+  "stars_per_day": 0.13,
+  "age_days": 15,
   "topics": [],
   "flag": "brand-impersonation"
  }

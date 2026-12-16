@@ -1,57 +1,13 @@
 {
- "generated_at": "2026-12-15T13:57:34+00:00",
+ "generated_at": "2026-12-16T08:36:07+00:00",
  "narratives": [
   {
-   "narrative": "DeFi / Trading Infra",
-   "score": 328.0,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 53,
-    "github_top_velocity": 271.98,
-    "headline_hits": 7,
-    "sample_headlines": [
-     "Tether plans stake in Ethena Labs to widen its DeFi reach",
-     "France\u2019s DeFi liability proposal could leave platforms paying",
-     "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "dualswapbot-dev/solana-sniper-bot",
-     "stars_per_day": 94.0,
-     "url": "https://github.com/dualswapbot-dev/solana-sniper-bot"
-    },
-    {
-     "full_name": "Wangdev0/ebti",
-     "stars_per_day": 82.07,
-     "url": "https://github.com/Wangdev0/ebti"
-    },
-    {
-     "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 37.67,
-     "url": "https://github.com/blsssdsavip/ai-trading-desk"
-    },
-    {
-     "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 22.2,
-     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
-    },
-    {
-     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 10.35,
-     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
-    }
-   ]
-  },
-  {
    "narrative": "Dev Tooling & Infra",
-   "score": 277.8,
+   "score": 261.6,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 49,
-    "github_top_velocity": 277.83,
+    "github_repos": 48,
+    "github_top_velocity": 261.62,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -60,106 +16,106 @@
    "member_repos": [
     {
      "full_name": "sumjainceo/bitcode",
-     "stars_per_day": 122.0,
+     "stars_per_day": 123.0,
      "url": "https://github.com/sumjainceo/bitcode"
     },
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 82.07,
+     "stars_per_day": 76.47,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 37.67,
+     "stars_per_day": 28.5,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 9.17,
+     "stars_per_day": 8.68,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "ademgokce1/solana-token-swap-tutorial",
-     "stars_per_day": 9.11,
+     "stars_per_day": 8.63,
      "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
     }
    ]
   },
   {
-   "narrative": "Meme & Speculation",
-   "score": 165.5,
-   "confidence": "Medium",
+   "narrative": "DeFi / Trading Infra",
+   "score": 223.2,
+   "confidence": "High",
    "evidence": {
-    "github_repos": 18,
-    "github_top_velocity": 153.21,
-    "headline_hits": 1,
+    "github_repos": 53,
+    "github_top_velocity": 159.18,
+    "headline_hits": 8,
     "sample_headlines": [
-     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
+     "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+     "Tether plans stake in Ethena Labs to widen its DeFi reach",
+     "France\u2019s DeFi liability proposal could leave platforms paying"
     ],
-    "market_avg_7d_pct": -2.16,
-    "sources_confirming": 1
+    "market_avg_7d_pct": null,
+    "sources_confirming": 2
    },
    "member_repos": [
     {
-     "full_name": "dualswapbot-dev/solana-sniper-bot",
-     "stars_per_day": 94.0,
-     "url": "https://github.com/dualswapbot-dev/solana-sniper-bot"
+     "full_name": "Wangdev0/ebti",
+     "stars_per_day": 76.47,
+     "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+     "full_name": "blsssdsavip/ai-trading-desk",
+     "stars_per_day": 28.5,
+     "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 22.2,
+     "stars_per_day": 18.5,
      "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 10.35,
+     "stars_per_day": 9.78,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 9.17,
+     "stars_per_day": 8.68,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "sPennington55/solana-pumpfun-jito-sniper",
-     "stars_per_day": 6.75,
-     "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 155.0,
+   "score": 145.6,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 19,
-    "github_top_velocity": 146.97,
-    "headline_hits": 1,
-    "sample_headlines": [
-     "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed"
-    ],
+    "github_repos": 20,
+    "github_top_velocity": 145.62,
+    "headline_hits": 0,
+    "sample_headlines": [],
     "market_avg_7d_pct": null,
     "sources_confirming": 1
    },
    "member_repos": [
     {
      "full_name": "sumjainceo/bitcode",
-     "stars_per_day": 122.0,
+     "stars_per_day": 123.0,
      "url": "https://github.com/sumjainceo/bitcode"
     },
     {
      "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 16.43,
+     "stars_per_day": 14.38,
      "url": "https://github.com/groupatagde1982/cairnbook"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.69,
+     "stars_per_day": 4.52,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 2.64,
+     "stars_per_day": 2.54,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
@@ -171,16 +127,16 @@
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 88.3,
+   "score": 78.5,
    "confidence": "High",
    "evidence": {
-    "github_repos": 20,
-    "github_top_velocity": 56.35,
+    "github_repos": 22,
+    "github_top_velocity": 46.51,
     "headline_hits": 4,
     "sample_headlines": [
-     "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-     "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-     "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies"
+     "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+     "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+     "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -188,43 +144,85 @@
    "member_repos": [
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 37.67,
+     "stars_per_day": 28.5,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 9.17,
+     "stars_per_day": 8.68,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.69,
+     "stars_per_day": 4.52,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.31,
+     "stars_per_day": 2.26,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.74,
+     "stars_per_day": 0.72,
      "url": "https://github.com/askglyph/glyph"
     }
    ]
   },
   {
+   "narrative": "Meme & Speculation",
+   "score": 65.6,
+   "confidence": "Medium",
+   "evidence": {
+    "github_repos": 15,
+    "github_top_velocity": 51.88,
+    "headline_hits": 1,
+    "sample_headlines": [
+     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
+    ],
+    "market_avg_7d_pct": -2.84,
+    "sources_confirming": 1
+   },
+   "member_repos": [
+    {
+     "full_name": "akshaykdm40-debug/solana-sniper-bot",
+     "stars_per_day": 18.5,
+     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
+    },
+    {
+     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+     "stars_per_day": 9.78,
+     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
+    },
+    {
+     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
+     "stars_per_day": 8.68,
+     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "sPennington55/solana-pumpfun-jito-sniper",
+     "stars_per_day": 6.0,
+     "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
+    },
+    {
+     "full_name": "setyamickala/airdrop-agent",
+     "stars_per_day": 4.52,
+     "url": "https://github.com/setyamickala/airdrop-agent"
+    }
+   ]
+  },
+  {
    "narrative": "Security & Threats",
-   "score": 68.6,
+   "score": 60.1,
    "confidence": "High",
    "evidence": {
-    "github_repos": 12,
-    "github_top_velocity": 12.64,
-    "headline_hits": 7,
+    "github_repos": 13,
+    "github_top_velocity": 12.1,
+    "headline_hits": 6,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
      "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-     "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims"
+     "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -232,12 +230,12 @@
    "member_repos": [
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 9.17,
+     "stars_per_day": 8.68,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.31,
+     "stars_per_day": 2.26,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
@@ -247,28 +245,56 @@
     },
     {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 0.37,
+     "stars_per_day": 0.35,
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
      "full_name": "BadmonLano/meme-sniper",
-     "stars_per_day": 0.1,
+     "stars_per_day": 0.09,
      "url": "https://github.com/BadmonLano/meme-sniper"
     }
    ]
   },
   {
+   "narrative": "RWA & Tokenization",
+   "score": 24.1,
+   "confidence": "Medium",
+   "evidence": {
+    "github_repos": 2,
+    "github_top_velocity": 0.12,
+    "headline_hits": 3,
+    "sample_headlines": [
+     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
+     "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 1
+   },
+   "member_repos": [
+    {
+     "full_name": "FoundationStoneAlgorithms/TokenWork",
+     "stars_per_day": 0.07,
+     "url": "https://github.com/FoundationStoneAlgorithms/TokenWork"
+    },
+    {
+     "full_name": "Hymetdotfun/hymet",
+     "stars_per_day": 0.05,
+     "url": "https://github.com/Hymetdotfun/hymet"
+    }
+   ]
+  },
+  {
    "narrative": "Payments & Stablecoins",
-   "score": 27.4,
+   "score": 19.3,
    "confidence": "High",
    "evidence": {
     "github_repos": 7,
-    "github_top_velocity": 3.39,
-    "headline_hits": 3,
+    "github_top_velocity": 3.27,
+    "headline_hits": 2,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-     "Zelle picks Solana for ZelleUSD stablecoin and international payments",
-     "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors"
+     "Zelle picks Solana for ZelleUSD stablecoin and international payments"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -276,17 +302,17 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 2.64,
+     "stars_per_day": 2.54,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.32,
+     "stars_per_day": 0.31,
      "url": "https://github.com/makedotfun/prize-escrow"
     },
     {
      "full_name": "orrery-node/orrery",
-     "stars_per_day": 0.21,
+     "stars_per_day": 0.2,
      "url": "https://github.com/orrery-node/orrery"
     },
     {
@@ -302,41 +328,12 @@
    ]
   },
   {
-   "narrative": "RWA & Tokenization",
-   "score": 24.1,
-   "confidence": "Medium",
-   "evidence": {
-    "github_repos": 2,
-    "github_top_velocity": 0.13,
-    "headline_hits": 3,
-    "sample_headlines": [
-     "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
-     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-     "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 1
-   },
-   "member_repos": [
-    {
-     "full_name": "FoundationStoneAlgorithms/TokenWork",
-     "stars_per_day": 0.08,
-     "url": "https://github.com/FoundationStoneAlgorithms/TokenWork"
-    },
-    {
-     "full_name": "Hymetdotfun/hymet",
-     "stars_per_day": 0.05,
-     "url": "https://github.com/Hymetdotfun/hymet"
-    }
-   ]
-  },
-  {
    "narrative": "Consumer & Social",
-   "score": 5.9,
+   "score": 5.7,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 5.91,
+    "github_top_velocity": 5.72,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -345,12 +342,12 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.69,
+     "stars_per_day": 4.52,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.74,
+     "stars_per_day": 0.72,
      "url": "https://github.com/askglyph/glyph"
     },
     {
@@ -376,7 +373,7 @@
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 0.69,
+    "github_top_velocity": 0.68,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -385,7 +382,7 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 0.69,
+     "stars_per_day": 0.68,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

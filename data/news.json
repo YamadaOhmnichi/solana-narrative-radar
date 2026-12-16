@@ -63,6 +63,56 @@
  ],
  "decrypt": [
   {
+   "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+   "pub": "Tue, 15 Dec 2026 22:32:00 +0000",
+   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead"
+  },
+  {
+   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+   "pub": "Tue, 15 Dec 2026 20:46:03 +0000",
+   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+  },
+  {
+   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+   "pub": "Tue, 15 Dec 2026 20:26:28 +0000",
+   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips"
+  },
+  {
+   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+   "pub": "Tue, 15 Dec 2026 19:16:03 +0000",
+   "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal"
+  },
+  {
+   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+   "pub": "Tue, 15 Dec 2026 18:46:03 +0000",
+   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
+  },
+  {
+   "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+   "pub": "Tue, 15 Dec 2026 18:16:03 +0000",
+   "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying"
+  },
+  {
+   "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+   "pub": "Tue, 15 Dec 2026 17:29:27 +0000",
+   "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt"
+  },
+  {
+   "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+   "pub": "Tue, 15 Dec 2026 17:15:36 +0000",
+   "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next"
+  },
+  {
+   "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+   "pub": "Tue, 15 Dec 2026 15:54:09 +0000",
+   "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps"
+  },
+  {
+   "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+   "pub": "Tue, 15 Dec 2026 14:01:02 +0000",
+   "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+  },
+  {
    "title": "Morning Minute: Will Clavicular Save Bitcoin?",
    "pub": "Tue, 15 Dec 2026 13:38:39 +0000",
    "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin"
@@ -71,59 +121,14 @@
    "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
    "pub": "Tue, 15 Dec 2026 11:50:46 +0000",
    "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
-  },
-  {
-   "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-   "pub": "Tue, 15 Dec 2026 11:11:07 +0000",
-   "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims"
-  },
-  {
-   "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-   "pub": "Tue, 15 Dec 2026 10:40:27 +0000",
-   "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto"
-  },
-  {
-   "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-   "pub": "Mon, 14 Dec 2026 22:36:03 +0000",
-   "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
-  },
-  {
-   "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-   "pub": "Mon, 14 Dec 2026 22:09:44 +0000",
-   "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors"
-  },
-  {
-   "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-   "pub": "Mon, 14 Dec 2026 20:36:02 +0000",
-   "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time"
-  },
-  {
-   "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-   "pub": "Mon, 14 Dec 2026 19:36:04 +0000",
-   "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak"
-  },
-  {
-   "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-   "pub": "Mon, 14 Dec 2026 19:09:41 +0000",
-   "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day"
-  },
-  {
-   "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-   "pub": "Mon, 14 Dec 2026 17:46:03 +0000",
-   "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach"
-  },
-  {
-   "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-   "pub": "Mon, 14 Dec 2026 17:21:18 +0000",
-   "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui"
-  },
-  {
-   "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-   "pub": "Mon, 14 Dec 2026 17:06:54 +0000",
-   "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+   "pub": "Tue, 15 Dec 2026 21:10:26 +0000",
+   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
@@ -178,11 +183,6 @@
    "title": "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report",
    "pub": "Thu, 26 Nov 2026 05:53:08 +0000",
    "link": "https://cointelegraph.com/news/uk-fca-defi-regulation-binance-hack?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Sky proposes emergency vote on $25M transfer amid liquidity stress",
-   "pub": "Thu, 26 Nov 2026 05:29:26 +0000",
-   "link": "https://cointelegraph.com/news/sky-emergency-vote-25m-transfer-stusds-liquidity-stress?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

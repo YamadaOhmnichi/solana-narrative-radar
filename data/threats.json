@@ -3,11 +3,11 @@
   "full_name": "qubitsolana/solanaqubit",
   "url": "https://github.com/qubitsolana/solanaqubit",
   "description": "Solana Qubit payment backend, protected vault programs, and client SDK.",
-  "stars": 143,
+  "stars": 142,
   "created": "2026-12-03T07:57:07Z",
   "language": "TypeScript",
-  "stars_per_day": 11.92,
-  "age_days": 12,
+  "stars_per_day": 10.92,
+  "age_days": 13,
   "topics": [],
   "flag": "brand-impersonation"
  },
@@ -18,8 +18,8 @@
   "stars": 49,
   "created": "2026-12-04T03:44:00Z",
   "language": "Python",
-  "stars_per_day": 4.45,
-  "age_days": 11,
+  "stars_per_day": 4.08,
+  "age_days": 12,
   "topics": [
    "auto-withdraw-bot",
    "bot-crypto",
@@ -39,8 +39,8 @@
   "stars": 2,
   "created": "2026-12-01T19:21:25Z",
   "language": "Rust",
-  "stars_per_day": 0.15,
-  "age_days": 13,
+  "stars_per_day": 0.14,
+  "age_days": 14,
   "topics": [],
   "flag": "brand-impersonation"
  }

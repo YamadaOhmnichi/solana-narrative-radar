@@ -1,6 +1,11 @@
 {
  "cointelegraph": [
   {
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "pub": "Thu, 17 Dec 2026 20:05:06 +0000",
+   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
    "pub": "Thu, 17 Dec 2026 11:39:11 +0000",
    "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
@@ -54,14 +59,44 @@
    "title": "Solana Foundation takes majority interest in crypto data firm CoinGecko",
    "pub": "Tue, 17 Nov 2026 14:45:49 +0000",
    "link": "https://cointelegraph.com/news/coingecko-solana-foundation-majority-stake?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Boris Johnson says UK must lead blockchain development despite crypto doubts",
-   "pub": "Mon, 16 Nov 2026 20:18:02 +0000",
-   "link": "https://cointelegraph.com/news/boris-johnson-uk-must-lead-blockchain-development-despite-crypto-doubts?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
   }
  ],
  "decrypt": [
+  {
+   "title": "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China",
+   "pub": "Thu, 17 Dec 2026 21:35:52 +0000",
+   "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china"
+  },
+  {
+   "title": "Brazil\u2019s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "pub": "Thu, 17 Dec 2026 20:05:41 +0000",
+   "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack"
+  },
+  {
+   "title": "The SEC Just Blessed DeFi Lending\u2014Without Writing a Rule",
+   "pub": "Thu, 17 Dec 2026 18:46:03 +0000",
+   "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule"
+  },
+  {
+   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "pub": "Thu, 17 Dec 2026 18:01:58 +0000",
+   "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming"
+  },
+  {
+   "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+   "pub": "Thu, 17 Dec 2026 17:06:05 +0000",
+   "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo"
+  },
+  {
+   "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+   "pub": "Thu, 17 Dec 2026 16:26:58 +0000",
+   "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin"
+  },
+  {
+   "title": "Morning Minute: AI Takes Aim at Bitcoin\u2019s Cryptography",
+   "pub": "Thu, 17 Dec 2026 15:27:34 +0000",
+   "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography"
+  },
   {
    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
    "pub": "Wed, 16 Dec 2026 22:15:02 +0000",
@@ -86,44 +121,19 @@
    "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
    "pub": "Wed, 16 Dec 2026 18:19:29 +0000",
    "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw"
-  },
-  {
-   "title": "Nvidia\u2019s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-   "pub": "Wed, 16 Dec 2026 17:15:02 +0000",
-   "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount"
-  },
-  {
-   "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-   "pub": "Wed, 16 Dec 2026 16:18:09 +0000",
-   "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
-  },
-  {
-   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-   "pub": "Wed, 16 Dec 2026 13:01:02 +0000",
-   "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
-  },
-  {
-   "title": "xQc\u2019s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-   "pub": "Tue, 15 Dec 2026 22:32:00 +0000",
-   "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead"
-  },
-  {
-   "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-   "pub": "Tue, 15 Dec 2026 20:46:03 +0000",
-   "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
-  },
-  {
-   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "pub": "Tue, 15 Dec 2026 20:26:28 +0000",
-   "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips"
-  },
-  {
-   "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-   "pub": "Tue, 15 Dec 2026 19:16:03 +0000",
-   "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "pub": "Thu, 17 Dec 2026 21:44:08 +0000",
+   "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "pub": "Thu, 17 Dec 2026 20:05:06 +0000",
+   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
    "pub": "Thu, 17 Dec 2026 00:44:15 +0000",
@@ -173,16 +183,6 @@
    "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
    "pub": "Wed, 02 Dec 2026 15:00:00 +0000",
    "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
-   "pub": "Fri, 27 Nov 2026 10:26:06 +0000",
-   "link": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-   "pub": "Thu, 26 Nov 2026 21:42:43 +0000",
-   "link": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

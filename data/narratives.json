@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T21:05:22+00:00",
+ "generated_at": "2026-12-17T05:54:18+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 205.1,
+   "score": 200.0,
    "confidence": "High",
    "evidence": {
     "github_repos": 53,
-    "github_top_velocity": 149.06,
+    "github_top_velocity": 144.03,
     "headline_hits": 7,
     "sample_headlines": [
+     "SEC staff says certain DeFi lending activities don\u2019t require registration",
      "Tether plans stake in Ethena Labs to widen its DeFi reach",
-     "France\u2019s DeFi liability proposal could leave platforms paying",
-     "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
+     "France\u2019s DeFi liability proposal could leave platforms paying"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -25,12 +25,12 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 23.8,
+     "stars_per_day": 24.4,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 18.5,
+     "stars_per_day": 15.86,
      "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
@@ -40,18 +40,18 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 8.68,
+     "stars_per_day": 8.25,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 190.5,
+   "score": 190.2,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 48,
-    "github_top_velocity": 190.5,
+    "github_top_velocity": 190.24,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -70,28 +70,28 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 23.8,
+     "stars_per_day": 24.4,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 8.68,
+     "stars_per_day": 8.25,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "ademgokce1/solana-token-swap-tutorial",
-     "stars_per_day": 8.63,
+     "stars_per_day": 8.2,
      "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 85.2,
+   "score": 82.4,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 21,
-    "github_top_velocity": 85.25,
+    "github_repos": 19,
+    "github_top_velocity": 82.39,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -105,7 +105,7 @@
     },
     {
      "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 14.38,
+     "stars_per_day": 12.78,
      "url": "https://github.com/groupatagde1982/cairnbook"
     },
     {
@@ -119,19 +119,19 @@
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
-     "full_name": "blundrrr/CheckerNano",
-     "stars_per_day": 1.38,
-     "url": "https://github.com/blundrrr/CheckerNano"
+     "full_name": "nibblescreative-afk/darkseek",
+     "stars_per_day": 0.35,
+     "url": "https://github.com/nibblescreative-afk/darkseek"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 81.7,
+   "score": 81.9,
    "confidence": "High",
    "evidence": {
-    "github_repos": 22,
-    "github_top_velocity": 41.72,
+    "github_repos": 23,
+    "github_top_velocity": 41.91,
     "headline_hits": 5,
     "sample_headlines": [
      "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
@@ -144,12 +144,12 @@
    "member_repos": [
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 23.8,
+     "stars_per_day": 24.4,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 8.68,
+     "stars_per_day": 8.25,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -171,22 +171,22 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 66.4,
+   "score": 60.1,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 15,
-    "github_top_velocity": 51.34,
+    "github_top_velocity": 48.34,
     "headline_hits": 1,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
     ],
-    "market_avg_7d_pct": -3.55,
+    "market_avg_7d_pct": -1.86,
     "sources_confirming": 1
    },
    "member_repos": [
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 18.5,
+     "stars_per_day": 15.86,
      "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
@@ -196,7 +196,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 8.68,
+     "stars_per_day": 8.25,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -213,12 +213,12 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 60.0,
+   "score": 51.6,
    "confidence": "High",
    "evidence": {
     "github_repos": 14,
-    "github_top_velocity": 12.02,
-    "headline_hits": 6,
+    "github_top_velocity": 11.59,
+    "headline_hits": 5,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
      "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
@@ -230,7 +230,7 @@
    "member_repos": [
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 8.68,
+     "stars_per_day": 8.25,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -286,11 +286,11 @@
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 19.2,
+   "score": 19.5,
    "confidence": "High",
    "evidence": {
-    "github_repos": 7,
-    "github_top_velocity": 3.18,
+    "github_repos": 8,
+    "github_top_velocity": 3.53,
     "headline_hits": 2,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
@@ -306,6 +306,11 @@
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
+     "full_name": "atsp-protocol/x402-conformance",
+     "stars_per_day": 0.35,
+     "url": "https://github.com/atsp-protocol/x402-conformance"
+    },
+    {
      "full_name": "makedotfun/prize-escrow",
      "stars_per_day": 0.33,
      "url": "https://github.com/makedotfun/prize-escrow"
@@ -319,11 +324,6 @@
      "full_name": "startgameauthor/contingency",
      "stars_per_day": 0.07,
      "url": "https://github.com/startgameauthor/contingency"
-    },
-    {
-     "full_name": "tata870333-sudo/solana-rebalancer-python",
-     "stars_per_day": 0.07,
-     "url": "https://github.com/tata870333-sudo/solana-rebalancer-python"
     }
    ]
   },

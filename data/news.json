@@ -63,6 +63,11 @@
  ],
  "decrypt": [
   {
+   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+   "pub": "Wed, 16 Dec 2026 22:15:02 +0000",
+   "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy"
+  },
+  {
    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
    "pub": "Wed, 16 Dec 2026 20:36:03 +0000",
    "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
@@ -116,14 +121,14 @@
    "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
    "pub": "Tue, 15 Dec 2026 19:16:03 +0000",
    "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal"
-  },
-  {
-   "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-   "pub": "Tue, 15 Dec 2026 18:46:03 +0000",
-   "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
   }
  ],
  "cryptonews": [
+  {
+   "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
+   "pub": "Thu, 17 Dec 2026 00:44:15 +0000",
+   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
    "pub": "Tue, 15 Dec 2026 21:10:26 +0000",
@@ -178,11 +183,6 @@
    "title": "UK is \u2018getting it wrong\u2019 on DeFi regulation, says Coinbase",
    "pub": "Thu, 26 Nov 2026 21:13:53 +0000",
    "link": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "UK regulator plans tighter DeFi rules, citing $6.3B Binance hack: Report",
-   "pub": "Thu, 26 Nov 2026 05:53:08 +0000",
-   "link": "https://cointelegraph.com/news/uk-fca-defi-regulation-binance-hack?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

@@ -1,6 +1,11 @@
 {
  "cointelegraph": [
   {
+   "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+   "pub": "Thu, 17 Dec 2026 11:39:11 +0000",
+   "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Bitwise lines up 10 crypto ETPs for Italy\u2019s retail market",
    "pub": "Mon, 14 Dec 2026 10:50:07 +0000",
    "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
@@ -54,11 +59,6 @@
    "title": "Boris Johnson says UK must lead blockchain development despite crypto doubts",
    "pub": "Mon, 16 Nov 2026 20:18:02 +0000",
    "link": "https://cointelegraph.com/news/boris-johnson-uk-must-lead-blockchain-development-despite-crypto-doubts?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Zelle picks Solana for ZelleUSD stablecoin and international payments",
-   "pub": "Mon, 16 Nov 2026 14:55:46 +0000",
-   "link": "https://cointelegraph.com/news/zelle-solana-zelleusd-stablecoin-international-payments?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
   }
  ],
  "decrypt": [
@@ -140,6 +140,11 @@
    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   },
   {
+   "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+   "pub": "Wed, 09 Dec 2026 13:30:00 +0000",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "pub": "Wed, 09 Dec 2026 10:51:03 +0000",
    "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
@@ -178,11 +183,6 @@
    "title": "BNB Chain details new layer-1 for trading, private finance and AI",
    "pub": "Thu, 26 Nov 2026 21:42:43 +0000",
    "link": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "UK is \u2018getting it wrong\u2019 on DeFi regulation, says Coinbase",
-   "pub": "Thu, 26 Nov 2026 21:13:53 +0000",
-   "link": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

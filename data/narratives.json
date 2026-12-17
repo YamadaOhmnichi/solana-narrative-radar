@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-17T05:54:18+00:00",
+ "generated_at": "2026-12-17T13:08:29+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
    "score": 200.0,
    "confidence": "High",
    "evidence": {
-    "github_repos": 53,
-    "github_top_velocity": 144.03,
+    "github_repos": 54,
+    "github_top_velocity": 144.04,
     "headline_hits": 7,
     "sample_headlines": [
      "SEC staff says certain DeFi lending activities don\u2019t require registration",
-     "Tether plans stake in Ethena Labs to widen its DeFi reach",
-     "France\u2019s DeFi liability proposal could leave platforms paying"
+     "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+     "Tether plans stake in Ethena Labs to widen its DeFi reach"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -35,7 +35,7 @@
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 9.26,
+     "stars_per_day": 9.21,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
@@ -47,11 +47,11 @@
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 190.2,
+   "score": 189.7,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 48,
-    "github_top_velocity": 190.24,
+    "github_repos": 49,
+    "github_top_velocity": 189.65,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -87,11 +87,11 @@
   },
   {
    "narrative": "Wallets & UX",
-   "score": 82.4,
+   "score": 83.3,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 19,
-    "github_top_velocity": 82.39,
+    "github_repos": 20,
+    "github_top_velocity": 83.3,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -110,7 +110,7 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.52,
+     "stars_per_day": 4.36,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -119,19 +119,19 @@
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
-     "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.35,
-     "url": "https://github.com/nibblescreative-afk/darkseek"
+     "full_name": "escro-ai/escro.ai",
+     "stars_per_day": 1.22,
+     "url": "https://github.com/escro-ai/escro.ai"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 81.9,
+   "score": 82.6,
    "confidence": "High",
    "evidence": {
-    "github_repos": 23,
-    "github_top_velocity": 41.91,
+    "github_repos": 24,
+    "github_top_velocity": 42.56,
     "headline_hits": 5,
     "sample_headlines": [
      "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
@@ -154,33 +154,33 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.52,
+     "stars_per_day": 4.36,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.26,
+     "stars_per_day": 2.2,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
-     "full_name": "askglyph/glyph",
-     "stars_per_day": 0.7,
-     "url": "https://github.com/askglyph/glyph"
+     "full_name": "escro-ai/escro.ai",
+     "stars_per_day": 1.22,
+     "url": "https://github.com/escro-ai/escro.ai"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 60.1,
+   "score": 57.6,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 15,
-    "github_top_velocity": 48.34,
+    "github_repos": 16,
+    "github_top_velocity": 47.19,
     "headline_hits": 1,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
     ],
-    "market_avg_7d_pct": -1.86,
+    "market_avg_7d_pct": -1.19,
     "sources_confirming": 1
    },
    "member_repos": [
@@ -191,7 +191,7 @@
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 9.26,
+     "stars_per_day": 9.21,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
@@ -201,23 +201,23 @@
     },
     {
      "full_name": "sPennington55/solana-pumpfun-jito-sniper",
-     "stars_per_day": 6.0,
+     "stars_per_day": 5.4,
      "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.52,
+     "stars_per_day": 4.36,
      "url": "https://github.com/setyamickala/airdrop-agent"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 51.6,
+   "score": 51.5,
    "confidence": "High",
    "evidence": {
     "github_repos": 14,
-    "github_top_velocity": 11.59,
+    "github_top_velocity": 11.49,
     "headline_hits": 5,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -235,7 +235,7 @@
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.26,
+     "stars_per_day": 2.2,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
@@ -245,7 +245,7 @@
     },
     {
      "full_name": "fonecc/web3-agent-skills",
-     "stars_per_day": 0.33,
+     "stars_per_day": 0.3,
      "url": "https://github.com/fonecc/web3-agent-skills"
     },
     {
@@ -286,18 +286,17 @@
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 19.5,
-   "confidence": "High",
+   "score": 12.7,
+   "confidence": "Medium",
    "evidence": {
-    "github_repos": 8,
-    "github_top_velocity": 3.53,
-    "headline_hits": 2,
+    "github_repos": 9,
+    "github_top_velocity": 4.74,
+    "headline_hits": 1,
     "sample_headlines": [
-     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-     "Zelle picks Solana for ZelleUSD stablecoin and international payments"
+     "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
     ],
     "market_avg_7d_pct": null,
-    "sources_confirming": 2
+    "sources_confirming": 1
    },
    "member_repos": [
     {
@@ -306,8 +305,13 @@
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
+     "full_name": "escro-ai/escro.ai",
+     "stars_per_day": 1.22,
+     "url": "https://github.com/escro-ai/escro.ai"
+    },
+    {
      "full_name": "atsp-protocol/x402-conformance",
-     "stars_per_day": 0.35,
+     "stars_per_day": 0.34,
      "url": "https://github.com/atsp-protocol/x402-conformance"
     },
     {
@@ -319,21 +323,16 @@
      "full_name": "orrery-node/orrery",
      "stars_per_day": 0.2,
      "url": "https://github.com/orrery-node/orrery"
-    },
-    {
-     "full_name": "startgameauthor/contingency",
-     "stars_per_day": 0.07,
-     "url": "https://github.com/startgameauthor/contingency"
     }
    ]
   },
   {
    "narrative": "Consumer & Social",
-   "score": 5.7,
+   "score": 5.5,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 5.69,
+    "github_top_velocity": 5.51,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -342,7 +341,7 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.52,
+     "stars_per_day": 4.36,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -352,7 +351,7 @@
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.35,
+     "stars_per_day": 0.33,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
@@ -373,7 +372,7 @@
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 0.68,
+    "github_top_velocity": 0.67,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -382,7 +381,7 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 0.68,
+     "stars_per_day": 0.67,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

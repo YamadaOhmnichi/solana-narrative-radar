@@ -63,6 +63,16 @@
  ],
  "decrypt": [
   {
+   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+   "pub": "Fri, 18 Dec 2026 11:40:30 +0000",
+   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
+  },
+  {
+   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+   "pub": "Fri, 18 Dec 2026 10:31:02 +0000",
+   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal"
+  },
+  {
    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
    "pub": "Thu, 17 Dec 2026 22:59:41 +0000",
    "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
@@ -111,19 +121,14 @@
    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
    "pub": "Wed, 16 Dec 2026 22:15:02 +0000",
    "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy"
-  },
-  {
-   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography\u2014Should Holders Be Worried?",
-   "pub": "Wed, 16 Dec 2026 20:36:03 +0000",
-   "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
-  },
-  {
-   "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-   "pub": "Wed, 16 Dec 2026 19:46:03 +0000",
-   "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+   "pub": "Fri, 18 Dec 2026 12:00:07 +0000",
+   "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
    "pub": "Thu, 17 Dec 2026 21:44:08 +0000",
@@ -140,14 +145,34 @@
    "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   },
   {
+   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+   "pub": "Wed, 16 Dec 2026 13:15:00 +0000",
+   "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+   "pub": "Wed, 16 Dec 2026 10:26:07 +0000",
+   "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
    "pub": "Tue, 15 Dec 2026 21:10:26 +0000",
    "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   },
   {
+   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+   "pub": "Tue, 15 Dec 2026 19:10:43 +0000",
+   "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+   "pub": "Thu, 10 Dec 2026 20:52:35 +0000",
+   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   },
   {
    "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
@@ -158,31 +183,6 @@
    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
    "pub": "Wed, 09 Dec 2026 10:51:03 +0000",
    "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-   "pub": "Tue, 08 Dec 2026 19:36:24 +0000",
-   "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "France\u2019s DeFi liability proposal could leave platforms paying",
-   "pub": "Sun, 06 Dec 2026 14:00:00 +0000",
-   "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
-   "pub": "Fri, 04 Dec 2026 13:49:00 +0000",
-   "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-   "pub": "Thu, 03 Dec 2026 14:19:39 +0000",
-   "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-   "pub": "Wed, 02 Dec 2026 15:00:00 +0000",
-   "link": "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Solana Narrative Radar — Fortnightly Report
 
-Generated: 2026-12-19T17:07:08+00:00  |  Methodology v0.1
+Generated: 2026-12-19T21:20:10+00:00  |  Methodology v0.1
 
 ## On-chain context (live, public RPC)
 
@@ -47,11 +47,11 @@ Generated: 2026-12-19T17:07:08+00:00  |  Methodology v0.1
   - Program-diff explorer: show what changed between two deployed program versions (upgrade authority audit trail) — infra trusts need this as more programs go live.
   - Free hosted RPC status page with per-method latency/limits across public providers; every new dev hits rate limits on day one.
 
-### 3. Meme & Speculation  —  confidence: High  (score 74.4)
+### 3. Meme & Speculation  —  confidence: High  (score 72.8)
 
 - GitHub repos matching: **16**  (top velocity 39.77 stars/day)
 - Headline mentions (last fortnight): **2**
-- Market 7d avg change: **9.33%**
+- Market 7d avg change: **8.49%**
 - Cross-source confirmation: **3/3**
 
   Sample headlines:
@@ -64,13 +64,13 @@ Generated: 2026-12-19T17:07:08+00:00  |  Methodology v0.1
   - [samrasmail681-sys/solana-pump-fun-sniper-bot](https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot) — 7.5 stars/day
 
   **Build ideas:**
-  - Launchpad honesty score: index every pump.fun-style launch by LP lock, mint authority, holder concentration and dev-wallet behavior; surfaces the few credible launches (avg 7d change 9.33%).
+  - Launchpad honesty score: index every pump.fun-style launch by LP lock, mint authority, holder concentration and dev-wallet behavior; surfaces the few credible launches (avg 7d change 8.49%).
   - Anti-sniper launch template: open-source fair-launch program (no-bundle, capped per-wallet buys) that new launchpads can adopt — a counter-position to the sniper-bot repos in the dataset.
-  - Meme-velocity dashboard: tracks avg 7d change 9.33% so traders see which launches have real retention vs. pure rotation.
+  - Meme-velocity dashboard: tracks avg 7d change 8.49% so traders see which launches have real retention vs. pure rotation.
 
 ### 4. Wallets & UX  —  confidence: High  (score 59.4)
 
-- GitHub repos matching: **17**  (top velocity 43.42 stars/day)
+- GitHub repos matching: **17**  (top velocity 43.41 stars/day)
 - Headline mentions (last fortnight): **2**
 - Cross-source confirmation: **2/3**
 
@@ -84,7 +84,7 @@ Generated: 2026-12-19T17:07:08+00:00  |  Methodology v0.1
   - [setyamickala/airdrop-agent](https://github.com/setyamickala/airdrop-agent) — 4.07 stars/day
 
   **Build ideas:**
-  - One-tap embedded wallet for Telegram mini-apps on Solana, targeting the wallet-UX friction visible in 17 new wallet/onboarding repos at 43.42 stars/day.
+  - One-tap embedded wallet for Telegram mini-apps on Solana, targeting the wallet-UX friction visible in 17 new wallet/onboarding repos at 43.41 stars/day.
   - Session-key wallet: a SPL program that issues 24h scoped keys (spend cap, program allowlist) so dapps never touch the main key — direct answer to onboarding drop-off that wallet repos are attacking.
   - Wallet-drain canary service: continuous simulation that alerts users when a signature request would exfiltrate tokens (security headlines: 2 this period — users clearly need guardrails).
 
@@ -146,7 +146,7 @@ Generated: 2026-12-19T17:07:08+00:00  |  Methodology v0.1
 
 ### 8. Payments & Stablecoins  —  confidence: Medium  (score 13.1)
 
-- GitHub repos matching: **11**  (top velocity 5.08 stars/day)
+- GitHub repos matching: **11**  (top velocity 5.07 stars/day)
 - Headline mentions (last fortnight): **1**
 - Cross-source confirmation: **1/3**
 

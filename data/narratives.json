@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:07:08+00:00",
+ "generated_at": "2026-12-19T21:20:10+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
@@ -87,7 +87,7 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 74.4,
+   "score": 72.8,
    "confidence": "High",
    "evidence": {
     "github_repos": 16,
@@ -97,7 +97,7 @@
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
     ],
-    "market_avg_7d_pct": 9.33,
+    "market_avg_7d_pct": 8.49,
     "sources_confirming": 3
    },
    "member_repos": [
@@ -134,7 +134,7 @@
    "confidence": "High",
    "evidence": {
     "github_repos": 17,
-    "github_top_velocity": 43.42,
+    "github_top_velocity": 43.41,
     "headline_hits": 2,
     "sample_headlines": [
      "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -289,7 +289,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 11,
-    "github_top_velocity": 5.08,
+    "github_top_velocity": 5.07,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"

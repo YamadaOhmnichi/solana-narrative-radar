@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19T05:15:12+00:00",
+ "generated_at": "2026-12-19T12:11:14+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 155.3,
+   "score": 155.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 55,
-    "github_top_velocity": 123.27,
+    "github_top_velocity": 123.19,
     "headline_hits": 4,
     "sample_headlines": [
      "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -25,7 +25,7 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 17.86,
+     "stars_per_day": 18.0,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -47,11 +47,11 @@
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 141.8,
+   "score": 141.1,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 49,
-    "github_top_velocity": 141.77,
+    "github_repos": 50,
+    "github_top_velocity": 141.08,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -70,7 +70,7 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 17.86,
+     "stars_per_day": 18.0,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -87,17 +87,17 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 70.1,
+   "score": 73.5,
    "confidence": "High",
    "evidence": {
     "github_repos": 16,
-    "github_top_velocity": 40.96,
+    "github_top_velocity": 40.15,
     "headline_hits": 2,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
     ],
-    "market_avg_7d_pct": 6.59,
+    "market_avg_7d_pct": 8.69,
     "sources_confirming": 3
    },
    "member_repos": [
@@ -118,23 +118,23 @@
     },
     {
      "full_name": "sPennington55/solana-pumpfun-jito-sniper",
-     "stars_per_day": 4.91,
+     "stars_per_day": 4.5,
      "url": "https://github.com/sPennington55/solana-pumpfun-jito-sniper"
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.21,
+     "stars_per_day": 4.07,
      "url": "https://github.com/setyamickala/airdrop-agent"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 57.8,
+   "score": 57.6,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 17,
-    "github_top_velocity": 49.83,
+    "github_top_velocity": 49.65,
     "headline_hits": 1,
     "sample_headlines": [
      "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor"
@@ -155,7 +155,7 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.21,
+     "stars_per_day": 4.07,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -165,18 +165,18 @@
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.21,
+     "stars_per_day": 1.18,
      "url": "https://github.com/escro-ai/escro.ai"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 50.7,
+   "score": 50.6,
    "confidence": "High",
    "evidence": {
     "github_repos": 14,
-    "github_top_velocity": 10.67,
+    "github_top_velocity": 10.6,
     "headline_hits": 5,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -194,7 +194,7 @@
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.16,
+     "stars_per_day": 2.11,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
@@ -204,7 +204,7 @@
     },
     {
      "full_name": "fonecc/web3-agent-skills",
-     "stars_per_day": 0.27,
+     "stars_per_day": 0.25,
      "url": "https://github.com/fonecc/web3-agent-skills"
     },
     {
@@ -216,11 +216,11 @@
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 43.2,
+   "score": 43.1,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 25,
-    "github_top_velocity": 35.18,
+    "github_top_velocity": 35.08,
     "headline_hits": 1,
     "sample_headlines": [
      "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China"
@@ -231,7 +231,7 @@
    "member_repos": [
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 17.86,
+     "stars_per_day": 18.0,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -241,17 +241,17 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.21,
+     "stars_per_day": 4.07,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.16,
+     "stars_per_day": 2.11,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.21,
+     "stars_per_day": 1.18,
      "url": "https://github.com/escro-ai/escro.ai"
     }
    ]
@@ -290,7 +290,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 11,
-    "github_top_velocity": 5.34,
+    "github_top_velocity": 5.3,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -306,7 +306,7 @@
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.21,
+     "stars_per_day": 1.18,
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
@@ -316,7 +316,7 @@
     },
     {
      "full_name": "atsp-protocol/x402-conformance",
-     "stars_per_day": 0.46,
+     "stars_per_day": 0.45,
      "url": "https://github.com/atsp-protocol/x402-conformance"
     },
     {
@@ -328,11 +328,11 @@
   },
   {
    "narrative": "Consumer & Social",
-   "score": 5.3,
+   "score": 5.2,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 5.3,
+    "github_top_velocity": 5.15,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -341,7 +341,7 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 4.21,
+     "stars_per_day": 4.07,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -351,7 +351,7 @@
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.32,
+     "stars_per_day": 0.31,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
@@ -368,11 +368,11 @@
   },
   {
    "narrative": "DePIN & Physical Infra",
-   "score": 0.7,
+   "score": 0.6,
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 0.65,
+    "github_top_velocity": 0.64,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -381,7 +381,7 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 0.65,
+     "stars_per_day": 0.64,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T22:05:26+00:00",
+ "generated_at": "2026-12-19T05:15:12+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 156.0,
+   "score": 155.3,
    "confidence": "High",
    "evidence": {
     "github_repos": 55,
-    "github_top_velocity": 123.99,
+    "github_top_velocity": 123.27,
     "headline_hits": 4,
     "sample_headlines": [
      "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -40,18 +40,18 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.86,
+     "stars_per_day": 7.5,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 142.5,
+   "score": 141.8,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 50,
-    "github_top_velocity": 142.49,
+    "github_repos": 49,
+    "github_top_velocity": 141.77,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -75,29 +75,29 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.86,
+     "stars_per_day": 7.5,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "ademgokce1/solana-token-swap-tutorial",
-     "stars_per_day": 7.81,
+     "stars_per_day": 7.45,
      "url": "https://github.com/ademgokce1/solana-token-swap-tutorial"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 71.8,
+   "score": 70.1,
    "confidence": "High",
    "evidence": {
     "github_repos": 16,
-    "github_top_velocity": 41.33,
+    "github_top_velocity": 40.96,
     "headline_hits": 2,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
     ],
-    "market_avg_7d_pct": 7.23,
+    "market_avg_7d_pct": 6.59,
     "sources_confirming": 3
    },
    "member_repos": [
@@ -113,7 +113,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.86,
+     "stars_per_day": 7.5,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -130,11 +130,11 @@
   },
   {
    "narrative": "Wallets & UX",
-   "score": 58.9,
+   "score": 57.8,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 20,
-    "github_top_velocity": 50.89,
+    "github_repos": 17,
+    "github_top_velocity": 49.83,
     "headline_hits": 1,
     "sample_headlines": [
      "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor"
@@ -150,7 +150,7 @@
     },
     {
      "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 11.5,
+     "stars_per_day": 10.45,
      "url": "https://github.com/groupatagde1982/cairnbook"
     },
     {
@@ -172,11 +172,11 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 51.0,
+   "score": 50.7,
    "confidence": "High",
    "evidence": {
     "github_repos": 14,
-    "github_top_velocity": 11.04,
+    "github_top_velocity": 10.67,
     "headline_hits": 5,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -189,7 +189,7 @@
    "member_repos": [
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.86,
+     "stars_per_day": 7.5,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -216,11 +216,11 @@
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 43.5,
+   "score": 43.2,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 25,
-    "github_top_velocity": 35.54,
+    "github_top_velocity": 35.18,
     "headline_hits": 1,
     "sample_headlines": [
      "Senate Panel Threatens to Compel Nvidia\u2019s Board Chair to Testify Over AI Chip Exports to China"
@@ -236,7 +236,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.86,
+     "stars_per_day": 7.5,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {

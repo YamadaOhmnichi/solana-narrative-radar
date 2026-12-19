@@ -77,8 +77,8 @@
   "stars": 115,
   "created": "2026-12-07T22:25:03Z",
   "language": null,
-  "stars_per_day": 11.5,
-  "age_days": 10,
+  "stars_per_day": 10.45,
+  "age_days": 11,
   "topics": [
    "accounting",
    "bitcoin",
@@ -117,8 +117,8 @@
   "stars": 165,
   "created": "2026-11-26T23:56:36Z",
   "language": "HTML",
-  "stars_per_day": 7.86,
-  "age_days": 21,
+  "stars_per_day": 7.5,
+  "age_days": 22,
   "topics": [
    "algorithmic-trading-quantitative",
    "api-client",
@@ -137,8 +137,8 @@
   "stars": 164,
   "created": "2026-11-26T23:56:06Z",
   "language": "HTML",
-  "stars_per_day": 7.81,
-  "age_days": 21,
+  "stars_per_day": 7.45,
+  "age_days": 22,
   "topics": [
    "astralane",
    "async-rust",
@@ -350,10 +350,10 @@
   "full_name": "donovancraig54/escrow-solana",
   "url": "https://github.com/donovancraig54/escrow-solana",
   "description": "An escrow program (smart contract) built for the Solana blockchain",
-  "stars": 33,
+  "stars": 34,
   "created": "2026-11-12T20:36:08Z",
   "language": "Rust",
-  "stars_per_day": 0.92,
+  "stars_per_day": 0.94,
   "age_days": 36,
   "topics": [
    "escrow-service",
@@ -367,13 +367,24 @@
   ]
  },
  {
+  "full_name": "sicknature-x/Sol-Warlock-Meteora-LP-Bot",
+  "url": "https://github.com/sicknature-x/Sol-Warlock-Meteora-LP-Bot",
+  "description": "Sol Warlock: bot LP Meteora DLMM di Solana. Paper/dry run by default, kontrol lewat Telegram Mini App.",
+  "stars": 30,
+  "created": "2026-11-11T11:51:52Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.81,
+  "age_days": 37,
+  "topics": []
+ },
+ {
   "full_name": "ValidatorStack/solana-vigil",
   "url": "https://github.com/ValidatorStack/solana-vigil",
   "description": "Solana validator health in 60 seconds: score, leader duties, rewards, disk forecast, Prometheus. One static binary, read-only, never touches your keys.",
-  "stars": 31,
+  "stars": 30,
   "created": "2026-11-10T15:47:25Z",
   "language": "Go",
-  "stars_per_day": 0.82,
+  "stars_per_day": 0.79,
   "age_days": 38,
   "topics": [
    "alerting",
@@ -385,17 +396,6 @@
    "grafana",
    "infrastructure"
   ]
- },
- {
-  "full_name": "sicknature-x/Sol-Warlock-Meteora-LP-Bot",
-  "url": "https://github.com/sicknature-x/Sol-Warlock-Meteora-LP-Bot",
-  "description": "Sol Warlock: bot LP Meteora DLMM di Solana. Paper/dry run by default, kontrol lewat Telegram Mini App.",
-  "stars": 30,
-  "created": "2026-11-11T11:51:52Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.81,
-  "age_days": 37,
-  "topics": []
  },
  {
   "full_name": "dev3pack/Solana-Rust-Bootcamp-EN-",
@@ -654,26 +654,6 @@
   ]
  },
  {
-  "full_name": "tata870333-sudo/solana-copy-trader-python",
-  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
-  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
-  "stars": 3,
-  "created": "2026-12-02T01:56:35Z",
-  "language": "Python",
-  "stars_per_day": 0.19,
-  "age_days": 16,
-  "topics": [
-   "copy-trading",
-   "crypto-bot",
-   "defi",
-   "jupiter",
-   "jupiter-aggregator",
-   "python",
-   "solana",
-   "termux"
-  ]
- },
- {
   "full_name": "orrery-node/orrery",
   "url": "https://github.com/orrery-node/orrery",
   "description": "AI inference, peer to peer. A router on your computer pays providers directly on Solana. Zero cut in between.",
@@ -711,6 +691,26 @@
    "lean4",
    "litesvm",
    "mutation-testing"
+  ]
+ },
+ {
+  "full_name": "tata870333-sudo/solana-copy-trader-python",
+  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
+  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
+  "stars": 3,
+  "created": "2026-12-02T01:56:35Z",
+  "language": "Python",
+  "stars_per_day": 0.18,
+  "age_days": 17,
+  "topics": [
+   "copy-trading",
+   "crypto-bot",
+   "defi",
+   "jupiter",
+   "jupiter-aggregator",
+   "python",
+   "solana",
+   "termux"
   ]
  },
  {
@@ -803,26 +803,6 @@
   "topics": []
  },
  {
-  "full_name": "esteexbt/gooplabb",
-  "url": "https://github.com/esteexbt/gooplabb",
-  "description": "How any Solana token died, and whether the one you're holding is showing the same signs.",
-  "stars": 2,
-  "created": "2026-12-02T22:29:04Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.13,
-  "age_days": 15,
-  "topics": [
-   "coingecko",
-   "coingecko-api",
-   "crypto",
-   "defi",
-   "memecoins",
-   "nextjs",
-   "onchain-analytics",
-   "solana"
-  ]
- },
- {
   "full_name": "tata870333-sudo/solana-auto-dca-python",
   "url": "https://github.com/tata870333-sudo/solana-auto-dca-python",
   "description": "Solana auto-DCA bot in Python: buy any token on a schedule via Jupiter. Runs on Android (Termux) or a Linux VPS.",
@@ -830,7 +810,7 @@
   "created": "2026-12-02T01:54:03Z",
   "language": "Python",
   "stars_per_day": 0.12,
-  "age_days": 16,
+  "age_days": 17,
   "topics": [
    "crypto-bot",
    "dca",
@@ -881,6 +861,26 @@
   ]
  },
  {
+  "full_name": "esteexbt/gooplabb",
+  "url": "https://github.com/esteexbt/gooplabb",
+  "description": "How any Solana token died, and whether the one you're holding is showing the same signs.",
+  "stars": 2,
+  "created": "2026-12-02T22:29:04Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.12,
+  "age_days": 16,
+  "topics": [
+   "coingecko",
+   "coingecko-api",
+   "crypto",
+   "defi",
+   "memecoins",
+   "nextjs",
+   "onchain-analytics",
+   "solana"
+  ]
+ },
+ {
   "full_name": "b-avb/znr402",
   "url": "https://github.com/b-avb/znr402",
   "description": "On-chain Rust firewall & MCP adapter stopping prompt-injection wallet drains for x402 AI agents on Solana.",
@@ -888,7 +888,7 @@
   "created": "2026-11-23T22:59:02Z",
   "language": "TypeScript",
   "stars_per_day": 0.12,
-  "age_days": 24,
+  "age_days": 25,
   "topics": [
    "ai-agents",
    "anchor",
@@ -935,7 +935,7 @@
   "created": "2026-10-27T22:41:14Z",
   "language": "Python",
   "stars_per_day": 0.1,
-  "age_days": 51,
+  "age_days": 52,
   "topics": [
    "ai-agent",
    "autonomous-agents",
@@ -955,7 +955,7 @@
   "created": "2026-11-18T23:13:13Z",
   "language": "JavaScript",
   "stars_per_day": 0.1,
-  "age_days": 29,
+  "age_days": 30,
   "topics": [
    "backtesting",
    "blockchain",
@@ -975,7 +975,7 @@
   "created": "2026-11-28T04:13:33Z",
   "language": "TypeScript",
   "stars_per_day": 0.1,
-  "age_days": 20,
+  "age_days": 21,
   "topics": [
    "anchor",
    "javascript",
@@ -1079,22 +1079,23 @@
   ]
  },
  {
-  "full_name": "Zerovant-Labs/tokenscope",
-  "url": "https://github.com/Zerovant-Labs/tokenscope",
-  "description": "Adversarial Token-2022 security scanner for Solana \u2014 paste any Program ID to run un-mocked Mollusk SVM bytecode audits, get a 0\u2013100 Safety Score and SARIF 2.1.0 report.",
-  "stars": 2,
-  "created": "2026-11-18T01:21:29Z",
-  "language": "Rust",
+  "full_name": "Sanpeta/trading-crypto-solana",
+  "url": "https://github.com/Sanpeta/trading-crypto-solana",
+  "description": "Open-source, event-driven Solana memecoin trading pipeline in Rust + Go: real-time pool scanner, on-chain risk engine, Jupiter Ultra executor and TP/SL/trailing position manager.",
+  "stars": 1,
+  "created": "2026-12-04T03:37:25Z",
+  "language": "Go",
   "stars_per_day": 0.07,
-  "age_days": 30,
+  "age_days": 15,
   "topics": [
-   "anchor",
-   "mollusk-svm",
-   "rust",
-   "sarif",
-   "security-scanner",
-   "solana-programmable",
-   "token-2022"
+   "crypto",
+   "defi",
+   "docker",
+   "golang",
+   "jupiter",
+   "memecoin",
+   "raydium",
+   "redis"
   ]
  },
  {
@@ -1125,25 +1126,8 @@
   "created": "2026-10-29T00:30:02Z",
   "language": "Rust",
   "stars_per_day": 0.06,
-  "age_days": 50,
+  "age_days": 51,
   "topics": []
- },
- {
-  "full_name": "princedotrs/solana-from-first-principles",
-  "url": "https://github.com/princedotrs/solana-from-first-principles",
-  "description": "Code for my YouTube course: Solana programs in Rust and Anchor, built line by line. Vault, escrow and AMM so far.",
-  "stars": 2,
-  "created": "2026-11-11T22:44:42Z",
-  "language": null,
-  "stars_per_day": 0.06,
-  "age_days": 36,
-  "topics": [
-   "anchor",
-   "course",
-   "rust",
-   "solana",
-   "tutorial"
-  ]
  },
  {
   "full_name": "startgameauthor/contingency",
@@ -1155,6 +1139,25 @@
   "stars_per_day": 0.06,
   "age_days": 31,
   "topics": []
+ },
+ {
+  "full_name": "Zerovant-Labs/tokenscope",
+  "url": "https://github.com/Zerovant-Labs/tokenscope",
+  "description": "Adversarial Token-2022 security scanner for Solana \u2014 paste any Program ID to run un-mocked Mollusk SVM bytecode audits, get a 0\u2013100 Safety Score and SARIF 2.1.0 report.",
+  "stars": 2,
+  "created": "2026-11-18T01:21:29Z",
+  "language": "Rust",
+  "stars_per_day": 0.06,
+  "age_days": 31,
+  "topics": [
+   "anchor",
+   "mollusk-svm",
+   "rust",
+   "sarif",
+   "security-scanner",
+   "solana-programmable",
+   "token-2022"
+  ]
  },
  {
   "full_name": "aaronjmars/walletscan",
@@ -1197,6 +1200,46 @@
   ]
  },
  {
+  "full_name": "tata870333-sudo/solana-trailing-stop-python",
+  "url": "https://github.com/tata870333-sudo/solana-trailing-stop-python",
+  "description": "Solana trailing stop-loss bot in Python: auto-sell when a token drops X% from its high, via Jupiter. Runs on Android (Termux) or a Linux VPS.",
+  "stars": 1,
+  "created": "2026-12-02T15:56:12Z",
+  "language": "Python",
+  "stars_per_day": 0.06,
+  "age_days": 16,
+  "topics": [
+   "crypto-bot",
+   "defi",
+   "jupiter-aggregator",
+   "python",
+   "solana",
+   "stop-loss",
+   "termux",
+   "trading-bot"
+  ]
+ },
+ {
+  "full_name": "tata870333-sudo/solana-swap-lite",
+  "url": "https://github.com/tata870333-sudo/solana-swap-lite",
+  "description": "Swap any Solana token in 3 lines of JavaScript. Zero dependencies, no RPC node. Jupiter Ultra.",
+  "stars": 1,
+  "created": "2026-12-03T01:36:59Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.06,
+  "age_days": 16,
+  "topics": [
+   "crypto",
+   "defi",
+   "dex",
+   "javascript",
+   "jupiter",
+   "nodejs",
+   "npm",
+   "solana"
+  ]
+ },
+ {
   "full_name": "get-bust/bust-program",
   "url": "https://github.com/get-bust/bust-program",
   "description": "The Solana program behind Bust: perpetuals up to 1000x against one USDC vault, its revenue shared between $BUST stakers, a buyback and the traders who lost.",
@@ -1211,6 +1254,23 @@
    "perpetuals",
    "rust",
    "solana"
+  ]
+ },
+ {
+  "full_name": "princedotrs/solana-from-first-principles",
+  "url": "https://github.com/princedotrs/solana-from-first-principles",
+  "description": "Code for my YouTube course: Solana programs in Rust and Anchor, built line by line. Vault, escrow and AMM so far.",
+  "stars": 2,
+  "created": "2026-11-11T22:44:42Z",
+  "language": null,
+  "stars_per_day": 0.05,
+  "age_days": 37,
+  "topics": [
+   "anchor",
+   "course",
+   "rust",
+   "solana",
+   "tutorial"
   ]
  },
  {
@@ -1257,7 +1317,7 @@
   "created": "2026-11-26T23:44:15Z",
   "language": "Rust",
   "stars_per_day": 0.05,
-  "age_days": 21,
+  "age_days": 22,
   "topics": [
    "ai-agents",
    "defi",
@@ -1411,27 +1471,10 @@
   "created": "2026-11-25T00:57:37Z",
   "language": null,
   "stars_per_day": 0.04,
-  "age_days": 23,
+  "age_days": 24,
   "topics": [
    "defi",
    "kamino",
-   "solana"
-  ]
- },
- {
-  "full_name": "Positano777/idl-drift-watch",
-  "url": "https://github.com/Positano777/idl-drift-watch",
-  "description": "Offline structural review for Anchor-style Solana IDLs. Flags interface drift; no dependencies, network, or signing. MIT.",
-  "stars": 2,
-  "created": "2026-10-21T23:27:24Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.04,
-  "age_days": 57,
-  "topics": [
-   "anchor",
-   "developer-tools",
-   "idl",
-   "open-source",
    "solana"
   ]
  },
@@ -1464,46 +1507,6 @@
   "topics": []
  },
  {
-  "full_name": "Seeryx/seeryx-python",
-  "url": "https://github.com/Seeryx/seeryx-python",
-  "description": "Official Python SDK for Seeryx, the prediction market on Solana",
-  "stars": 2,
-  "created": "2026-10-19T17:23:14Z",
-  "language": "Python",
-  "stars_per_day": 0.03,
-  "age_days": 60,
-  "topics": [
-   "api-client",
-   "asyncio",
-   "defi",
-   "market-making",
-   "order-book",
-   "prediction-market",
-   "python",
-   "sdk"
-  ]
- },
- {
-  "full_name": "Seeryx/seeryx-rust",
-  "url": "https://github.com/Seeryx/seeryx-rust",
-  "description": "Official Rust SDK for Seeryx, the prediction market on Solana",
-  "stars": 2,
-  "created": "2026-10-19T17:46:18Z",
-  "language": "Rust",
-  "stars_per_day": 0.03,
-  "age_days": 60,
-  "topics": [
-   "api-client",
-   "defi",
-   "market-making",
-   "order-book",
-   "prediction-market",
-   "rust",
-   "sdk",
-   "solana"
-  ]
- },
- {
   "full_name": "ihatecryptoai/ihatecrypto",
   "url": "https://github.com/ihatecryptoai/ihatecrypto",
   "description": "An AI crypto wallet for Mac and Windows: say what you want done with your crypto, see the move as cards, confirm with Touch ID or Windows Hello.",
@@ -1511,7 +1514,7 @@
   "created": "2026-10-20T22:57:29Z",
   "language": "Swift",
   "stars_per_day": 0.03,
-  "age_days": 58,
+  "age_days": 59,
   "topics": [
    "ai-agent",
    "ai-wallet",
@@ -1542,8 +1545,25 @@
   "created": "2026-11-12T00:59:54Z",
   "language": "HTML",
   "stars_per_day": 0.03,
-  "age_days": 36,
+  "age_days": 37,
   "topics": []
+ },
+ {
+  "full_name": "Positano777/idl-drift-watch",
+  "url": "https://github.com/Positano777/idl-drift-watch",
+  "description": "Offline structural review for Anchor-style Solana IDLs. Flags interface drift; no dependencies, network, or signing. MIT.",
+  "stars": 2,
+  "created": "2026-10-21T23:27:24Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.03,
+  "age_days": 58,
+  "topics": [
+   "anchor",
+   "developer-tools",
+   "idl",
+   "open-source",
+   "solana"
+  ]
  },
  {
   "full_name": "humblefool13/pashov-skills-solana",
@@ -1564,7 +1584,7 @@
   "created": "2026-11-11T02:43:49Z",
   "language": "Rust",
   "stars_per_day": 0.03,
-  "age_days": 37,
+  "age_days": 38,
   "topics": [
    "ai-security",
    "anchor",
@@ -1586,24 +1606,5 @@
   "stars_per_day": 0.02,
   "age_days": 51,
   "topics": []
- },
- {
-  "full_name": "hrekokovgmmek-lab/solana-wallet-tracker",
-  "url": "https://github.com/hrekokovgmmek-lab/solana-wallet-tracker",
-  "description": "Real-time Solana wallet tracker: buys and sells of any token, read from balance changes, with Telegram alerts. Read-only.",
-  "stars": 1,
-  "created": "2026-10-19T10:09:47Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.02,
-  "age_days": 60,
-  "topics": [
-   "defi",
-   "onchain-analytics",
-   "pumpfun",
-   "solana",
-   "telegram-bot",
-   "typescript",
-   "wallet-tracker"
-  ]
  }
 ]

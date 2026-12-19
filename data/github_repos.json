@@ -6,8 +6,8 @@
   "stars": 1145,
   "created": "2026-11-30T16:12:36Z",
   "language": "TypeScript",
-  "stars_per_day": 63.61,
-  "age_days": 18,
+  "stars_per_day": 60.26,
+  "age_days": 19,
   "topics": [
    "blockchain",
    "cli",
@@ -26,8 +26,8 @@
   "stars": 123,
   "created": "2026-12-14T15:46:44Z",
   "language": "Rust",
-  "stars_per_day": 30.75,
-  "age_days": 4,
+  "stars_per_day": 24.6,
+  "age_days": 5,
   "topics": []
  },
  {
@@ -37,8 +37,8 @@
   "stars": 126,
   "created": "2026-12-11T16:41:29Z",
   "language": "Python",
-  "stars_per_day": 18.0,
-  "age_days": 7,
+  "stars_per_day": 15.75,
+  "age_days": 8,
   "topics": [
    "ai-agents",
    "ai-trading",
@@ -97,8 +97,8 @@
   "stars": 173,
   "created": "2026-11-27T15:47:48Z",
   "language": "HTML",
-  "stars_per_day": 8.24,
-  "age_days": 21,
+  "stars_per_day": 7.86,
+  "age_days": 22,
   "topics": [
    "booster",
    "bot",
@@ -217,8 +217,8 @@
   "stars": 88,
   "created": "2026-11-25T14:31:04Z",
   "language": "Lean",
-  "stars_per_day": 3.83,
-  "age_days": 23,
+  "stars_per_day": 3.67,
+  "age_days": 24,
   "topics": []
  },
  {
@@ -248,8 +248,8 @@
   "stars": 66,
   "created": "2026-11-19T16:55:03Z",
   "language": "HTML",
-  "stars_per_day": 2.28,
-  "age_days": 29,
+  "stars_per_day": 2.2,
+  "age_days": 30,
   "topics": [
    "gas",
    "prepaid",
@@ -317,8 +317,8 @@
   "stars": 28,
   "created": "2026-11-26T17:06:24Z",
   "language": "Lean",
-  "stars_per_day": 1.27,
-  "age_days": 22,
+  "stars_per_day": 1.22,
+  "age_days": 23,
   "topics": [
    "compiler",
    "lean4",
@@ -367,14 +367,25 @@
   ]
  },
  {
+  "full_name": "sicknature-x/Sol-Warlock-Meteora-LP-Bot",
+  "url": "https://github.com/sicknature-x/Sol-Warlock-Meteora-LP-Bot",
+  "description": "Sol Warlock: bot LP Meteora DLMM di Solana. Paper/dry run by default, kontrol lewat Telegram Mini App.",
+  "stars": 30,
+  "created": "2026-11-11T11:51:52Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.79,
+  "age_days": 38,
+  "topics": []
+ },
+ {
   "full_name": "ValidatorStack/solana-vigil",
   "url": "https://github.com/ValidatorStack/solana-vigil",
   "description": "Solana validator health in 60 seconds: score, leader duties, rewards, disk forecast, Prometheus. One static binary, read-only, never touches your keys.",
   "stars": 30,
   "created": "2026-11-10T15:47:25Z",
   "language": "Go",
-  "stars_per_day": 0.79,
-  "age_days": 38,
+  "stars_per_day": 0.77,
+  "age_days": 39,
   "topics": [
    "alerting",
    "alpenglow",
@@ -387,50 +398,19 @@
   ]
  },
  {
-  "full_name": "sicknature-x/Sol-Warlock-Meteora-LP-Bot",
-  "url": "https://github.com/sicknature-x/Sol-Warlock-Meteora-LP-Bot",
-  "description": "Sol Warlock: bot LP Meteora DLMM di Solana. Paper/dry run by default, kontrol lewat Telegram Mini App.",
-  "stars": 30,
-  "created": "2026-11-11T11:51:52Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.79,
-  "age_days": 38,
-  "topics": []
- },
- {
   "full_name": "askglyph/glyph",
   "url": "https://github.com/askglyph/glyph",
   "description": "an ascii manta that guards the $GLYPH reserve",
   "stars": 31,
   "created": "2026-11-02T14:55:37Z",
   "language": "TypeScript",
-  "stars_per_day": 0.67,
-  "age_days": 46,
+  "stars_per_day": 0.66,
+  "age_days": 47,
   "topics": [
    "ai-agent",
    "ascii",
    "compressed-nft",
    "solana"
-  ]
- },
- {
-  "full_name": "Mizd1r/runefi",
-  "url": "https://github.com/Mizd1r/runefi",
-  "description": "The loan that pays itself back in Bitcoin. Borrow USDC or SOL against Etchy runes on Solana; Etchy rewards repay the loan.",
-  "stars": 2,
-  "created": "2026-12-15T14:56:08Z",
-  "language": "Rust",
-  "stars_per_day": 0.67,
-  "age_days": 3,
-  "topics": [
-   "bitcoin",
-   "crypto-loans",
-   "defi",
-   "etchy",
-   "lending",
-   "runefi",
-   "runes",
-   "self-repaying-loans"
   ]
  },
  {
@@ -476,13 +456,33 @@
   "topics": []
  },
  {
+  "full_name": "Mizd1r/runefi",
+  "url": "https://github.com/Mizd1r/runefi",
+  "description": "The loan that pays itself back in Bitcoin. Borrow USDC or SOL against Etchy runes on Solana; Etchy rewards repay the loan.",
+  "stars": 2,
+  "created": "2026-12-15T14:56:08Z",
+  "language": "Rust",
+  "stars_per_day": 0.5,
+  "age_days": 4,
+  "topics": [
+   "bitcoin",
+   "crypto-loans",
+   "defi",
+   "etchy",
+   "lending",
+   "runefi",
+   "runes",
+   "self-repaying-loans"
+  ]
+ },
+ {
   "full_name": "atsp-protocol/x402-conformance",
   "url": "https://github.com/atsp-protocol/x402-conformance",
   "description": "Conformance and fault-injection safety tests for x402 payments: catch double-credit, early credit and broken-settle bugs in your facilitator or resource server, in one CI step. GitHub Action, PyPI and",
-  "stars": 27,
+  "stars": 29,
   "created": "2026-10-20T11:08:11Z",
   "language": "Python",
-  "stars_per_day": 0.45,
+  "stars_per_day": 0.48,
   "age_days": 60,
   "topics": [
    "agentic-commerce",
@@ -494,17 +494,6 @@
    "free",
    "gitlab-ci"
   ]
- },
- {
-  "full_name": "firedancer-io/svm-selftest",
-  "url": "https://github.com/firedancer-io/svm-selftest",
-  "description": "Solana program that test the SVM",
-  "stars": 4,
-  "created": "2026-12-08T16:48:17Z",
-  "language": "Assembly",
-  "stars_per_day": 0.4,
-  "age_days": 10,
-  "topics": []
  },
  {
   "full_name": "trustless-engineering/only-blocks",
@@ -536,7 +525,18 @@
   "created": "2026-10-28T14:37:16Z",
   "language": "Rust",
   "stars_per_day": 0.37,
-  "age_days": 51,
+  "age_days": 52,
+  "topics": []
+ },
+ {
+  "full_name": "firedancer-io/svm-selftest",
+  "url": "https://github.com/firedancer-io/svm-selftest",
+  "description": "Solana program that test the SVM",
+  "stars": 4,
+  "created": "2026-12-08T16:48:17Z",
+  "language": "Assembly",
+  "stars_per_day": 0.36,
+  "age_days": 11,
   "topics": []
  },
  {
@@ -546,8 +546,8 @@
   "stars": 8,
   "created": "2026-11-25T14:17:41Z",
   "language": "Go",
-  "stars_per_day": 0.35,
-  "age_days": 23,
+  "stars_per_day": 0.33,
+  "age_days": 24,
   "topics": [
    "anchor",
    "llm-agents",
@@ -676,26 +676,6 @@
   ]
  },
  {
-  "full_name": "Circular-fi/sol2lean",
-  "url": "https://github.com/Circular-fi/sol2lean",
-  "description": "Port deployed Solana programs (Rust/Anchor) to Lean 4 compiled to sBPF with lean-svm, and check each port against the deployed ELF by replaying the program's whole mainnet history plus adversarial var",
-  "stars": 3,
-  "created": "2026-12-01T14:19:35Z",
-  "language": "Lean",
-  "stars_per_day": 0.18,
-  "age_days": 17,
-  "topics": [
-   "anchor",
-   "blockchain",
-   "differential-testing",
-   "formal-methods",
-   "lean-svm",
-   "lean4",
-   "litesvm",
-   "mutation-testing"
-  ]
- },
- {
   "full_name": "Lean-Client/lean-proofs",
   "url": "https://github.com/Lean-Client/lean-proofs",
   "description": "Explore what Solana program proofs cover, compare builds and learn how proof bounties are checked.",
@@ -732,6 +712,26 @@
   ]
  },
  {
+  "full_name": "Circular-fi/sol2lean",
+  "url": "https://github.com/Circular-fi/sol2lean",
+  "description": "Port deployed Solana programs (Rust/Anchor) to Lean 4 compiled to sBPF with lean-svm, and check each port against the deployed ELF by replaying the program's whole mainnet history plus adversarial var",
+  "stars": 3,
+  "created": "2026-12-01T14:19:35Z",
+  "language": "Lean",
+  "stars_per_day": 0.17,
+  "age_days": 18,
+  "topics": [
+   "anchor",
+   "blockchain",
+   "differential-testing",
+   "formal-methods",
+   "lean-svm",
+   "lean4",
+   "litesvm",
+   "mutation-testing"
+  ]
+ },
+ {
   "full_name": "ultratestbro/anywalletkit",
   "url": "https://github.com/ultratestbro/anywalletkit",
   "description": "Any Wallet Kit \u2014 open wallet SDK: chains, swaps and bridges, DeFi modules",
@@ -739,7 +739,7 @@
   "created": "2026-10-24T13:50:45Z",
   "language": "TypeScript",
   "stars_per_day": 0.16,
-  "age_days": 55,
+  "age_days": 56,
   "topics": [
    "bitcoin",
    "cross-chain",
@@ -770,7 +770,7 @@
   "created": "2026-11-05T15:55:55Z",
   "language": "TypeScript",
   "stars_per_day": 0.14,
-  "age_days": 43,
+  "age_days": 44,
   "topics": [
    "helius",
    "monitoring",
@@ -849,25 +849,6 @@
   ]
  },
  {
-  "full_name": "sieralabs/oddsay",
-  "url": "https://github.com/sieralabs/oddsay",
-  "description": "Non-custodial 15-minute price protection and micro-duration hedging on Solana \u2014 without leverage, margin calls, or liquidations.",
-  "stars": 2,
-  "created": "2026-12-01T13:46:28Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.12,
-  "age_days": 17,
-  "topics": [
-   "defi",
-   "devnet",
-   "hedging",
-   "nextjs",
-   "prediction-market",
-   "solana",
-   "typescript"
-  ]
- },
- {
   "full_name": "esteexbt/gooplabb",
   "url": "https://github.com/esteexbt/gooplabb",
   "description": "How any Solana token died, and whether the one you're holding is showing the same signs.",
@@ -928,6 +909,25 @@
   "stars_per_day": 0.11,
   "age_days": 54,
   "topics": []
+ },
+ {
+  "full_name": "sieralabs/oddsay",
+  "url": "https://github.com/sieralabs/oddsay",
+  "description": "Non-custodial 15-minute price protection and micro-duration hedging on Solana \u2014 without leverage, margin calls, or liquidations.",
+  "stars": 2,
+  "created": "2026-12-01T13:46:28Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.11,
+  "age_days": 18,
+  "topics": [
+   "defi",
+   "devnet",
+   "hedging",
+   "nextjs",
+   "prediction-market",
+   "solana",
+   "typescript"
+  ]
  },
  {
   "full_name": "BadmonLano/perps",
@@ -1010,7 +1010,7 @@
   "created": "2026-10-23T16:40:37Z",
   "language": "Python",
   "stars_per_day": 0.09,
-  "age_days": 56,
+  "age_days": 57,
   "topics": [
    "ai-agent",
    "autonomous-agents",
@@ -1117,26 +1117,6 @@
   ]
  },
  {
-  "full_name": "FoundationStoneAlgorithms/TokenWork",
-  "url": "https://github.com/FoundationStoneAlgorithms/TokenWork",
-  "description": "Business capital markets infrastructure \u2014 legally structured equity issuance for African SMEs.",
-  "stars": 2,
-  "created": "2026-11-18T15:50:22Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.07,
-  "age_days": 30,
-  "topics": [
-   "africa",
-   "anchor",
-   "capital-markets",
-   "fintech",
-   "rust",
-   "solana",
-   "tokenization",
-   "uganda"
-  ]
- },
- {
   "full_name": "RedDuckTeam/redduck-solana-audit",
   "url": "https://github.com/RedDuckTeam/redduck-solana-audit",
   "description": "An Agent Skill that reviews Solana programs (Anchor, native solana-program, Pinocchio) at the level of architecture, not only line by line.",
@@ -1225,7 +1205,7 @@
   "created": "2026-12-02T15:56:12Z",
   "language": "Python",
   "stars_per_day": 0.06,
-  "age_days": 16,
+  "age_days": 17,
   "topics": [
    "crypto-bot",
    "defi",
@@ -1255,6 +1235,26 @@
    "nodejs",
    "npm",
    "solana"
+  ]
+ },
+ {
+  "full_name": "FoundationStoneAlgorithms/TokenWork",
+  "url": "https://github.com/FoundationStoneAlgorithms/TokenWork",
+  "description": "Business capital markets infrastructure \u2014 legally structured equity issuance for African SMEs.",
+  "stars": 2,
+  "created": "2026-11-18T15:50:22Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.06,
+  "age_days": 31,
+  "topics": [
+   "africa",
+   "anchor",
+   "capital-markets",
+   "fintech",
+   "rust",
+   "solana",
+   "tokenization",
+   "uganda"
   ]
  },
  {
@@ -1315,7 +1315,7 @@
   "created": "2026-11-09T15:10:07Z",
   "language": "TypeScript",
   "stars_per_day": 0.05,
-  "age_days": 39,
+  "age_days": 40,
   "topics": [
    "chrome-extension",
    "defi",
@@ -1355,7 +1355,7 @@
   "created": "2026-11-27T16:05:32Z",
   "language": "TypeScript",
   "stars_per_day": 0.05,
-  "age_days": 21,
+  "age_days": 22,
   "topics": [
    "anchor",
    "bug-bounty",
@@ -1375,7 +1375,7 @@
   "created": "2026-11-28T14:07:45Z",
   "language": "JavaScript",
   "stars_per_day": 0.05,
-  "age_days": 20,
+  "age_days": 21,
   "topics": [
    "anchor",
    "payments",
@@ -1449,7 +1449,7 @@
   "created": "2026-11-03T13:26:52Z",
   "language": "TypeScript",
   "stars_per_day": 0.04,
-  "age_days": 45,
+  "age_days": 46,
   "topics": [
    "anchor",
    "bonding-curve",
@@ -1541,7 +1541,7 @@
   "created": "2026-11-18T15:10:24Z",
   "language": "TypeScript",
   "stars_per_day": 0.03,
-  "age_days": 30,
+  "age_days": 31,
   "topics": []
  },
  {
@@ -1611,7 +1611,7 @@
   "created": "2026-10-28T13:15:12Z",
   "language": "Rust",
   "stars_per_day": 0.02,
-  "age_days": 51,
+  "age_days": 52,
   "topics": []
  }
 ]

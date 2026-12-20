@@ -1,26 +1,5 @@
 [
  {
-  "full_name": "ur4ix/SolOS",
-  "url": "https://github.com/ur4ix/SolOS",
-  "description": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
-  "stars": 299,
-  "created": "2026-12-18T21:30:44Z",
-  "language": "Python",
-  "stars_per_day": 299.0,
-  "age_days": 1,
-  "topics": [
-   "crypto",
-   "debian",
-   "kde-plasma",
-   "linux",
-   "live-iso",
-   "memecoin",
-   "phishing-protection",
-   "security"
-  ],
-  "flag": "velocity-anomaly"
- },
- {
   "full_name": "qubitsolana/solanaqubit",
   "url": "https://github.com/qubitsolana/solanaqubit",
   "description": "Solana Qubit payment backend, protected vault programs, and client SDK.",
@@ -40,7 +19,7 @@
   "created": "2026-12-01T19:21:25Z",
   "language": "Rust",
   "stars_per_day": 0.11,
-  "age_days": 18,
+  "age_days": 19,
   "topics": [],
   "flag": "brand-impersonation"
  }

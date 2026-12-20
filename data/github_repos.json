@@ -1,25 +1,5 @@
 [
  {
-  "full_name": "ur4ix/SolOS",
-  "url": "https://github.com/ur4ix/SolOS",
-  "description": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
-  "stars": 102,
-  "created": "2026-12-18T21:30:44Z",
-  "language": "Python",
-  "stars_per_day": 102.0,
-  "age_days": 1,
-  "topics": [
-   "crypto",
-   "debian",
-   "kde-plasma",
-   "linux",
-   "live-iso",
-   "memecoin",
-   "phishing-protection",
-   "security"
-  ]
- },
- {
   "full_name": "Wangdev0/ebti",
   "url": "https://github.com/Wangdev0/ebti",
   "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
@@ -197,8 +177,8 @@
   "stars": 54,
   "created": "2026-12-07T07:05:54Z",
   "language": "Rust",
-  "stars_per_day": 4.5,
-  "age_days": 12,
+  "stars_per_day": 4.15,
+  "age_days": 13,
   "topics": [
    "solana",
    "solana-pumpfun",
@@ -214,11 +194,11 @@
   "full_name": "setyamickala/airdrop-agent",
   "url": "https://github.com/setyamickala/airdrop-agent",
   "description": "Autonomous airdrop operator: identities, wallets, socials, testnets, quests, radar \u2014 guarded CLI + MCP",
-  "stars": 123,
+  "stars": 124,
   "created": "2026-11-19T07:56:28Z",
   "language": "Python",
-  "stars_per_day": 4.1,
-  "age_days": 30,
+  "stars_per_day": 4.0,
+  "age_days": 31,
   "topics": [
    "airdrop",
    "automation",
@@ -248,8 +228,8 @@
   "stars": 33,
   "created": "2026-12-07T07:05:57Z",
   "language": "Rust",
-  "stars_per_day": 2.75,
-  "age_days": 12,
+  "stars_per_day": 2.54,
+  "age_days": 13,
   "topics": [
    "solana",
    "solana-rent",
@@ -286,8 +266,8 @@
   "stars": 97,
   "created": "2026-11-03T07:33:52Z",
   "language": "JavaScript",
-  "stars_per_day": 2.11,
-  "age_days": 46,
+  "stars_per_day": 2.06,
+  "age_days": 47,
   "topics": [
    "agent-skills",
    "ai-security",
@@ -306,8 +286,8 @@
   "stars": 23,
   "created": "2026-12-03T07:47:17Z",
   "language": "Rust",
-  "stars_per_day": 1.44,
-  "age_days": 16,
+  "stars_per_day": 1.35,
+  "age_days": 17,
   "topics": [
    "blockchain",
    "cryptography",
@@ -326,8 +306,8 @@
   "stars": 36,
   "created": "2026-11-22T05:55:38Z",
   "language": "JavaScript",
-  "stars_per_day": 1.33,
-  "age_days": 27,
+  "stars_per_day": 1.29,
+  "age_days": 28,
   "topics": []
  },
  {
@@ -353,8 +333,8 @@
   "stars": 46,
   "created": "2026-11-10T09:02:55Z",
   "language": "TypeScript",
-  "stars_per_day": 1.18,
-  "age_days": 39,
+  "stars_per_day": 1.15,
+  "age_days": 40,
   "topics": [
    "agent-payments",
    "ai-agents",
@@ -387,17 +367,6 @@
   ]
  },
  {
-  "full_name": "sicknature-x/Sol-Warlock-Meteora-LP-Bot",
-  "url": "https://github.com/sicknature-x/Sol-Warlock-Meteora-LP-Bot",
-  "description": "Sol Warlock: bot LP Meteora DLMM di Solana. Paper/dry run by default, kontrol lewat Telegram Mini App.",
-  "stars": 30,
-  "created": "2026-11-11T11:51:52Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.79,
-  "age_days": 38,
-  "topics": []
- },
- {
   "full_name": "ValidatorStack/solana-vigil",
   "url": "https://github.com/ValidatorStack/solana-vigil",
   "description": "Solana validator health in 60 seconds: score, leader duties, rewards, disk forecast, Prometheus. One static binary, read-only, never touches your keys.",
@@ -416,6 +385,17 @@
    "grafana",
    "infrastructure"
   ]
+ },
+ {
+  "full_name": "sicknature-x/Sol-Warlock-Meteora-LP-Bot",
+  "url": "https://github.com/sicknature-x/Sol-Warlock-Meteora-LP-Bot",
+  "description": "Sol Warlock: bot LP Meteora DLMM di Solana. Paper/dry run by default, kontrol lewat Telegram Mini App.",
+  "stars": 30,
+  "created": "2026-11-11T11:51:52Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.77,
+  "age_days": 39,
+  "topics": []
  },
  {
   "full_name": "askglyph/glyph",
@@ -440,8 +420,8 @@
   "stars": 34,
   "created": "2026-10-28T11:32:08Z",
   "language": "Rust",
-  "stars_per_day": 0.65,
-  "age_days": 52,
+  "stars_per_day": 0.64,
+  "age_days": 53,
   "topics": []
  },
  {
@@ -451,8 +431,8 @@
   "stars": 34,
   "created": "2026-10-27T08:00:42Z",
   "language": "Rust",
-  "stars_per_day": 0.64,
-  "age_days": 53,
+  "stars_per_day": 0.63,
+  "age_days": 54,
   "topics": [
    "decentralized-storage",
    "depin",
@@ -471,8 +451,8 @@
   "stars": 34,
   "created": "2026-10-24T10:03:37Z",
   "language": "Solidity",
-  "stars_per_day": 0.61,
-  "age_days": 56,
+  "stars_per_day": 0.6,
+  "age_days": 57,
   "topics": []
  },
  {
@@ -496,17 +476,6 @@
   ]
  },
  {
-  "full_name": "techleadevelopers/defi-surface-mapper",
-  "url": "https://github.com/techleadevelopers/defi-surface-mapper",
-  "description": "Two-phase reconnaissance and verification pipeline for Solana DeFi protocols: discover mints/programs, map architecture, extract risk surface (duplicate price sources, stale cache, inflatable rate), a",
-  "stars": 1,
-  "created": "2026-12-17T10:02:48Z",
-  "language": "Python",
-  "stars_per_day": 0.5,
-  "age_days": 2,
-  "topics": []
- },
- {
   "full_name": "firedancer-io/svm-selftest",
   "url": "https://github.com/firedancer-io/svm-selftest",
   "description": "Solana program that test the SVM",
@@ -518,17 +487,6 @@
   "topics": []
  },
  {
-  "full_name": "AndrewBrick56/Loreforge-Ai",
-  "url": "https://github.com/AndrewBrick56/Loreforge-Ai",
-  "description": "AI character creation and memecoin branding tools built with Next.js, Supabase, OpenAI and Solana.",
-  "stars": 22,
-  "created": "2026-10-22T11:29:57Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.38,
-  "age_days": 58,
-  "topics": []
- },
- {
   "full_name": "trustless-engineering/only-blocks",
   "url": "https://github.com/trustless-engineering/only-blocks",
   "description": "Historical Solana getBlock JSON-RPC in a single process, 0 disk bytes, 2 HTTP Range reads, and 0 dependencies \u2014 implemented from scratch across 23 programming languages.",
@@ -537,6 +495,17 @@
   "language": "Rust",
   "stars_per_day": 0.38,
   "age_days": 24,
+  "topics": []
+ },
+ {
+  "full_name": "AndrewBrick56/Loreforge-Ai",
+  "url": "https://github.com/AndrewBrick56/Loreforge-Ai",
+  "description": "AI character creation and memecoin branding tools built with Next.js, Supabase, OpenAI and Solana.",
+  "stars": 22,
+  "created": "2026-10-22T11:29:57Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.37,
+  "age_days": 59,
   "topics": []
  },
  {
@@ -569,6 +538,17 @@
   ]
  },
  {
+  "full_name": "techleadevelopers/defi-surface-mapper",
+  "url": "https://github.com/techleadevelopers/defi-surface-mapper",
+  "description": "Two-phase reconnaissance and verification pipeline for Solana DeFi protocols: discover mints/programs, map architecture, extract risk surface (duplicate price sources, stale cache, inflatable rate), a",
+  "stars": 1,
+  "created": "2026-12-17T10:02:48Z",
+  "language": "Python",
+  "stars_per_day": 0.33,
+  "age_days": 3,
+  "topics": []
+ },
+ {
   "full_name": "makedotfun/prize-escrow",
   "url": "https://github.com/makedotfun/prize-escrow",
   "description": "make.fun prize escrow (Solana program source)",
@@ -593,8 +573,8 @@
   "stars": 9,
   "created": "2026-11-20T10:06:11Z",
   "language": "TypeScript",
-  "stars_per_day": 0.31,
-  "age_days": 29,
+  "stars_per_day": 0.3,
+  "age_days": 30,
   "topics": [
    "2d-game",
    "anchor",
@@ -613,8 +593,8 @@
   "stars": 3,
   "created": "2026-12-07T11:50:24Z",
   "language": "JavaScript",
-  "stars_per_day": 0.25,
-  "age_days": 12,
+  "stars_per_day": 0.23,
+  "age_days": 13,
   "topics": [
    "agent-skills",
    "ai-agents",
@@ -638,17 +618,6 @@
   "topics": []
  },
  {
-  "full_name": "tanmay4l/cu-bound",
-  "url": "https://github.com/tanmay4l/cu-bound",
-  "description": "The most compute a Solana program can use, read off its bytecode. Built on the lean-svm model.",
-  "stars": 2,
-  "created": "2026-12-09T06:58:12Z",
-  "language": "Lean",
-  "stars_per_day": 0.2,
-  "age_days": 10,
-  "topics": []
- },
- {
   "full_name": "vardekxyz/solwhy",
   "url": "https://github.com/vardekxyz/solwhy",
   "description": "Why did my Solana transaction fail? Names the failing program, decodes the error, and tells you the fix. Rust CLI + library.",
@@ -667,14 +636,25 @@
   ]
  },
  {
+  "full_name": "tanmay4l/cu-bound",
+  "url": "https://github.com/tanmay4l/cu-bound",
+  "description": "The most compute a Solana program can use, read off its bytecode. Built on the lean-svm model.",
+  "stars": 2,
+  "created": "2026-12-09T06:58:12Z",
+  "language": "Lean",
+  "stars_per_day": 0.18,
+  "age_days": 11,
+  "topics": []
+ },
+ {
   "full_name": "orrery-node/orrery",
   "url": "https://github.com/orrery-node/orrery",
   "description": "AI inference, peer to peer. A router on your computer pays providers directly on Solana. Zero cut in between.",
   "stars": 8,
   "created": "2026-11-06T05:31:45Z",
   "language": "TypeScript",
-  "stars_per_day": 0.19,
-  "age_days": 43,
+  "stars_per_day": 0.18,
+  "age_days": 44,
   "topics": [
    "ai",
    "anchor",
@@ -684,22 +664,6 @@
    "openai-compatible",
    "p2p",
    "payment-channels"
-  ]
- },
- {
-  "full_name": "Lean-Client/lean-proofs",
-  "url": "https://github.com/Lean-Client/lean-proofs",
-  "description": "Explore what Solana program proofs cover, compare builds and learn how proof bounties are checked.",
-  "stars": 2,
-  "created": "2026-12-08T06:17:28Z",
-  "language": "Lean",
-  "stars_per_day": 0.18,
-  "age_days": 11,
-  "topics": [
-   "formal-verification",
-   "lean4",
-   "proof-assistant",
-   "solana"
   ]
  },
  {
@@ -720,6 +684,22 @@
    "lean4",
    "litesvm",
    "mutation-testing"
+  ]
+ },
+ {
+  "full_name": "Lean-Client/lean-proofs",
+  "url": "https://github.com/Lean-Client/lean-proofs",
+  "description": "Explore what Solana program proofs cover, compare builds and learn how proof bounties are checked.",
+  "stars": 2,
+  "created": "2026-12-08T06:17:28Z",
+  "language": "Lean",
+  "stars_per_day": 0.17,
+  "age_days": 12,
+  "topics": [
+   "formal-verification",
+   "lean4",
+   "proof-assistant",
+   "solana"
   ]
  },
  {
@@ -786,7 +766,7 @@
   "created": "2026-10-23T12:04:50Z",
   "language": null,
   "stars_per_day": 0.14,
-  "age_days": 57,
+  "age_days": 58,
   "topics": [
    "bonkfun",
    "charts",
@@ -819,25 +799,6 @@
   "stars_per_day": 0.12,
   "age_days": 16,
   "topics": []
- },
- {
-  "full_name": "tata870333-sudo/solana-dip-sniper-python",
-  "url": "https://github.com/tata870333-sudo/solana-dip-sniper-python",
-  "description": "Solana dip-buying bot with auto take-profit in Python, via Jupiter. Runs on Android (Termux) or a Linux VPS.",
-  "stars": 2,
-  "created": "2026-12-02T11:52:01Z",
-  "language": "Python",
-  "stars_per_day": 0.12,
-  "age_days": 17,
-  "topics": [
-   "crypto-bot",
-   "defi",
-   "jupiter-aggregator",
-   "python",
-   "solana",
-   "termux",
-   "trading-bot"
-  ]
  },
  {
   "full_name": "esteexbt/gooplabb",
@@ -880,17 +841,6 @@
   ]
  },
  {
-  "full_name": "habibjassir/solana-dx-mcp",
-  "url": "https://github.com/habibjassir/solana-dx-mcp",
-  "description": "Lightweight local MCP server and CLI for Solana/Anchor DX: IDLs, PDAs, account/tx decoding, compute units and rent.",
-  "stars": 1,
-  "created": "2026-12-11T06:29:25Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.12,
-  "age_days": 8,
-  "topics": []
- },
- {
   "full_name": "typesol/typesol",
   "url": "https://github.com/typesol/typesol",
   "description": "Write Solana programs in TypeScript. Compiles a TypeScript subset to native SBF with Anchor-compatible IDLs.",
@@ -898,7 +848,7 @@
   "created": "2026-10-26T08:25:07Z",
   "language": "TypeScript",
   "stars_per_day": 0.11,
-  "age_days": 54,
+  "age_days": 55,
   "topics": []
  },
  {
@@ -922,6 +872,25 @@
   ]
  },
  {
+  "full_name": "tata870333-sudo/solana-dip-sniper-python",
+  "url": "https://github.com/tata870333-sudo/solana-dip-sniper-python",
+  "description": "Solana dip-buying bot with auto take-profit in Python, via Jupiter. Runs on Android (Termux) or a Linux VPS.",
+  "stars": 2,
+  "created": "2026-12-02T11:52:01Z",
+  "language": "Python",
+  "stars_per_day": 0.11,
+  "age_days": 18,
+  "topics": [
+   "crypto-bot",
+   "defi",
+   "jupiter-aggregator",
+   "python",
+   "solana",
+   "termux",
+   "trading-bot"
+  ]
+ },
+ {
   "full_name": "sieralabs/oddsay",
   "url": "https://github.com/sieralabs/oddsay",
   "description": "Non-custodial 15-minute price protection and micro-duration hedging on Solana \u2014 without leverage, margin calls, or liquidations.",
@@ -941,20 +910,15 @@
   ]
  },
  {
-  "full_name": "won-topiaa/everytick",
-  "url": "https://github.com/won-topiaa/everytick",
-  "description": "A Solana trading workspace to discover, research, and trade on-chain assets.",
+  "full_name": "habibjassir/solana-dx-mcp",
+  "url": "https://github.com/habibjassir/solana-dx-mcp",
+  "description": "Lightweight local MCP server and CLI for Solana/Anchor DX: IDLs, PDAs, account/tx decoding, compute units and rent.",
   "stars": 1,
-  "created": "2026-12-09T06:35:50Z",
+  "created": "2026-12-11T06:29:25Z",
   "language": "TypeScript",
-  "stars_per_day": 0.1,
-  "age_days": 10,
-  "topics": [
-   "defi",
-   "onchain-trading",
-   "solana",
-   "trading-terminal"
-  ]
+  "stars_per_day": 0.11,
+  "age_days": 9,
+  "topics": []
  },
  {
   "full_name": "BadmonLano/perps",
@@ -997,6 +961,22 @@
   ]
  },
  {
+  "full_name": "won-topiaa/everytick",
+  "url": "https://github.com/won-topiaa/everytick",
+  "description": "A Solana trading workspace to discover, research, and trade on-chain assets.",
+  "stars": 1,
+  "created": "2026-12-09T06:35:50Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.09,
+  "age_days": 11,
+  "topics": [
+   "defi",
+   "onchain-trading",
+   "solana",
+   "trading-terminal"
+  ]
+ },
+ {
   "full_name": "AcruxComputer/acrux",
   "url": "https://github.com/AcruxComputer/acrux",
   "description": "Solana at 50 ms. A Solana fork with New Constellation consensus.",
@@ -1004,7 +984,7 @@
   "created": "2026-11-16T10:15:16Z",
   "language": "Rust",
   "stars_per_day": 0.09,
-  "age_days": 33,
+  "age_days": 34,
   "topics": [
    "alpenglow",
    "anchor",
@@ -1014,21 +994,6 @@
    "rust",
    "solana",
    "typescript"
-  ]
- },
- {
-  "full_name": "barestate-ai/oms",
-  "url": "https://github.com/barestate-ai/oms",
-  "description": "OMS: a local Solana coding harness",
-  "stars": 3,
-  "created": "2026-11-14T10:03:02Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.09,
-  "age_days": 35,
-  "topics": [
-   "anchor",
-   "solana",
-   "surfpool"
   ]
  },
  {
@@ -1056,19 +1021,23 @@
   "created": "2026-12-07T06:11:08Z",
   "language": "Rust",
   "stars_per_day": 0.08,
-  "age_days": 12,
+  "age_days": 13,
   "topics": []
  },
  {
-  "full_name": "NSEVEjk0/shotstack",
-  "url": "https://github.com/NSEVEjk0/shotstack",
-  "description": "One deposit, many conditional reservations \u2014 atomic Solana clearing vault (Anchor)",
-  "stars": 1,
-  "created": "2026-12-06T07:56:44Z",
+  "full_name": "barestate-ai/oms",
+  "url": "https://github.com/barestate-ai/oms",
+  "description": "OMS: a local Solana coding harness",
+  "stars": 3,
+  "created": "2026-11-14T10:03:02Z",
   "language": "TypeScript",
   "stars_per_day": 0.08,
-  "age_days": 13,
-  "topics": []
+  "age_days": 36,
+  "topics": [
+   "anchor",
+   "solana",
+   "surfpool"
+  ]
  },
  {
   "full_name": "princedotrs/solana-audit",
@@ -1078,7 +1047,7 @@
   "created": "2026-10-24T10:10:44Z",
   "language": "Rust",
   "stars_per_day": 0.07,
-  "age_days": 56,
+  "age_days": 57,
   "topics": [
    "agent-skills",
    "anchor",
@@ -1086,6 +1055,17 @@
    "security",
    "solana"
   ]
+ },
+ {
+  "full_name": "NSEVEjk0/shotstack",
+  "url": "https://github.com/NSEVEjk0/shotstack",
+  "description": "One deposit, many conditional reservations \u2014 atomic Solana clearing vault (Anchor)",
+  "stars": 1,
+  "created": "2026-12-06T07:56:44Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.07,
+  "age_days": 14,
+  "topics": []
  },
  {
   "full_name": "RedDuckTeam/redduck-solana-audit",
@@ -1106,7 +1086,7 @@
   "created": "2026-11-17T06:52:26Z",
   "language": null,
   "stars_per_day": 0.06,
-  "age_days": 32,
+  "age_days": 33,
   "topics": []
  },
  {
@@ -1286,22 +1266,6 @@
   ]
  },
  {
-  "full_name": "aetelierxyz/aetelier-clarion",
-  "url": "https://github.com/aetelierxyz/aetelier-clarion",
-  "description": "Commit-reveal attestation of off-chain datasets on Solana: program, formulae and offline verifier",
-  "stars": 2,
-  "created": "2026-11-05T07:08:39Z",
-  "language": "Rust",
-  "stars_per_day": 0.05,
-  "age_days": 44,
-  "topics": [
-   "aetelier",
-   "attestation",
-   "rust-lang",
-   "solana-programmable"
-  ]
- },
- {
   "full_name": "mzogot/MeteoraQuickPresets",
   "url": "https://github.com/mzogot/MeteoraQuickPresets",
   "description": "One-click presets for Meteora's DLMM Create Position panel. Unofficial Chrome extension that fills in the form and never submits it.",
@@ -1386,6 +1350,22 @@
   ]
  },
  {
+  "full_name": "aetelierxyz/aetelier-clarion",
+  "url": "https://github.com/aetelierxyz/aetelier-clarion",
+  "description": "Commit-reveal attestation of off-chain datasets on Solana: program, formulae and offline verifier",
+  "stars": 2,
+  "created": "2026-11-05T07:08:39Z",
+  "language": "Rust",
+  "stars_per_day": 0.04,
+  "age_days": 45,
+  "topics": [
+   "aetelier",
+   "attestation",
+   "rust-lang",
+   "solana-programmable"
+  ]
+ },
+ {
   "full_name": "keldxd/upgrade-rehearsal",
   "url": "https://github.com/keldxd/upgrade-rehearsal",
   "description": "Replay real mainnet transactions against old and new versions of a Solana program before upgrading",
@@ -1393,7 +1373,7 @@
   "created": "2026-10-28T07:14:57Z",
   "language": "Rust",
   "stars_per_day": 0.04,
-  "age_days": 52,
+  "age_days": 53,
   "topics": [
    "litesvm",
    "security",
@@ -1410,7 +1390,7 @@
   "created": "2026-10-30T06:54:33Z",
   "language": "Rust",
   "stars_per_day": 0.04,
-  "age_days": 50,
+  "age_days": 51,
   "topics": []
  },
  {
@@ -1421,7 +1401,7 @@
   "created": "2026-10-29T11:25:31Z",
   "language": "TypeScript",
   "stars_per_day": 0.04,
-  "age_days": 51,
+  "age_days": 52,
   "topics": [
    "ai-agent",
    "crypto",

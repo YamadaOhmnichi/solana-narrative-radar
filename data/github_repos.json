@@ -40,13 +40,24 @@
   ]
  },
  {
+  "full_name": "SrMessiSOL/rootbit",
+  "url": "https://github.com/SrMessiSOL/rootbit",
+  "description": "An experimental programming language and compiler for Solana with verification tools and reproducible benchmarks.",
+  "stars": 22,
+  "created": "2026-12-20T01:11:45Z",
+  "language": "Python",
+  "stars_per_day": 22.0,
+  "age_days": 1,
+  "topics": []
+ },
+ {
   "full_name": "sumjainceo/bitcode",
   "url": "https://github.com/sumjainceo/bitcode",
   "description": "Solana tokens encrypted to Bitcoin keys. Bitcoin-signed issuance, ElGamal-on-secp256k1 balances, BTC-quoted pairs and Bitcoin-anchored records. Rust core, Anchor program, TypeScript SDK.",
-  "stars": 123,
+  "stars": 124,
   "created": "2026-12-14T15:46:44Z",
   "language": "Rust",
-  "stars_per_day": 20.5,
+  "stars_per_day": 20.67,
   "age_days": 6,
   "topics": []
  },
@@ -54,10 +65,10 @@
   "full_name": "blsssdsavip/ai-trading-desk",
   "url": "https://github.com/blsssdsavip/ai-trading-desk",
   "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
-  "stars": 127,
+  "stars": 128,
   "created": "2026-12-11T16:41:29Z",
   "language": "Python",
-  "stars_per_day": 14.11,
+  "stars_per_day": 14.22,
   "age_days": 9,
   "topics": [
    "ai-agents",
@@ -77,8 +88,8 @@
   "stars": 111,
   "created": "2026-12-09T22:03:34Z",
   "language": "HTML",
-  "stars_per_day": 11.1,
-  "age_days": 10,
+  "stars_per_day": 10.09,
+  "age_days": 11,
   "topics": [
    "memecoin",
    "memecoin-bot",
@@ -97,8 +108,8 @@
   "stars": 115,
   "created": "2026-12-07T22:25:03Z",
   "language": null,
-  "stars_per_day": 9.58,
-  "age_days": 12,
+  "stars_per_day": 8.85,
+  "age_days": 13,
   "topics": [
    "accounting",
    "bitcoin",
@@ -137,8 +148,8 @@
   "stars": 165,
   "created": "2026-11-26T23:56:36Z",
   "language": "HTML",
-  "stars_per_day": 7.17,
-  "age_days": 23,
+  "stars_per_day": 6.88,
+  "age_days": 24,
   "topics": [
    "algorithmic-trading-quantitative",
    "api-client",
@@ -157,8 +168,8 @@
   "stars": 164,
   "created": "2026-11-26T23:56:06Z",
   "language": "HTML",
-  "stars_per_day": 7.13,
-  "age_days": 23,
+  "stars_per_day": 6.83,
+  "age_days": 24,
   "topics": [
    "astralane",
    "async-rust",
@@ -189,17 +200,6 @@
    "ducumentation",
    "ethereum"
   ]
- },
- {
-  "full_name": "SrMessiSOL/rootbit",
-  "url": "https://github.com/SrMessiSOL/rootbit",
-  "description": "An experimental programming language and compiler for Solana with verification tools and reproducible benchmarks.",
-  "stars": 6,
-  "created": "2026-12-20T01:11:45Z",
-  "language": "Python",
-  "stars_per_day": 6.0,
-  "age_days": 1,
-  "topics": []
  },
  {
   "full_name": "sPennington55/solana-pumpfun-jito-sniper",
@@ -378,13 +378,24 @@
   ]
  },
  {
+  "full_name": "0xNyk/solana-pq-sdk-stack",
+  "url": "https://github.com/0xNyk/solana-pq-sdk-stack",
+  "description": "Post-Quantum Solana TypeScript SDK stack: @solana/wallet-standard-pq, @solana/siws-pq, @solana/anchor-pq (TxV2 + off-curve ATAs), and zero-backend browser demo",
+  "stars": 1,
+  "created": "2026-12-20T03:31:33Z",
+  "language": "TypeScript",
+  "stars_per_day": 1.0,
+  "age_days": 1,
+  "topics": []
+ },
+ {
   "full_name": "donovancraig54/escrow-solana",
   "url": "https://github.com/donovancraig54/escrow-solana",
   "description": "An escrow program (smart contract) built for the Solana blockchain",
-  "stars": 34,
+  "stars": 35,
   "created": "2026-11-12T20:36:08Z",
   "language": "Rust",
-  "stars_per_day": 0.89,
+  "stars_per_day": 0.92,
   "age_days": 38,
   "topics": [
    "escrow-service",
@@ -529,17 +540,6 @@
   "topics": []
  },
  {
-  "full_name": "lgalabru/machine-trading",
-  "url": "https://github.com/lgalabru/machine-trading",
-  "description": "Workshop for researching trading strategies and evaluating AI models on Solana",
-  "stars": 19,
-  "created": "2026-10-28T14:37:16Z",
-  "language": "Rust",
-  "stars_per_day": 0.36,
-  "age_days": 53,
-  "topics": []
- },
- {
   "full_name": "trustless-engineering/only-blocks",
   "url": "https://github.com/trustless-engineering/only-blocks",
   "description": "Historical Solana getBlock JSON-RPC in a single process, 0 disk bytes, 2 HTTP Range reads, and 0 dependencies \u2014 implemented from scratch across 23 programming languages.",
@@ -548,6 +548,17 @@
   "language": "Rust",
   "stars_per_day": 0.36,
   "age_days": 25,
+  "topics": []
+ },
+ {
+  "full_name": "XRPLNick/evernode-sovereign-mesh",
+  "url": "https://github.com/XRPLNick/evernode-sovereign-mesh",
+  "description": "Programmable multichain HotPocket BFT networks on Evernode \u2014 independently validating 12 blockchains (Bitcoin Core v32.1, Ethereum Helios, Cardano Mithril, XRPL, Xahau, Stellar, Midnight, Litecoin, Do",
+  "stars": 2,
+  "created": "2026-12-15T04:10:47Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.33,
+  "age_days": 6,
   "topics": []
  },
  {
@@ -696,7 +707,7 @@
   "created": "2026-11-06T05:31:45Z",
   "language": "TypeScript",
   "stars_per_day": 0.18,
-  "age_days": 44,
+  "age_days": 45,
   "topics": [
    "ai",
    "anchor",
@@ -722,26 +733,6 @@
    "lean4",
    "proof-assistant",
    "solana"
-  ]
- },
- {
-  "full_name": "tata870333-sudo/solana-copy-trader-python",
-  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
-  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
-  "stars": 3,
-  "created": "2026-12-02T01:56:35Z",
-  "language": "Python",
-  "stars_per_day": 0.17,
-  "age_days": 18,
-  "topics": [
-   "copy-trading",
-   "crypto-bot",
-   "defi",
-   "jupiter",
-   "jupiter-aggregator",
-   "python",
-   "solana",
-   "termux"
   ]
  },
  {
@@ -782,6 +773,26 @@
    "hermes",
    "near",
    "react-native"
+  ]
+ },
+ {
+  "full_name": "tata870333-sudo/solana-copy-trader-python",
+  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
+  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
+  "stars": 3,
+  "created": "2026-12-02T01:56:35Z",
+  "language": "Python",
+  "stars_per_day": 0.16,
+  "age_days": 19,
+  "topics": [
+   "copy-trading",
+   "crypto-bot",
+   "defi",
+   "jupiter",
+   "jupiter-aggregator",
+   "python",
+   "solana",
+   "termux"
   ]
  },
  {
@@ -843,46 +854,6 @@
   "topics": []
  },
  {
-  "full_name": "esteexbt/gooplabb",
-  "url": "https://github.com/esteexbt/gooplabb",
-  "description": "How any Solana token died, and whether the one you're holding is showing the same signs.",
-  "stars": 2,
-  "created": "2026-12-02T22:29:04Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.12,
-  "age_days": 17,
-  "topics": [
-   "coingecko",
-   "coingecko-api",
-   "crypto",
-   "defi",
-   "memecoins",
-   "nextjs",
-   "onchain-analytics",
-   "solana"
-  ]
- },
- {
-  "full_name": "b-avb/znr402",
-  "url": "https://github.com/b-avb/znr402",
-  "description": "On-chain Rust firewall & MCP adapter stopping prompt-injection wallet drains for x402 AI agents on Solana.",
-  "stars": 3,
-  "created": "2026-11-23T22:59:02Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.12,
-  "age_days": 26,
-  "topics": [
-   "ai-agents",
-   "anchor",
-   "mcp",
-   "prompt-injection",
-   "rust",
-   "security",
-   "solana",
-   "x402"
-  ]
- },
- {
   "full_name": "typesol/typesol",
   "url": "https://github.com/typesol/typesol",
   "description": "Write Solana programs in TypeScript. Compiles a TypeScript subset to native SBF with Anchor-compatible IDLs.",
@@ -901,7 +872,7 @@
   "created": "2026-12-02T01:54:03Z",
   "language": "Python",
   "stars_per_day": 0.11,
-  "age_days": 18,
+  "age_days": 19,
   "topics": [
    "crypto-bot",
    "dca",
@@ -952,6 +923,46 @@
   ]
  },
  {
+  "full_name": "esteexbt/gooplabb",
+  "url": "https://github.com/esteexbt/gooplabb",
+  "description": "How any Solana token died, and whether the one you're holding is showing the same signs.",
+  "stars": 2,
+  "created": "2026-12-02T22:29:04Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.11,
+  "age_days": 18,
+  "topics": [
+   "coingecko",
+   "coingecko-api",
+   "crypto",
+   "defi",
+   "memecoins",
+   "nextjs",
+   "onchain-analytics",
+   "solana"
+  ]
+ },
+ {
+  "full_name": "b-avb/znr402",
+  "url": "https://github.com/b-avb/znr402",
+  "description": "On-chain Rust firewall & MCP adapter stopping prompt-injection wallet drains for x402 AI agents on Solana.",
+  "stars": 3,
+  "created": "2026-11-23T22:59:02Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.11,
+  "age_days": 27,
+  "topics": [
+   "ai-agents",
+   "anchor",
+   "mcp",
+   "prompt-injection",
+   "rust",
+   "security",
+   "solana",
+   "x402"
+  ]
+ },
+ {
   "full_name": "habibjassir/solana-dx-mcp",
   "url": "https://github.com/habibjassir/solana-dx-mcp",
   "description": "Lightweight local MCP server and CLI for Solana/Anchor DX: IDLs, PDAs, account/tx decoding, compute units and rent.",
@@ -970,7 +981,7 @@
   "created": "2026-10-27T22:41:14Z",
   "language": "Python",
   "stars_per_day": 0.09,
-  "age_days": 53,
+  "age_days": 54,
   "topics": [
    "ai-agent",
    "autonomous-agents",
@@ -1046,7 +1057,7 @@
   "created": "2026-11-28T04:13:33Z",
   "language": "TypeScript",
   "stars_per_day": 0.09,
-  "age_days": 22,
+  "age_days": 23,
   "topics": [
    "anchor",
    "javascript",
@@ -1106,7 +1117,7 @@
   "created": "2026-10-29T00:30:02Z",
   "language": "Rust",
   "stars_per_day": 0.06,
-  "age_days": 52,
+  "age_days": 53,
   "topics": []
  },
  {
@@ -1128,7 +1139,7 @@
   "created": "2026-11-18T01:21:29Z",
   "language": "Rust",
   "stars_per_day": 0.06,
-  "age_days": 32,
+  "age_days": 33,
   "topics": [
    "anchor",
    "mollusk-svm",
@@ -1147,7 +1158,7 @@
   "created": "2026-11-18T23:13:13Z",
   "language": "JavaScript",
   "stars_per_day": 0.06,
-  "age_days": 31,
+  "age_days": 32,
   "topics": [
    "backtesting",
    "blockchain",
@@ -1207,7 +1218,7 @@
   "created": "2026-12-04T03:37:25Z",
   "language": "Go",
   "stars_per_day": 0.06,
-  "age_days": 16,
+  "age_days": 17,
   "topics": [
    "crypto",
    "defi",
@@ -1227,7 +1238,7 @@
   "created": "2026-12-03T01:36:59Z",
   "language": "JavaScript",
   "stars_per_day": 0.06,
-  "age_days": 17,
+  "age_days": 18,
   "topics": [
    "crypto",
    "defi",
@@ -1267,7 +1278,7 @@
   "created": "2026-11-11T22:44:42Z",
   "language": null,
   "stars_per_day": 0.05,
-  "age_days": 38,
+  "age_days": 39,
   "topics": [
    "anchor",
    "course",
@@ -1471,7 +1482,7 @@
   "created": "2026-11-25T00:57:37Z",
   "language": null,
   "stars_per_day": 0.04,
-  "age_days": 25,
+  "age_days": 26,
   "topics": [
    "defi",
    "kamino",
@@ -1486,7 +1497,7 @@
   "created": "2026-11-26T23:44:15Z",
   "language": "Rust",
   "stars_per_day": 0.04,
-  "age_days": 23,
+  "age_days": 24,
   "topics": [
    "ai-agents",
    "defi",
@@ -1537,7 +1548,7 @@
   "created": "2026-11-12T00:59:54Z",
   "language": "HTML",
   "stars_per_day": 0.03,
-  "age_days": 38,
+  "age_days": 39,
   "topics": []
  },
  {
@@ -1558,23 +1569,6 @@
   ]
  },
  {
-  "full_name": "Positano777/idl-drift-watch",
-  "url": "https://github.com/Positano777/idl-drift-watch",
-  "description": "Offline structural review for Anchor-style Solana IDLs. Flags interface drift; no dependencies, network, or signing. MIT.",
-  "stars": 2,
-  "created": "2026-10-21T23:27:24Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.03,
-  "age_days": 59,
-  "topics": [
-   "anchor",
-   "developer-tools",
-   "idl",
-   "open-source",
-   "solana"
-  ]
- },
- {
   "full_name": "Quincy-Labs/solana-sec-bench",
   "url": "https://github.com/Quincy-Labs/solana-sec-bench",
   "description": "Benchmark for AI detection, patching and exploitation of Solana program vulnerabilities (Anchor and Pinocchio). Built on sec-bench-core.",
@@ -1582,7 +1576,7 @@
   "created": "2026-11-11T02:43:49Z",
   "language": "Rust",
   "stars_per_day": 0.03,
-  "age_days": 39,
+  "age_days": 40,
   "topics": [
    "ai-security",
    "anchor",
@@ -1593,17 +1587,6 @@
    "rust",
    "security"
   ]
- },
- {
-  "full_name": "payrogen/payrogen-program",
-  "url": "https://github.com/payrogen/payrogen-program",
-  "description": "Solana Smart Contract",
-  "stars": 1,
-  "created": "2026-10-28T13:15:12Z",
-  "language": "Rust",
-  "stars_per_day": 0.02,
-  "age_days": 53,
-  "topics": []
  },
  {
   "full_name": "humblefool13/pashov-skills-solana",

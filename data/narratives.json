@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T21:38:11+00:00",
+ "generated_at": "2026-12-21T05:42:38+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 267.5,
+   "score": 267.2,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 50,
-    "github_top_velocity": 267.52,
+    "github_repos": 51,
+    "github_top_velocity": 267.21,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -26,34 +26,34 @@
     },
     {
      "full_name": "sumjainceo/bitcode",
-     "stars_per_day": 20.5,
+     "stars_per_day": 20.67,
      "url": "https://github.com/sumjainceo/bitcode"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 14.11,
+     "stars_per_day": 14.22,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.17,
+     "stars_per_day": 6.88,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 220.3,
+   "score": 212.6,
    "confidence": "High",
    "evidence": {
     "github_repos": 17,
-    "github_top_velocity": 186.61,
+    "github_top_velocity": 185.3,
     "headline_hits": 2,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?"
     ],
-    "market_avg_7d_pct": 8.86,
+    "market_avg_7d_pct": 5.66,
     "sources_confirming": 3
    },
    "member_repos": [
@@ -64,7 +64,7 @@
     },
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 11.1,
+     "stars_per_day": 10.09,
      "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.17,
+     "stars_per_day": 6.88,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -86,11 +86,11 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 207.6,
+   "score": 207.3,
    "confidence": "High",
    "evidence": {
     "github_repos": 15,
-    "github_top_velocity": 159.62,
+    "github_top_velocity": 159.33,
     "headline_hits": 6,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -108,7 +108,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.17,
+     "stars_per_day": 6.88,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -130,11 +130,11 @@
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 147.0,
+   "score": 161.5,
    "confidence": "High",
    "evidence": {
     "github_repos": 56,
-    "github_top_velocity": 115.01,
+    "github_top_velocity": 129.52,
     "headline_hits": 4,
     "sample_headlines": [
      "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -151,34 +151,34 @@
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
+     "full_name": "SrMessiSOL/rootbit",
+     "stars_per_day": 22.0,
+     "url": "https://github.com/SrMessiSOL/rootbit"
+    },
+    {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 14.11,
+     "stars_per_day": 14.22,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 11.1,
+     "stars_per_day": 10.09,
      "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
      "stars_per_day": 7.52,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
-    },
-    {
-     "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.17,
-     "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 54.2,
+   "score": 54.6,
    "confidence": "High",
    "evidence": {
-    "github_repos": 16,
-    "github_top_velocity": 38.25,
+    "github_repos": 17,
+    "github_top_velocity": 38.56,
     "headline_hits": 2,
     "sample_headlines": [
      "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
@@ -190,12 +190,12 @@
    "member_repos": [
     {
      "full_name": "sumjainceo/bitcode",
-     "stars_per_day": 20.5,
+     "stars_per_day": 20.67,
      "url": "https://github.com/sumjainceo/bitcode"
     },
     {
      "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 9.58,
+     "stars_per_day": 8.85,
      "url": "https://github.com/groupatagde1982/cairnbook"
     },
     {
@@ -217,11 +217,11 @@
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 30.5,
+   "score": 30.2,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 22,
-    "github_top_velocity": 30.49,
+    "github_repos": 21,
+    "github_top_velocity": 30.18,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -230,12 +230,12 @@
    "member_repos": [
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 14.11,
+     "stars_per_day": 14.22,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 7.17,
+     "stars_per_day": 6.88,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -288,8 +288,8 @@
    "score": 12.4,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 10,
-    "github_top_velocity": 4.39,
+    "github_repos": 9,
+    "github_top_velocity": 4.37,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -367,11 +367,11 @@
   },
   {
    "narrative": "DePIN & Physical Infra",
-   "score": 0.6,
+   "score": 1.0,
    "confidence": "Low",
    "evidence": {
-    "github_repos": 1,
-    "github_top_velocity": 0.63,
+    "github_repos": 2,
+    "github_top_velocity": 0.96,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -382,6 +382,11 @@
      "full_name": "refrax-xyz/refrax-node",
      "stars_per_day": 0.63,
      "url": "https://github.com/refrax-xyz/refrax-node"
+    },
+    {
+     "full_name": "XRPLNick/evernode-sovereign-mesh",
+     "stars_per_day": 0.33,
+     "url": "https://github.com/XRPLNick/evernode-sovereign-mesh"
     }
    ]
   }

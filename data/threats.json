@@ -1,13 +1,76 @@
 [
  {
+  "full_name": "callback22/solana-anchor-rust-kit",
+  "url": "https://github.com/callback22/solana-anchor-rust-kit",
+  "description": "Solana Programs, Anchor Framework & SPL Token Kit \u2014 curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+  "stars": 338,
+  "created": "2026-12-21T09:47:50Z",
+  "language": "JavaScript",
+  "stars_per_day": 338.0,
+  "age_days": 1,
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "anthropic",
+   "claude-code",
+   "claude-skills",
+   "cline",
+   "codex",
+   "cursor"
+  ],
+  "flag": "velocity-anomaly"
+ },
+ {
+  "full_name": "vendoredverdigris/solidity-foundry-kit",
+  "url": "https://github.com/vendoredverdigris/solidity-foundry-kit",
+  "description": "Web3 and smart contract engineering Agent Skills for Solidity, Foundry fuzz testing, Viem/Wagmi dApps, Solana Anchor programs, and DeFi security.",
+  "stars": 338,
+  "created": "2026-12-21T08:39:05Z",
+  "language": "JavaScript",
+  "stars_per_day": 338.0,
+  "age_days": 1,
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "anthropic",
+   "claude-code",
+   "claude-skills",
+   "cline",
+   "codex",
+   "cursor"
+  ],
+  "flag": "velocity-anomaly"
+ },
+ {
+  "full_name": "EstebanHartman68/solana-security-kit",
+  "url": "https://github.com/EstebanHartman68/solana-security-kit",
+  "description": "Production Agent Skills for Solana & Security Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+  "stars": 337,
+  "created": "2026-12-21T10:49:26Z",
+  "language": "JavaScript",
+  "stars_per_day": 337.0,
+  "age_days": 1,
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "anthropic",
+   "browser-agent-type-safety",
+   "claude-code",
+   "claude-skills",
+   "cline",
+   "codex"
+  ],
+  "flag": "velocity-anomaly"
+ },
+ {
   "full_name": "qubitsolana/solanaqubit",
   "url": "https://github.com/qubitsolana/solanaqubit",
   "description": "Solana Qubit payment backend, protected vault programs, and client SDK.",
-  "stars": 140,
+  "stars": 139,
   "created": "2026-12-03T07:57:07Z",
   "language": "TypeScript",
-  "stars_per_day": 8.24,
-  "age_days": 17,
+  "stars_per_day": 7.72,
+  "age_days": 18,
   "topics": [],
   "flag": "brand-impersonation"
  },

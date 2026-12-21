@@ -63,6 +63,36 @@
  ],
  "decrypt": [
   {
+   "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+   "pub": "Mon, 21 Dec 2026 14:28:41 +0000",
+   "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase"
+  },
+  {
+   "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
+   "pub": "Mon, 21 Dec 2026 13:35:36 +0000",
+   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move"
+  },
+  {
+   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+   "pub": "Mon, 21 Dec 2026 13:27:48 +0000",
+   "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase"
+  },
+  {
+   "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+   "pub": "Mon, 21 Dec 2026 12:48:18 +0000",
+   "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote"
+  },
+  {
+   "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+   "pub": "Mon, 21 Dec 2026 10:37:09 +0000",
+   "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation"
+  },
+  {
+   "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+   "pub": "Mon, 21 Dec 2026 09:50:01 +0000",
+   "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass"
+  },
+  {
    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "pub": "Sun, 20 Dec 2026 15:01:04 +0000",
    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
@@ -91,36 +121,6 @@
    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
    "pub": "Fri, 18 Dec 2026 17:08:44 +0000",
    "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy"
-  },
-  {
-   "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-   "pub": "Fri, 18 Dec 2026 13:18:36 +0000",
-   "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi"
-  },
-  {
-   "title": "Morning Minute: Anthropic Offers $100M to Test Claude\u2019s Biology Ideas",
-   "pub": "Fri, 18 Dec 2026 13:07:43 +0000",
-   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas"
-  },
-  {
-   "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-   "pub": "Fri, 18 Dec 2026 12:55:58 +0000",
-   "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend"
-  },
-  {
-   "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-   "pub": "Fri, 18 Dec 2026 11:40:30 +0000",
-   "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
-  },
-  {
-   "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-   "pub": "Fri, 18 Dec 2026 10:31:02 +0000",
-   "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal"
-  },
-  {
-   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker\u2019s Reviews Vendor",
-   "pub": "Thu, 17 Dec 2026 22:59:41 +0000",
-   "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
   }
  ],
  "cryptonews": [
@@ -138,6 +138,11 @@
    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "pub": "Thu, 17 Dec 2026 20:05:06 +0000",
    "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+   "pub": "Thu, 17 Dec 2026 13:00:00 +0000",
+   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   },
   {
    "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
@@ -178,11 +183,6 @@
    "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
    "pub": "Wed, 09 Dec 2026 13:30:00 +0000",
    "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-   "pub": "Wed, 09 Dec 2026 10:51:03 +0000",
-   "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

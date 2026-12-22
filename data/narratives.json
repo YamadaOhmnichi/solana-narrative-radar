@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-22T00:37:41+00:00",
+ "generated_at": "2026-12-22T14:03:21+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 201.9,
+   "score": 201.0,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 49,
-    "github_top_velocity": 201.86,
+    "github_top_velocity": 200.99,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -16,7 +16,7 @@
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 98.67,
+     "stars_per_day": 98.33,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
@@ -43,11 +43,11 @@
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 175.4,
+   "score": 150.8,
    "confidence": "High",
    "evidence": {
     "github_repos": 55,
-    "github_top_velocity": 151.43,
+    "github_top_velocity": 126.82,
     "headline_hits": 3,
     "sample_headlines": [
      "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -65,7 +65,7 @@
     },
     {
      "full_name": "SrMessiSOL/rootbit",
-     "stars_per_day": 50.0,
+     "stars_per_day": 25.5,
      "url": "https://github.com/SrMessiSOL/rootbit"
     },
     {
@@ -87,24 +87,23 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 167.1,
+   "score": 145.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 14,
-    "github_top_velocity": 126.07,
-    "headline_hits": 3,
+    "github_top_velocity": 125.65,
+    "headline_hits": 2,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
-     "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
      "Tokenized stocks find an unlikely growth engine in memecoins"
     ],
-    "market_avg_7d_pct": 8.51,
-    "sources_confirming": 3
+    "market_avg_7d_pct": 1.8,
+    "sources_confirming": 2
    },
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 98.67,
+     "stars_per_day": 98.33,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
@@ -124,18 +123,18 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.88,
+     "stars_per_day": 3.76,
      "url": "https://github.com/setyamickala/airdrop-agent"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 140.1,
+   "score": 139.8,
    "confidence": "High",
    "evidence": {
     "github_repos": 15,
-    "github_top_velocity": 108.14,
+    "github_top_velocity": 107.75,
     "headline_hits": 4,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -148,7 +147,7 @@
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 98.67,
+     "stars_per_day": 98.33,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
@@ -158,7 +157,7 @@
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.02,
+     "stars_per_day": 1.98,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
@@ -168,18 +167,18 @@
     },
     {
      "full_name": "fonecc/web3-agent-skills",
-     "stars_per_day": 0.21,
+     "stars_per_day": 0.2,
      "url": "https://github.com/fonecc/web3-agent-skills"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 44.4,
+   "score": 44.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 22,
-    "github_top_velocity": 28.44,
+    "github_top_velocity": 28.25,
     "headline_hits": 2,
     "sample_headlines": [
      "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
@@ -201,32 +200,30 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.88,
+     "stars_per_day": 3.76,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 2.02,
+     "stars_per_day": 1.98,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.12,
+     "stars_per_day": 1.1,
      "url": "https://github.com/escro-ai/escro.ai"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 41.3,
+   "score": 32.6,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 18,
-    "github_top_velocity": 33.26,
-    "headline_hits": 1,
-    "sample_headlines": [
-     "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027"
-    ],
+    "github_top_velocity": 32.59,
+    "headline_hits": 0,
+    "sample_headlines": [],
     "market_avg_7d_pct": null,
     "sources_confirming": 1
    },
@@ -243,7 +240,7 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.88,
+     "stars_per_day": 3.76,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -253,7 +250,7 @@
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.12,
+     "stars_per_day": 1.1,
      "url": "https://github.com/escro-ai/escro.ai"
     }
    ]
@@ -293,7 +290,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 8,
-    "github_top_velocity": 4.14,
+    "github_top_velocity": 4.11,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -309,7 +306,7 @@
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.12,
+     "stars_per_day": 1.1,
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
@@ -324,18 +321,18 @@
     },
     {
      "full_name": "orrery-node/orrery",
-     "stars_per_day": 0.18,
+     "stars_per_day": 0.17,
      "url": "https://github.com/orrery-node/orrery"
     }
    ]
   },
   {
    "narrative": "Consumer & Social",
-   "score": 4.9,
+   "score": 4.8,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 5,
-    "github_top_velocity": 4.9,
+    "github_top_velocity": 4.77,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -344,7 +341,7 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.88,
+     "stars_per_day": 3.76,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -354,7 +351,7 @@
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.29,
+     "stars_per_day": 0.28,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
@@ -375,7 +372,7 @@
    "confidence": "Low",
    "evidence": {
     "github_repos": 2,
-    "github_top_velocity": 0.95,
+    "github_top_velocity": 0.9,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -384,12 +381,12 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 0.62,
+     "stars_per_day": 0.61,
      "url": "https://github.com/refrax-xyz/refrax-node"
     },
     {
      "full_name": "XRPLNick/evernode-sovereign-mesh",
-     "stars_per_day": 0.33,
+     "stars_per_day": 0.29,
      "url": "https://github.com/XRPLNick/evernode-sovereign-mesh"
     }
    ]

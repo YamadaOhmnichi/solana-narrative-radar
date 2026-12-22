@@ -63,6 +63,21 @@
  ],
  "decrypt": [
   {
+   "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
+   "pub": "Tue, 22 Dec 2026 13:06:49 +0000",
+   "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
+  },
+  {
+   "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+   "pub": "Tue, 22 Dec 2026 12:56:57 +0000",
+   "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules"
+  },
+  {
+   "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+   "pub": "Tue, 22 Dec 2026 10:05:07 +0000",
+   "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
+  },
+  {
    "title": "Top 10 Best-Performing Crypto Assets of 2026",
    "pub": "Mon, 21 Dec 2026 19:01:03 +0000",
    "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
@@ -106,29 +121,9 @@
    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
    "pub": "Sun, 20 Dec 2026 15:01:04 +0000",
    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months"
-  },
-  {
-   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-   "pub": "Sat, 19 Dec 2026 15:01:03 +0000",
-   "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
-  },
-  {
-   "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
-   "pub": "Fri, 18 Dec 2026 21:36:02 +0000",
-   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
-  },
-  {
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "pub": "Fri, 18 Dec 2026 19:36:02 +0000",
-   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling"
   }
  ],
  "cryptonews": [
-  {
-   "title": "Here\u2019s what happened in crypto today",
-   "pub": "Mon, 21 Dec 2026 22:20:25 +0000",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
   {
    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "pub": "Mon, 21 Dec 2026 18:26:41 +0000",
@@ -183,6 +178,11 @@
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+   "pub": "Thu, 10 Dec 2026 20:52:35 +0000",
+   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

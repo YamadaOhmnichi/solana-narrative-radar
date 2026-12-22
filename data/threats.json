@@ -12,14 +12,35 @@
   "flag": "brand-impersonation"
  },
  {
+  "full_name": "solana-dad/router",
+  "url": "https://github.com/solana-dad/router",
+  "description": "A Solana swap router built from protocol modules, each proved against its venue's program",
+  "stars": 2,
+  "created": "2026-12-12T23:24:52Z",
+  "language": "Rust",
+  "stars_per_day": 0.22,
+  "age_days": 9,
+  "topics": [
+   "aggregator",
+   "amm",
+   "defi",
+   "dex",
+   "router",
+   "rust",
+   "solana",
+   "swap"
+  ],
+  "flag": "brand-impersonation"
+ },
+ {
   "full_name": "solana-program/pq-key-registry",
   "url": "https://github.com/solana-program/pq-key-registry",
   "description": "Solana's Post-Quantum key registry program",
   "stars": 3,
   "created": "2026-12-01T19:21:25Z",
   "language": "Rust",
-  "stars_per_day": 0.15,
-  "age_days": 20,
+  "stars_per_day": 0.14,
+  "age_days": 21,
   "topics": [],
   "flag": "brand-impersonation"
  }

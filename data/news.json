@@ -1,6 +1,11 @@
 {
  "cointelegraph": [
   {
+   "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+   "pub": "Mon, 21 Dec 2026 19:25:26 +0000",
+   "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "pub": "Thu, 17 Dec 2026 20:05:06 +0000",
    "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
@@ -54,14 +59,19 @@
    "title": "SOL comes out of Breakpoint 7% higher as Solana exits beta",
    "pub": "Wed, 18 Nov 2026 08:41:16 +0000",
    "link": "https://cointelegraph.com/markets/solana-sol-gains-7-percent-breakpoint-beta-tokenization?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Solana Foundation takes majority interest in crypto data firm CoinGecko",
-   "pub": "Tue, 17 Nov 2026 14:45:49 +0000",
-   "link": "https://cointelegraph.com/news/coingecko-solana-foundation-majority-stake?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
   }
  ],
  "decrypt": [
+  {
+   "title": "Top 10 Best-Performing Crypto Assets of 2026",
+   "pub": "Mon, 21 Dec 2026 19:01:03 +0000",
+   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
+  },
+  {
+   "title": "Decrypt\u2019s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can\u2019t Afford to Lose",
+   "pub": "Mon, 21 Dec 2026 17:01:03 +0000",
+   "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang"
+  },
   {
    "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
    "pub": "Mon, 21 Dec 2026 14:28:41 +0000",
@@ -111,19 +121,19 @@
    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
    "pub": "Fri, 18 Dec 2026 19:36:02 +0000",
    "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling"
-  },
-  {
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "pub": "Fri, 18 Dec 2026 17:52:03 +0000",
-   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
-  },
-  {
-   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-   "pub": "Fri, 18 Dec 2026 17:08:44 +0000",
-   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "pub": "Mon, 21 Dec 2026 22:20:25 +0000",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+   "pub": "Mon, 21 Dec 2026 18:26:41 +0000",
+   "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
    "pub": "Fri, 18 Dec 2026 12:00:07 +0000",
@@ -173,16 +183,6 @@
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-   "pub": "Thu, 10 Dec 2026 20:52:35 +0000",
-   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-   "pub": "Wed, 09 Dec 2026 13:30:00 +0000",
-   "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

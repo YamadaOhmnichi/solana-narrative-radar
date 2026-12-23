@@ -1,6 +1,11 @@
 {
  "cointelegraph": [
   {
+   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "pub": "Wed, 23 Dec 2026 19:00:13 +0000",
+   "link": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
    "pub": "Mon, 21 Dec 2026 19:25:26 +0000",
    "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
@@ -54,14 +59,24 @@
    "title": "CoinShares sells all treasury ETH, halves SOL holdings for buybacks",
    "pub": "Wed, 18 Nov 2026 13:42:37 +0000",
    "link": "https://cointelegraph.com/news/coinshares-sells-eth-treasury-holdings-halves-sol-share-buybacks?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "SOL comes out of Breakpoint 7% higher as Solana exits beta",
-   "pub": "Wed, 18 Nov 2026 08:41:16 +0000",
-   "link": "https://cointelegraph.com/markets/solana-sol-gains-7-percent-breakpoint-beta-tokenization?utm_source=rss_feed&utm_medium=rss_tag_solana&utm_campaign=rss_partner_inbound"
   }
  ],
  "decrypt": [
+  {
+   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+   "pub": "Wed, 23 Dec 2026 21:01:03 +0000",
+   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats"
+  },
+  {
+   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+   "pub": "Wed, 23 Dec 2026 20:01:02 +0000",
+   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
+  },
+  {
+   "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+   "pub": "Wed, 23 Dec 2026 14:34:13 +0000",
+   "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works"
+  },
   {
    "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
    "pub": "Wed, 23 Dec 2026 13:16:26 +0000",
@@ -106,21 +121,6 @@
    "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
    "pub": "Tue, 22 Dec 2026 13:06:49 +0000",
    "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
-  },
-  {
-   "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-   "pub": "Tue, 22 Dec 2026 12:56:57 +0000",
-   "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules"
-  },
-  {
-   "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-   "pub": "Tue, 22 Dec 2026 10:05:07 +0000",
-   "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme"
-  },
-  {
-   "title": "Top 10 Best-Performing Crypto Assets of 2026",
-   "pub": "Mon, 21 Dec 2026 19:01:03 +0000",
-   "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
   }
  ],
  "cryptonews": [

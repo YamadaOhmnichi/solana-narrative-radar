@@ -46,8 +46,8 @@
   "stars": 51,
   "created": "2026-12-20T01:11:45Z",
   "language": "Python",
-  "stars_per_day": 25.5,
-  "age_days": 2,
+  "stars_per_day": 17.0,
+  "age_days": 3,
   "topics": []
  },
  {
@@ -65,10 +65,10 @@
   "full_name": "blsssdsavip/ai-trading-desk",
   "url": "https://github.com/blsssdsavip/ai-trading-desk",
   "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
-  "stars": 130,
+  "stars": 131,
   "created": "2026-12-11T16:41:29Z",
   "language": "Python",
-  "stars_per_day": 11.82,
+  "stars_per_day": 11.91,
   "age_days": 11,
   "topics": [
    "ai-agents",
@@ -148,8 +148,8 @@
   "stars": 165,
   "created": "2026-11-26T23:56:36Z",
   "language": "HTML",
-  "stars_per_day": 6.6,
-  "age_days": 25,
+  "stars_per_day": 6.35,
+  "age_days": 26,
   "topics": [
    "algorithmic-trading-quantitative",
    "api-client",
@@ -168,8 +168,8 @@
   "stars": 164,
   "created": "2026-11-26T23:56:06Z",
   "language": "HTML",
-  "stars_per_day": 6.56,
-  "age_days": 25,
+  "stars_per_day": 6.31,
+  "age_days": 26,
   "topics": [
    "astralane",
    "async-rust",
@@ -277,8 +277,8 @@
   "stars": 37,
   "created": "2026-11-22T05:55:38Z",
   "language": "JavaScript",
-  "stars_per_day": 1.23,
-  "age_days": 30,
+  "stars_per_day": 1.19,
+  "age_days": 31,
   "topics": []
  },
  {
@@ -447,17 +447,6 @@
   ]
  },
  {
-  "full_name": "0xNyk/solana-pq-sdk-stack",
-  "url": "https://github.com/0xNyk/solana-pq-sdk-stack",
-  "description": "Post-Quantum Solana TypeScript SDK stack: @solana/wallet-standard-pq, @solana/siws-pq, @solana/anchor-pq (TxV2 + off-curve ATAs), and zero-backend browser demo",
-  "stars": 1,
-  "created": "2026-12-20T03:31:33Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.5,
-  "age_days": 2,
-  "topics": []
- },
- {
   "full_name": "devndesigner6/helix-box-solana",
   "url": "https://github.com/devndesigner6/helix-box-solana",
   "description": "",
@@ -499,6 +488,17 @@
   "language": "Rust",
   "stars_per_day": 0.33,
   "age_days": 27,
+  "topics": []
+ },
+ {
+  "full_name": "0xNyk/solana-pq-sdk-stack",
+  "url": "https://github.com/0xNyk/solana-pq-sdk-stack",
+  "description": "Post-Quantum Solana TypeScript SDK stack: @solana/wallet-standard-pq, @solana/siws-pq, @solana/anchor-pq (TxV2 + off-curve ATAs), and zero-backend browser demo",
+  "stars": 1,
+  "created": "2026-12-20T03:31:33Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.33,
+  "age_days": 3,
   "topics": []
  },
  {
@@ -647,7 +647,7 @@
   "created": "2026-11-06T05:31:45Z",
   "language": "TypeScript",
   "stars_per_day": 0.17,
-  "age_days": 46,
+  "age_days": 47,
   "topics": [
    "ai",
    "anchor",
@@ -709,26 +709,6 @@
   ]
  },
  {
-  "full_name": "tata870333-sudo/solana-copy-trader-python",
-  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
-  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
-  "stars": 3,
-  "created": "2026-12-02T01:56:35Z",
-  "language": "Python",
-  "stars_per_day": 0.15,
-  "age_days": 20,
-  "topics": [
-   "copy-trading",
-   "crypto-bot",
-   "defi",
-   "jupiter",
-   "jupiter-aggregator",
-   "python",
-   "solana",
-   "termux"
-  ]
- },
- {
   "full_name": "esteexbt/gooplabb",
   "url": "https://github.com/esteexbt/gooplabb",
   "description": "How any Solana token died, and whether the one you're holding is showing the same signs.",
@@ -785,6 +765,26 @@
   ]
  },
  {
+  "full_name": "tata870333-sudo/solana-copy-trader-python",
+  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
+  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
+  "stars": 3,
+  "created": "2026-12-02T01:56:35Z",
+  "language": "Python",
+  "stars_per_day": 0.14,
+  "age_days": 21,
+  "topics": [
+   "copy-trading",
+   "crypto-bot",
+   "defi",
+   "jupiter",
+   "jupiter-aggregator",
+   "python",
+   "solana",
+   "termux"
+  ]
+ },
+ {
   "full_name": "helius-labs/watchtower",
   "url": "https://github.com/helius-labs/watchtower",
   "description": "Open-source security monitor for Solana programs, powered by Helius Parsed Events and Parsed Streams",
@@ -801,26 +801,6 @@
   ]
  },
  {
-  "full_name": "zostaff/chart-cult",
-  "url": "https://github.com/zostaff/chart-cult",
-  "description": "On-chain memecoin terminal for Solana. Charts, holder maps, dev checks and wallet PnL, read straight from the chain.",
-  "stars": 8,
-  "created": "2026-10-23T12:04:50Z",
-  "language": null,
-  "stars_per_day": 0.13,
-  "age_days": 60,
-  "topics": [
-   "bonkfun",
-   "charts",
-   "crypto",
-   "defi",
-   "memecoin",
-   "onchain-analytics",
-   "pumpfun",
-   "solana"
-  ]
- },
- {
   "full_name": "blixtrade/memecoin-paper-trading",
   "url": "https://github.com/blixtrade/memecoin-paper-trading",
   "description": "Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.",
@@ -828,7 +808,7 @@
   "created": "2026-11-18T23:13:13Z",
   "language": "JavaScript",
   "stars_per_day": 0.12,
-  "age_days": 33,
+  "age_days": 34,
   "topics": [
    "backtesting",
    "blockchain",
@@ -881,7 +861,7 @@
   "created": "2026-12-02T01:54:03Z",
   "language": "Python",
   "stars_per_day": 0.1,
-  "age_days": 20,
+  "age_days": 21,
   "topics": [
    "crypto-bot",
    "dca",
@@ -983,26 +963,6 @@
   "topics": []
  },
  {
-  "full_name": "BadmonLano/meme-sniper",
-  "url": "https://github.com/BadmonLano/meme-sniper",
-  "description": "Solana meme sniper run by your agent: scans, rug-checks and suggests trades, plus an opt-in launch rail. Paper/suggest by default; live trading, armed exits and launch rail are opt-in. Python, MIT.",
-  "stars": 5,
-  "created": "2026-10-23T16:40:37Z",
-  "language": "Python",
-  "stars_per_day": 0.08,
-  "age_days": 60,
-  "topics": [
-   "ai-agent",
-   "autonomous-agents",
-   "crypto",
-   "defi",
-   "github-oauth",
-   "grok",
-   "memecoin",
-   "open-source"
-  ]
- },
- {
   "full_name": "rishi-golla/pluribus",
   "url": "https://github.com/rishi-golla/pluribus",
   "description": "A Solana lending protocol that turns your DeFi portfolio into a single USDC credit, 2x 1st Place Winner @ University Blockchain Conference Hackathon'26",
@@ -1072,7 +1032,7 @@
   "created": "2026-11-28T04:13:33Z",
   "language": "TypeScript",
   "stars_per_day": 0.08,
-  "age_days": 24,
+  "age_days": 25,
   "topics": [
    "anchor",
    "javascript",
@@ -1099,17 +1059,6 @@
   ]
  },
  {
-  "full_name": "RedDuckTeam/redduck-solana-audit",
-  "url": "https://github.com/RedDuckTeam/redduck-solana-audit",
-  "description": "An Agent Skill that reviews Solana programs (Anchor, native solana-program, Pinocchio) at the level of architecture, not only line by line.",
-  "stars": 3,
-  "created": "2026-10-29T00:30:02Z",
-  "language": "Rust",
-  "stars_per_day": 0.06,
-  "age_days": 54,
-  "topics": []
- },
- {
   "full_name": "startgameauthor/contingency",
   "url": "https://github.com/startgameauthor/contingency",
   "description": "Offline-first payments on Solana: signed vouchers, an Anchor settlement program, and a wallet that pays by QR with no signal. Devnet only, unaudited.",
@@ -1128,7 +1077,7 @@
   "created": "2026-11-18T01:21:29Z",
   "language": "Rust",
   "stars_per_day": 0.06,
-  "age_days": 34,
+  "age_days": 35,
   "topics": [
    "anchor",
    "mollusk-svm",
@@ -1137,26 +1086,6 @@
    "security-scanner",
    "solana-programmable",
    "token-2022"
-  ]
- },
- {
-  "full_name": "FoundationStoneAlgorithms/TokenWork",
-  "url": "https://github.com/FoundationStoneAlgorithms/TokenWork",
-  "description": "Business capital markets infrastructure \u2014 legally structured equity issuance for African SMEs.",
-  "stars": 2,
-  "created": "2026-11-18T15:50:22Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.06,
-  "age_days": 34,
-  "topics": [
-   "africa",
-   "anchor",
-   "capital-markets",
-   "fintech",
-   "rust",
-   "solana",
-   "tokenization",
-   "uganda"
   ]
  },
  {
@@ -1180,6 +1109,26 @@
   ]
  },
  {
+  "full_name": "FoundationStoneAlgorithms/TokenWork",
+  "url": "https://github.com/FoundationStoneAlgorithms/TokenWork",
+  "description": "Business capital markets infrastructure \u2014 legally structured equity issuance for African SMEs.",
+  "stars": 2,
+  "created": "2026-11-18T15:50:22Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.06,
+  "age_days": 34,
+  "topics": [
+   "africa",
+   "anchor",
+   "capital-markets",
+   "fintech",
+   "rust",
+   "solana",
+   "tokenization",
+   "uganda"
+  ]
+ },
+ {
   "full_name": "NSEVEjk0/shotstack",
   "url": "https://github.com/NSEVEjk0/shotstack",
   "description": "One deposit, many conditional reservations \u2014 atomic Solana clearing vault (Anchor)",
@@ -1188,6 +1137,17 @@
   "language": "TypeScript",
   "stars_per_day": 0.06,
   "age_days": 16,
+  "topics": []
+ },
+ {
+  "full_name": "RedDuckTeam/redduck-solana-audit",
+  "url": "https://github.com/RedDuckTeam/redduck-solana-audit",
+  "description": "An Agent Skill that reviews Solana programs (Anchor, native solana-program, Pinocchio) at the level of architecture, not only line by line.",
+  "stars": 3,
+  "created": "2026-10-29T00:30:02Z",
+  "language": "Rust",
+  "stars_per_day": 0.05,
+  "age_days": 55,
   "topics": []
  },
  {
@@ -1285,6 +1245,46 @@
    "stop-loss",
    "termux",
    "trading-bot"
+  ]
+ },
+ {
+  "full_name": "Sanpeta/trading-crypto-solana",
+  "url": "https://github.com/Sanpeta/trading-crypto-solana",
+  "description": "Open-source, event-driven Solana memecoin trading pipeline in Rust + Go: real-time pool scanner, on-chain risk engine, Jupiter Ultra executor and TP/SL/trailing position manager.",
+  "stars": 1,
+  "created": "2026-12-04T03:37:25Z",
+  "language": "Go",
+  "stars_per_day": 0.05,
+  "age_days": 19,
+  "topics": [
+   "crypto",
+   "defi",
+   "docker",
+   "golang",
+   "jupiter",
+   "memecoin",
+   "raydium",
+   "redis"
+  ]
+ },
+ {
+  "full_name": "tata870333-sudo/solana-swap-lite",
+  "url": "https://github.com/tata870333-sudo/solana-swap-lite",
+  "description": "Swap any Solana token in 3 lines of JavaScript. Zero dependencies, no RPC node. Jupiter Ultra.",
+  "stars": 1,
+  "created": "2026-12-03T01:36:59Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.05,
+  "age_days": 20,
+  "topics": [
+   "crypto",
+   "defi",
+   "dex",
+   "javascript",
+   "jupiter",
+   "nodejs",
+   "npm",
+   "solana"
   ]
  },
  {
@@ -1406,7 +1406,7 @@
   "created": "2026-11-25T00:57:37Z",
   "language": null,
   "stars_per_day": 0.04,
-  "age_days": 27,
+  "age_days": 28,
   "topics": [
    "defi",
    "kamino",
@@ -1421,7 +1421,7 @@
   "created": "2026-11-26T23:44:15Z",
   "language": "Rust",
   "stars_per_day": 0.04,
-  "age_days": 25,
+  "age_days": 26,
   "topics": [
    "ai-agents",
    "defi",
@@ -1491,8 +1491,8 @@
   "stars": 1,
   "created": "2026-11-12T00:59:54Z",
   "language": "HTML",
-  "stars_per_day": 0.03,
-  "age_days": 40,
+  "stars_per_day": 0.02,
+  "age_days": 41,
   "topics": []
  },
  {
@@ -1531,7 +1531,7 @@
   "created": "2026-11-11T02:43:49Z",
   "language": "Rust",
   "stars_per_day": 0.02,
-  "age_days": 41,
+  "age_days": 42,
   "topics": [
    "ai-security",
    "anchor",

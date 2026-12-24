@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T13:55:37+00:00",
+ "generated_at": "2026-12-24T22:57:17+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 411.4,
+   "score": 422.2,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 50,
-    "github_top_velocity": 411.41,
+    "github_top_velocity": 422.2,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -15,41 +15,42 @@
    },
    "member_repos": [
     {
-     "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 139.0,
-     "url": "https://github.com/nabilfoster1/anchor-browser"
-    },
-    {
      "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 134.0,
+     "stars_per_day": 197.0,
      "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
     },
     {
+     "full_name": "nabilfoster1/anchor-browser",
+     "stars_per_day": 99.5,
+     "url": "https://github.com/nabilfoster1/anchor-browser"
+    },
+    {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 59.0,
+     "stars_per_day": 49.17,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 49.57,
+     "stars_per_day": 47.5,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 12.0,
+     "stars_per_day": 11.23,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 181.2,
+   "score": 149.3,
    "confidence": "High",
    "evidence": {
-    "github_repos": 22,
-    "github_top_velocity": 165.18,
-    "headline_hits": 2,
+    "github_repos": 23,
+    "github_top_velocity": 125.26,
+    "headline_hits": 3,
     "sample_headlines": [
+     "The Best AI Large Language Models of 2026",
      "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
      "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI"
     ],
@@ -59,12 +60,12 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 139.0,
+     "stars_per_day": 99.5,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 12.0,
+     "stars_per_day": 11.23,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -86,11 +87,11 @@
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 142.3,
+   "score": 140.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 55,
-    "github_top_velocity": 110.28,
+    "github_top_velocity": 108.16,
     "headline_hits": 4,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -103,7 +104,7 @@
    "member_repos": [
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 49.57,
+     "stars_per_day": 47.5,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
@@ -113,51 +114,51 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 12.0,
+     "stars_per_day": 11.23,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
-     "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 7.93,
-     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
+     "full_name": "Solizardking/Crust",
+     "stars_per_day": 7.75,
+     "url": "https://github.com/Solizardking/Crust"
     },
     {
-     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 6.58,
-     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
+     "full_name": "akshaykdm40-debug/solana-sniper-bot",
+     "stars_per_day": 7.4,
+     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 116.5,
+   "score": 97.5,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 83.75,
+    "github_top_velocity": 73.17,
     "headline_hits": 3,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
      "Tokenized stocks find an unlikely growth engine in memecoins"
     ],
-    "market_avg_7d_pct": 4.37,
+    "market_avg_7d_pct": -0.16,
     "sources_confirming": 2
    },
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 59.0,
+     "stars_per_day": 49.17,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 7.93,
+     "stars_per_day": 7.4,
      "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 6.58,
+     "stars_per_day": 6.33,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
@@ -174,16 +175,16 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 99.7,
+   "score": 89.9,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 67.74,
+    "github_top_velocity": 57.93,
     "headline_hits": 4,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
      "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-     "Evernode to shut down and relaunch after hack, warns against buying EVR"
+     "Butter Network urges users to revoke token approvals as exploit losses top $3 million"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -191,7 +192,7 @@
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 59.0,
+     "stars_per_day": 49.17,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
@@ -206,7 +207,7 @@
     },
     {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 0.29,
+     "stars_per_day": 0.28,
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
@@ -217,55 +218,12 @@
    ]
   },
   {
-   "narrative": "Wallets & UX",
-   "score": 32.6,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 18,
-    "github_top_velocity": 16.58,
-    "headline_hits": 2,
-    "sample_headlines": [
-     "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-     "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 7.19,
-     "url": "https://github.com/groupatagde1982/cairnbook"
-    },
-    {
-     "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.57,
-     "url": "https://github.com/setyamickala/airdrop-agent"
-    },
-    {
-     "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 1.94,
-     "url": "https://github.com/arnabbhowmik07/Ghost"
-    },
-    {
-     "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.05,
-     "url": "https://github.com/escro-ai/escro.ai"
-    },
-    {
-     "full_name": "blundrrr/CheckerNano",
-     "stars_per_day": 0.86,
-     "url": "https://github.com/blundrrr/CheckerNano"
-    }
-   ]
-  },
-  {
    "narrative": "RWA & Tokenization",
-   "score": 32.1,
+   "score": 32.8,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 2,
-    "github_top_velocity": 0.1,
+    "github_repos": 3,
+    "github_top_velocity": 0.77,
     "headline_hits": 4,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
@@ -276,6 +234,11 @@
     "sources_confirming": 1
    },
    "member_repos": [
+    {
+     "full_name": "octaquant/intentproof",
+     "stars_per_day": 0.67,
+     "url": "https://github.com/octaquant/intentproof"
+    },
     {
      "full_name": "FoundationStoneAlgorithms/TokenWork",
      "stars_per_day": 0.06,
@@ -289,12 +252,55 @@
    ]
   },
   {
+   "narrative": "Wallets & UX",
+   "score": 31.9,
+   "confidence": "High",
+   "evidence": {
+    "github_repos": 18,
+    "github_top_velocity": 15.91,
+    "headline_hits": 2,
+    "sample_headlines": [
+     "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+     "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 2
+   },
+   "member_repos": [
+    {
+     "full_name": "groupatagde1982/cairnbook",
+     "stars_per_day": 6.76,
+     "url": "https://github.com/groupatagde1982/cairnbook"
+    },
+    {
+     "full_name": "setyamickala/airdrop-agent",
+     "stars_per_day": 3.57,
+     "url": "https://github.com/setyamickala/airdrop-agent"
+    },
+    {
+     "full_name": "arnabbhowmik07/Ghost",
+     "stars_per_day": 1.89,
+     "url": "https://github.com/arnabbhowmik07/Ghost"
+    },
+    {
+     "full_name": "escro-ai/escro.ai",
+     "stars_per_day": 1.05,
+     "url": "https://github.com/escro-ai/escro.ai"
+    },
+    {
+     "full_name": "blundrrr/CheckerNano",
+     "stars_per_day": 0.82,
+     "url": "https://github.com/blundrrr/CheckerNano"
+    }
+   ]
+  },
+  {
    "narrative": "Payments & Stablecoins",
-   "score": 11.9,
+   "score": 11.8,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 9,
-    "github_top_velocity": 3.92,
+    "github_top_velocity": 3.82,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -305,7 +311,7 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 1.94,
+     "stars_per_day": 1.89,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
@@ -315,12 +321,12 @@
     },
     {
      "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.29,
+     "stars_per_day": 0.28,
      "url": "https://github.com/makedotfun/prize-escrow"
     },
     {
      "full_name": "Mizd1r/runefi",
-     "stars_per_day": 0.25,
+     "stars_per_day": 0.22,
      "url": "https://github.com/Mizd1r/runefi"
     },
     {
@@ -336,7 +342,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 4.59,
+    "github_top_velocity": 4.61,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -350,7 +356,7 @@
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.61,
+     "stars_per_day": 0.6,
      "url": "https://github.com/askglyph/glyph"
     },
     {
@@ -360,7 +366,7 @@
     },
     {
      "full_name": "Crypto-of-Thrones/core",
-     "stars_per_day": 0.06,
+     "stars_per_day": 0.09,
      "url": "https://github.com/Crypto-of-Thrones/core"
     },
     {

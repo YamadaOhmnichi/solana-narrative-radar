@@ -63,6 +63,21 @@
  ],
  "decrypt": [
   {
+   "title": "The Best AI Large Language Models of 2026",
+   "pub": "Thu, 24 Dec 2026 18:01:03 +0000",
+   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026"
+  },
+  {
+   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+   "pub": "Thu, 24 Dec 2026 16:01:02 +0000",
+   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026"
+  },
+  {
+   "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+   "pub": "Thu, 24 Dec 2026 14:01:03 +0000",
+   "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
+  },
+  {
    "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
    "pub": "Wed, 23 Dec 2026 21:01:03 +0000",
    "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats"
@@ -106,24 +121,14 @@
    "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
    "pub": "Tue, 22 Dec 2026 17:01:03 +0000",
    "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai"
-  },
-  {
-   "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-   "pub": "Tue, 22 Dec 2026 16:01:02 +0000",
-   "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet"
-  },
-  {
-   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-   "pub": "Tue, 22 Dec 2026 15:18:13 +0000",
-   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k"
-  },
-  {
-   "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
-   "pub": "Tue, 22 Dec 2026 13:06:49 +0000",
-   "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "pub": "Thu, 24 Dec 2026 17:31:54 +0000",
+   "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
    "pub": "Thu, 24 Dec 2026 01:28:26 +0000",
@@ -178,11 +183,6 @@
    "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
    "pub": "Tue, 15 Dec 2026 19:10:43 +0000",
    "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-   "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
-   "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

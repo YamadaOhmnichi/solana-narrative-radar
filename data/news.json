@@ -125,6 +125,11 @@
  ],
  "cryptonews": [
   {
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "pub": "Thu, 24 Dec 2026 01:28:26 +0000",
+   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
    "pub": "Mon, 21 Dec 2026 18:26:41 +0000",
    "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
@@ -178,11 +183,6 @@
    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
    "pub": "Sun, 13 Dec 2026 07:07:00 +0000",
    "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-   "pub": "Thu, 10 Dec 2026 20:52:35 +0000",
-   "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

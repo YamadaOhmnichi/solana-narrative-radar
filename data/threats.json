@@ -18,8 +18,8 @@
   "stars": 2,
   "created": "2026-12-12T23:24:52Z",
   "language": "Rust",
-  "stars_per_day": 0.2,
-  "age_days": 10,
+  "stars_per_day": 0.18,
+  "age_days": 11,
   "topics": [
    "aggregator",
    "amm",

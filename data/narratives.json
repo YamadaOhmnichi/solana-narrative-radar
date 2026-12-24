@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T06:08:05+00:00",
+ "generated_at": "2026-12-24T13:55:37+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 338.6,
+   "score": 411.4,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 49,
-    "github_top_velocity": 338.58,
+    "github_repos": 50,
+    "github_top_velocity": 411.41,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -16,12 +16,12 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 100.0,
+     "stars_per_day": 139.0,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 100.0,
+     "stars_per_day": 134.0,
      "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 49.61,
+     "stars_per_day": 49.57,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
@@ -43,11 +43,11 @@
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 142.3,
+   "score": 181.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 22,
-    "github_top_velocity": 126.35,
+    "github_top_velocity": 165.18,
     "headline_hits": 2,
     "sample_headlines": [
      "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
@@ -59,7 +59,7 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 100.0,
+     "stars_per_day": 139.0,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
@@ -74,23 +74,23 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.68,
+     "stars_per_day": 3.57,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 1.94,
+     "stars_per_day": 1.9,
      "url": "https://github.com/57blocks/ai-security-audit"
     }
    ]
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 140.6,
+   "score": 142.3,
    "confidence": "High",
    "evidence": {
-    "github_repos": 54,
-    "github_top_velocity": 108.61,
+    "github_repos": 55,
+    "github_top_velocity": 110.28,
     "headline_hits": 4,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -103,7 +103,7 @@
    "member_repos": [
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 49.61,
+     "stars_per_day": 49.57,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
@@ -130,18 +130,18 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 115.0,
+   "score": 116.5,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 83.88,
+    "github_top_velocity": 83.75,
     "headline_hits": 3,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
      "Tokenized stocks find an unlikely growth engine in memecoins"
     ],
-    "market_avg_7d_pct": 3.54,
+    "market_avg_7d_pct": 4.37,
     "sources_confirming": 2
    },
    "member_repos": [
@@ -167,18 +167,18 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.68,
+     "stars_per_day": 3.57,
      "url": "https://github.com/setyamickala/airdrop-agent"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 99.8,
+   "score": 99.7,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 67.8,
+    "github_top_velocity": 67.74,
     "headline_hits": 4,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -201,7 +201,7 @@
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 1.94,
+     "stars_per_day": 1.9,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
@@ -211,18 +211,18 @@
     },
     {
      "full_name": "fonecc/web3-agent-skills",
-     "stars_per_day": 0.19,
+     "stars_per_day": 0.18,
      "url": "https://github.com/fonecc/web3-agent-skills"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 32.4,
+   "score": 32.6,
    "confidence": "High",
    "evidence": {
-    "github_repos": 17,
-    "github_top_velocity": 16.4,
+    "github_repos": 18,
+    "github_top_velocity": 16.58,
     "headline_hits": 2,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -239,7 +239,7 @@
     },
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.68,
+     "stars_per_day": 3.57,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -249,7 +249,7 @@
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.07,
+     "stars_per_day": 1.05,
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
@@ -294,7 +294,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 9,
-    "github_top_velocity": 3.95,
+    "github_top_velocity": 3.92,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -310,7 +310,7 @@
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 1.07,
+     "stars_per_day": 1.05,
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
@@ -332,11 +332,11 @@
   },
   {
    "narrative": "Consumer & Social",
-   "score": 4.7,
+   "score": 4.6,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 4.72,
+    "github_top_velocity": 4.59,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -345,7 +345,7 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.68,
+     "stars_per_day": 3.57,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -355,7 +355,7 @@
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.27,
+     "stars_per_day": 0.26,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {
@@ -365,7 +365,7 @@
     },
     {
      "full_name": "startgameauthor/contingency",
-     "stars_per_day": 0.06,
+     "stars_per_day": 0.05,
      "url": "https://github.com/startgameauthor/contingency"
     }
    ]
@@ -376,7 +376,7 @@
    "confidence": "Low",
    "evidence": {
     "github_repos": 1,
-    "github_top_velocity": 0.6,
+    "github_top_velocity": 0.59,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -385,7 +385,7 @@
    "member_repos": [
     {
      "full_name": "refrax-xyz/refrax-node",
-     "stars_per_day": 0.6,
+     "stars_per_day": 0.59,
      "url": "https://github.com/refrax-xyz/refrax-node"
     }
    ]

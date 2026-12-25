@@ -63,6 +63,21 @@
  ],
  "decrypt": [
   {
+   "title": "The 10 Most-Hyped Crypto Projects of 2026",
+   "pub": "Fri, 25 Dec 2026 18:01:02 +0000",
+   "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+  },
+  {
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "pub": "Fri, 25 Dec 2026 16:01:04 +0000",
+   "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+  },
+  {
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
+   "pub": "Fri, 25 Dec 2026 14:01:03 +0000",
+   "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp"
+  },
+  {
    "title": "The Best AI Large Language Models of 2026",
    "pub": "Thu, 24 Dec 2026 18:01:03 +0000",
    "link": "https://decrypt.co/385403/best-ai-large-language-models-2026"
@@ -106,24 +121,14 @@
    "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
    "pub": "Wed, 23 Dec 2026 11:38:12 +0000",
    "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial"
-  },
-  {
-   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-   "pub": "Wed, 23 Dec 2026 10:43:50 +0000",
-   "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
-  },
-  {
-   "title": "Five of the Best-Performing Crypto Stocks of 2026",
-   "pub": "Tue, 22 Dec 2026 19:01:02 +0000",
-   "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026"
-  },
-  {
-   "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
-   "pub": "Tue, 22 Dec 2026 17:01:03 +0000",
-   "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "pub": "Fri, 25 Dec 2026 21:50:46 +0000",
+   "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
    "pub": "Thu, 24 Dec 2026 17:31:54 +0000",
@@ -178,11 +183,6 @@
    "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
    "pub": "Tue, 15 Dec 2026 21:10:26 +0000",
    "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-   "pub": "Tue, 15 Dec 2026 19:10:43 +0000",
-   "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

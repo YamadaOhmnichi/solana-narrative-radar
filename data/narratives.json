@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T22:57:17+00:00",
+ "generated_at": "2026-12-25T06:01:56+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 422.2,
+   "score": 360.8,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 50,
-    "github_top_velocity": 422.2,
+    "github_top_velocity": 360.77,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -15,14 +15,14 @@
    },
    "member_repos": [
     {
-     "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 197.0,
-     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
+     "full_name": "nabilfoster1/anchor-browser",
+     "stars_per_day": 119.5,
+     "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
-     "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 99.5,
-     "url": "https://github.com/nabilfoster1/anchor-browser"
+     "full_name": "Felipeellis/gforce-m-tron-pro",
+     "stars_per_day": 116.0,
+     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
     },
     {
      "full_name": "ur4ix/SolOS",
@@ -43,11 +43,11 @@
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 149.3,
+   "score": 169.0,
    "confidence": "High",
    "evidence": {
     "github_repos": 23,
-    "github_top_velocity": 125.26,
+    "github_top_velocity": 145.04,
     "headline_hits": 3,
     "sample_headlines": [
      "The Best AI Large Language Models of 2026",
@@ -60,7 +60,7 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 99.5,
+     "stars_per_day": 119.5,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 6.11,
+     "stars_per_day": 5.89,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -87,11 +87,11 @@
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 140.2,
+   "score": 137.6,
    "confidence": "High",
    "evidence": {
     "github_repos": 55,
-    "github_top_velocity": 108.16,
+    "github_top_velocity": 105.6,
     "headline_hits": 4,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -108,18 +108,18 @@
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
-     "full_name": "SrMessiSOL/rootbit",
-     "stars_per_day": 12.75,
-     "url": "https://github.com/SrMessiSOL/rootbit"
-    },
-    {
      "full_name": "blsssdsavip/ai-trading-desk",
      "stars_per_day": 11.23,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
+     "full_name": "SrMessiSOL/rootbit",
+     "stars_per_day": 10.2,
+     "url": "https://github.com/SrMessiSOL/rootbit"
+    },
+    {
      "full_name": "Solizardking/Crust",
-     "stars_per_day": 7.75,
+     "stars_per_day": 8.2,
      "url": "https://github.com/Solizardking/Crust"
     },
     {
@@ -131,18 +131,18 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 97.5,
+   "score": 104.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 73.17,
+    "github_top_velocity": 72.95,
     "headline_hits": 3,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
      "Tokenized stocks find an unlikely growth engine in memecoins"
     ],
-    "market_avg_7d_pct": -0.16,
+    "market_avg_7d_pct": 3.65,
     "sources_confirming": 2
    },
    "member_repos": [
@@ -163,7 +163,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 6.11,
+     "stars_per_day": 5.89,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -175,11 +175,11 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 89.9,
+   "score": 89.7,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 57.93,
+    "github_top_velocity": 57.69,
     "headline_hits": 4,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -197,7 +197,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 6.11,
+     "stars_per_day": 5.89,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -253,11 +253,11 @@
   },
   {
    "narrative": "Wallets & UX",
-   "score": 31.9,
+   "score": 32.0,
    "confidence": "High",
    "evidence": {
     "github_repos": 18,
-    "github_top_velocity": 15.91,
+    "github_top_velocity": 15.96,
     "headline_hits": 2,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -300,7 +300,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 9,
-    "github_top_velocity": 3.82,
+    "github_top_velocity": 3.81,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -331,7 +331,7 @@
     },
     {
      "full_name": "orrery-node/orrery",
-     "stars_per_day": 0.17,
+     "stars_per_day": 0.16,
      "url": "https://github.com/orrery-node/orrery"
     }
    ]
@@ -342,7 +342,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 4.61,
+    "github_top_velocity": 4.6,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -366,7 +366,7 @@
     },
     {
      "full_name": "Crypto-of-Thrones/core",
-     "stars_per_day": 0.09,
+     "stars_per_day": 0.08,
      "url": "https://github.com/Crypto-of-Thrones/core"
     },
     {

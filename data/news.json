@@ -63,6 +63,16 @@
  ],
  "decrypt": [
   {
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "pub": "Sat, 26 Dec 2026 17:01:03 +0000",
+   "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
+  },
+  {
+   "title": "Every AI Tool You Need in 2027",
+   "pub": "Sat, 26 Dec 2026 15:01:03 +0000",
+   "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027"
+  },
+  {
    "title": "The 10 Most-Hyped Crypto Projects of 2026",
    "pub": "Fri, 25 Dec 2026 18:01:02 +0000",
    "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
@@ -111,19 +121,14 @@
    "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
    "pub": "Wed, 23 Dec 2026 13:16:26 +0000",
    "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
-  },
-  {
-   "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-   "pub": "Wed, 23 Dec 2026 12:40:51 +0000",
-   "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room"
-  },
-  {
-   "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-   "pub": "Wed, 23 Dec 2026 11:38:12 +0000",
-   "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial"
   }
  ],
  "cryptonews": [
+  {
+   "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
+   "pub": "Sat, 26 Dec 2026 18:00:00 +0000",
+   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "pub": "Fri, 25 Dec 2026 21:50:46 +0000",
@@ -178,11 +183,6 @@
    "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
    "pub": "Wed, 16 Dec 2026 10:26:07 +0000",
    "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-   "pub": "Tue, 15 Dec 2026 21:10:26 +0000",
-   "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

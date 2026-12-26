@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26T13:06:22+00:00",
+ "generated_at": "2026-12-26T21:51:29+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 338.4,
+   "score": 369.1,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 47,
-    "github_top_velocity": 338.4,
+    "github_top_velocity": 369.06,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -15,44 +15,44 @@
    },
    "member_repos": [
     {
-     "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 112.0,
-     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
-    },
-    {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 111.33,
+     "stars_per_day": 131.67,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
+     "full_name": "Felipeellis/gforce-m-tron-pro",
+     "stars_per_day": 130.0,
+     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
+    },
+    {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 45.48,
+     "stars_per_day": 43.73,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 42.29,
+     "stars_per_day": 37.0,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 10.57,
+     "stars_per_day": 9.93,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 160.2,
+   "score": 187.7,
    "confidence": "High",
    "evidence": {
-    "github_repos": 24,
-    "github_top_velocity": 136.18,
-    "headline_hits": 3,
+    "github_repos": 23,
+    "github_top_velocity": 155.69,
+    "headline_hits": 4,
     "sample_headlines": [
+     "Every AI Tool You Need in 2027",
      "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-     "The Best AI Large Language Models of 2026",
-     "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats"
+     "The Best AI Large Language Models of 2026"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -60,12 +60,12 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 111.33,
+     "stars_per_day": 131.67,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 10.57,
+     "stars_per_day": 9.93,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -87,11 +87,11 @@
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 137.6,
+   "score": 138.0,
    "confidence": "High",
    "evidence": {
     "github_repos": 54,
-    "github_top_velocity": 105.61,
+    "github_top_velocity": 106.01,
     "headline_hits": 4,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -104,17 +104,17 @@
    "member_repos": [
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 45.48,
+     "stars_per_day": 43.73,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
      "full_name": "Solizardking/Crust",
-     "stars_per_day": 11.83,
+     "stars_per_day": 14.83,
      "url": "https://github.com/Solizardking/Crust"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 10.57,
+     "stars_per_day": 9.93,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -131,11 +131,11 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 98.5,
+   "score": 93.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 12,
-    "github_top_velocity": 50.5,
+    "github_top_velocity": 45.2,
     "headline_hits": 6,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -148,7 +148,7 @@
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 42.29,
+     "stars_per_day": 37.0,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 0.27,
+     "stars_per_day": 0.26,
      "url": "https://github.com/GuiBibeau/artex-program"
     },
     {
@@ -175,24 +175,23 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 91.4,
+   "score": 80.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 12,
-    "github_top_velocity": 65.06,
-    "headline_hits": 3,
+    "github_top_velocity": 59.63,
+    "headline_hits": 2,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
-     "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
      "Tokenized stocks find an unlikely growth engine in memecoins"
     ],
-    "market_avg_7d_pct": -1.19,
+    "market_avg_7d_pct": -2.29,
     "sources_confirming": 2
    },
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 42.29,
+     "stars_per_day": 37.0,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
@@ -202,7 +201,7 @@
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 6.11,
+     "stars_per_day": 5.9,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
@@ -219,11 +218,11 @@
   },
   {
    "narrative": "RWA & Tokenization",
-   "score": 32.6,
+   "score": 32.5,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 3,
-    "github_top_velocity": 0.59,
+    "github_top_velocity": 0.49,
     "headline_hits": 4,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
@@ -236,7 +235,7 @@
    "member_repos": [
     {
      "full_name": "octaquant/intentproof",
-     "stars_per_day": 0.5,
+     "stars_per_day": 0.4,
      "url": "https://github.com/octaquant/intentproof"
     },
     {
@@ -253,11 +252,11 @@
   },
   {
    "narrative": "Wallets & UX",
-   "score": 30.6,
+   "score": 29.8,
    "confidence": "High",
    "evidence": {
-    "github_repos": 16,
-    "github_top_velocity": 14.56,
+    "github_repos": 15,
+    "github_top_velocity": 13.81,
     "headline_hits": 2,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -279,7 +278,7 @@
     },
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 1.83,
+     "stars_per_day": 1.78,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
@@ -288,19 +287,19 @@
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
-     "full_name": "Gakmots/Meridia-Wallet",
-     "stars_per_day": 0.79,
-     "url": "https://github.com/Gakmots/Meridia-Wallet"
+     "full_name": "0xNyk/solana-pq-readiness",
+     "stars_per_day": 0.33,
+     "url": "https://github.com/0xNyk/solana-pq-readiness"
     }
    ]
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 11.5,
+   "score": 11.4,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 8,
-    "github_top_velocity": 3.51,
+    "github_top_velocity": 3.45,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -311,7 +310,7 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 1.83,
+     "stars_per_day": 1.78,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
@@ -321,12 +320,12 @@
     },
     {
      "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.28,
+     "stars_per_day": 0.29,
      "url": "https://github.com/makedotfun/prize-escrow"
     },
     {
      "full_name": "Mizd1r/runefi",
-     "stars_per_day": 0.2,
+     "stars_per_day": 0.18,
      "url": "https://github.com/Mizd1r/runefi"
     },
     {
@@ -342,7 +341,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 4.38,
+    "github_top_velocity": 4.37,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -356,7 +355,7 @@
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.58,
+     "stars_per_day": 0.57,
      "url": "https://github.com/askglyph/glyph"
     },
     {

@@ -1,32 +1,12 @@
 [
  {
-  "full_name": "Felipeellis/gforce-m-tron-pro",
-  "url": "https://github.com/Felipeellis/gforce-m-tron-pro",
-  "description": "Monitors and tunes PC performance with real-time hardware telemetry and one-click optimization in the Windows desktop app Gforce M Tron Pro.",
-  "stars": 254,
-  "created": "2026-12-22T22:57:25Z",
-  "language": "Rust",
-  "stars_per_day": 127.0,
-  "age_days": 2,
-  "topics": [
-   "audio",
-   "bitcoin",
-   "cryptography",
-   "gforce-m",
-   "gforce-m-tron",
-   "gforce-m-tron-pro",
-   "gforce-m-tron-pro-basics",
-   "gforce-m-tron-pro-beginner-guide"
-  ]
- },
- {
   "full_name": "nabilfoster1/anchor-browser",
   "url": "https://github.com/nabilfoster1/anchor-browser",
   "description": "Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for automated browsing and data tasks.",
-  "stars": 260,
+  "stars": 293,
   "created": "2026-12-22T22:44:39Z",
   "language": "Rust",
-  "stars_per_day": 86.67,
+  "stars_per_day": 97.67,
   "age_days": 3,
   "topics": [
    "anchor",
@@ -40,13 +20,33 @@
   ]
  },
  {
+  "full_name": "Felipeellis/gforce-m-tron-pro",
+  "url": "https://github.com/Felipeellis/gforce-m-tron-pro",
+  "description": "Monitors and tunes PC performance with real-time hardware telemetry and one-click optimization in the Windows desktop app Gforce M Tron Pro.",
+  "stars": 285,
+  "created": "2026-12-22T22:57:25Z",
+  "language": "Rust",
+  "stars_per_day": 95.0,
+  "age_days": 3,
+  "topics": [
+   "audio",
+   "bitcoin",
+   "cryptography",
+   "gforce-m",
+   "gforce-m-tron",
+   "gforce-m-tron-pro",
+   "gforce-m-tron-pro-basics",
+   "gforce-m-tron-pro-beginner-guide"
+  ]
+ },
+ {
   "full_name": "Wangdev0/ebti",
   "url": "https://github.com/Wangdev0/ebti",
   "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-  "stars": 1139,
+  "stars": 1138,
   "created": "2026-11-30T16:12:36Z",
   "language": "TypeScript",
-  "stars_per_day": 45.56,
+  "stars_per_day": 45.52,
   "age_days": 25,
   "topics": [
    "blockchain",
@@ -83,21 +83,21 @@
   "full_name": "Solizardking/Crust",
   "url": "https://github.com/Solizardking/Crust",
   "description": "A new proof-oriented, Rust-inspired programming language and standard library for blockchain and finance.\ud83e\udd9esolana formal-verification smart-contracts programming-language compiler sbpf z3 lean4 develop",
-  "stars": 63,
+  "stars": 70,
   "created": "2026-12-20T00:42:35Z",
   "language": "Python",
-  "stars_per_day": 12.6,
-  "age_days": 5,
+  "stars_per_day": 11.67,
+  "age_days": 6,
   "topics": []
  },
  {
   "full_name": "blsssdsavip/ai-trading-desk",
   "url": "https://github.com/blsssdsavip/ai-trading-desk",
   "description": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
-  "stars": 147,
+  "stars": 148,
   "created": "2026-12-11T16:41:29Z",
   "language": "Python",
-  "stars_per_day": 10.5,
+  "stars_per_day": 10.57,
   "age_days": 14,
   "topics": [
    "ai-agents",
@@ -117,8 +117,8 @@
   "stars": 51,
   "created": "2026-12-20T01:11:45Z",
   "language": "Python",
-  "stars_per_day": 10.2,
-  "age_days": 5,
+  "stars_per_day": 8.5,
+  "age_days": 6,
   "topics": [
    "compiler",
    "developer-tools",
@@ -196,8 +196,8 @@
   "stars": 165,
   "created": "2026-11-26T23:56:36Z",
   "language": "HTML",
-  "stars_per_day": 5.89,
-  "age_days": 28,
+  "stars_per_day": 5.69,
+  "age_days": 29,
   "topics": [
    "algorithmic-trading-quantitative",
    "api-client",
@@ -216,8 +216,8 @@
   "stars": 164,
   "created": "2026-11-26T23:56:06Z",
   "language": "HTML",
-  "stars_per_day": 5.86,
-  "age_days": 28,
+  "stars_per_day": 5.66,
+  "age_days": 29,
   "topics": [
    "astralane",
    "async-rust",
@@ -386,6 +386,26 @@
   ]
  },
  {
+  "full_name": "RetifyLabs/RetifyOS",
+  "url": "https://github.com/RetifyLabs/RetifyOS",
+  "description": "Open-source runtime for safe AI agents: durable memory, scoped tools, policy checks and an isolated signer.",
+  "stars": 25,
+  "created": "2026-11-29T15:08:41Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.96,
+  "age_days": 26,
+  "topics": [
+   "agent-runtime",
+   "ai-agents",
+   "llm",
+   "mcp",
+   "open-source",
+   "security",
+   "solana",
+   "typescript"
+  ]
+ },
+ {
   "full_name": "donovancraig54/escrow-solana",
   "url": "https://github.com/donovancraig54/escrow-solana",
   "description": "An escrow program (smart contract) built for the Solana blockchain",
@@ -406,33 +426,13 @@
   ]
  },
  {
-  "full_name": "blundrrr/CheckerNano",
-  "url": "https://github.com/blundrrr/CheckerNano",
-  "description": "An experimental, open-source Solana hardware wallet running natively on the iPod nano 7th 2012. Built for research, cryptography and self-custody.",
-  "stars": 18,
-  "created": "2026-12-02T21:50:26Z",
-  "language": "C",
-  "stars_per_day": 0.78,
-  "age_days": 23,
-  "topics": [
-   "blockchain",
-   "cryptography",
-   "ed25519",
-   "hardware-wallet",
-   "ipod",
-   "ipod-nano",
-   "offline-signing",
-   "open-source"
-  ]
- },
- {
   "full_name": "Gakmots/Meridia-Wallet",
   "url": "https://github.com/Gakmots/Meridia-Wallet",
   "description": "An Enhanced Solana Wallet, Inspired by Jupiter Wallet",
-  "stars": 20,
+  "stars": 23,
   "created": "2026-11-26T16:47:30Z",
   "language": "JavaScript",
-  "stars_per_day": 0.69,
+  "stars_per_day": 0.79,
   "age_days": 29,
   "topics": []
  },
@@ -553,7 +553,7 @@
   "description": "Post-quantum readiness index for Solana: source checks and V2 transaction tests for validators, wallets, SDKs and programs, plus a sourced upgrade roadmap",
   "stars": 2,
   "created": "2026-12-19T21:53:14Z",
-  "language": "Python",
+  "language": "TypeScript",
   "stars_per_day": 0.33,
   "age_days": 6,
   "topics": []
@@ -648,6 +648,26 @@
   "topics": []
  },
  {
+  "full_name": "blixtrade/memecoin-paper-trading",
+  "url": "https://github.com/blixtrade/memecoin-paper-trading",
+  "description": "Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.",
+  "stars": 8,
+  "created": "2026-11-18T23:13:13Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.22,
+  "age_days": 37,
+  "topics": [
+   "backtesting",
+   "blockchain",
+   "cli",
+   "crypto",
+   "crypto-simulator",
+   "crypto-trading",
+   "defi",
+   "demo-trading"
+  ]
+ },
+ {
   "full_name": "Mizd1r/runefi",
   "url": "https://github.com/Mizd1r/runefi",
   "description": "The loan that pays itself back in Bitcoin. Borrow USDC or SOL against Etchy runes on Solana; Etchy rewards repay the loan.",
@@ -666,17 +686,6 @@
    "runes",
    "self-repaying-loans"
   ]
- },
- {
-  "full_name": "0xNyk/solana-pq-sdk-stack",
-  "url": "https://github.com/0xNyk/solana-pq-sdk-stack",
-  "description": "Post-Quantum Solana TypeScript SDK stack: @solana/wallet-standard-pq, @solana/siws-pq, @solana/anchor-pq (TxV2 + off-curve ATAs), and zero-backend browser demo",
-  "stars": 1,
-  "created": "2026-12-20T03:31:33Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.2,
-  "age_days": 5,
-  "topics": []
  },
  {
   "full_name": "MetalLegBob/pipeline",
@@ -701,26 +710,6 @@
   "topics": []
  },
  {
-  "full_name": "blixtrade/memecoin-paper-trading",
-  "url": "https://github.com/blixtrade/memecoin-paper-trading",
-  "description": "Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.",
-  "stars": 6,
-  "created": "2026-11-18T23:13:13Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.17,
-  "age_days": 36,
-  "topics": [
-   "backtesting",
-   "blockchain",
-   "cli",
-   "crypto",
-   "crypto-simulator",
-   "crypto-trading",
-   "defi",
-   "demo-trading"
-  ]
- },
- {
   "full_name": "fonecc/web3-agent-skills",
   "url": "https://github.com/fonecc/web3-agent-skills",
   "description": "Agent Skills for Solidity security auditing, EVM-to-Solana Anchor migration, and Foundry testing \u2014 works with Claude Code, Cursor, Codex & Antigravity.",
@@ -741,6 +730,17 @@
   ]
  },
  {
+  "full_name": "0xNyk/solana-pq-sdk-stack",
+  "url": "https://github.com/0xNyk/solana-pq-sdk-stack",
+  "description": "Post-Quantum Solana TypeScript SDK stack: @solana/wallet-standard-pq, @solana/siws-pq, @solana/anchor-pq (TxV2 + off-curve ATAs), and zero-backend browser demo",
+  "stars": 1,
+  "created": "2026-12-20T03:31:33Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.17,
+  "age_days": 6,
+  "topics": []
+ },
+ {
   "full_name": "orrery-node/orrery",
   "url": "https://github.com/orrery-node/orrery",
   "description": "Private AI, peer to peer. Your question is sealed to the one node that answers it, and that node is paid per answer on Solana. Zero cut in between.",
@@ -748,7 +748,7 @@
   "created": "2026-11-06T05:31:45Z",
   "language": "TypeScript",
   "stars_per_day": 0.16,
-  "age_days": 49,
+  "age_days": 50,
   "topics": [
    "ai",
    "anchor",
@@ -778,26 +778,6 @@
    "supabase",
    "typescript",
    "upi"
-  ]
- },
- {
-  "full_name": "tata870333-sudo/solana-copy-trader-python",
-  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
-  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
-  "stars": 3,
-  "created": "2026-12-02T01:56:35Z",
-  "language": "Python",
-  "stars_per_day": 0.13,
-  "age_days": 23,
-  "topics": [
-   "copy-trading",
-   "crypto-bot",
-   "defi",
-   "jupiter",
-   "jupiter-aggregator",
-   "python",
-   "solana",
-   "termux"
   ]
  },
  {
@@ -873,6 +853,37 @@
   ]
  },
  {
+  "full_name": "tanmay4l/cu-bound",
+  "url": "https://github.com/tanmay4l/cu-bound",
+  "description": "The most compute a Solana program can use, read off its bytecode. Built on the lean-svm model.",
+  "stars": 2,
+  "created": "2026-12-09T06:58:12Z",
+  "language": "Lean",
+  "stars_per_day": 0.12,
+  "age_days": 16,
+  "topics": []
+ },
+ {
+  "full_name": "tata870333-sudo/solana-copy-trader-python",
+  "url": "https://github.com/tata870333-sudo/solana-copy-trader-python",
+  "description": "Solana copy-trading bot in Python: mirror any wallet's swaps via Jupiter. Runs on Android (Termux) or a Linux VPS.",
+  "stars": 3,
+  "created": "2026-12-02T01:56:35Z",
+  "language": "Python",
+  "stars_per_day": 0.12,
+  "age_days": 24,
+  "topics": [
+   "copy-trading",
+   "crypto-bot",
+   "defi",
+   "jupiter",
+   "jupiter-aggregator",
+   "python",
+   "solana",
+   "termux"
+  ]
+ },
+ {
   "full_name": "vardekxyz/solwhy",
   "url": "https://github.com/vardekxyz/solwhy",
   "description": "Why did my Solana transaction fail? Names the failing program, decodes the error, and tells you the fix. Rust CLI + library.",
@@ -889,17 +900,6 @@
    "rust",
    "solana"
   ]
- },
- {
-  "full_name": "typesol/typesol",
-  "url": "https://github.com/typesol/typesol",
-  "description": "Write Solana programs in TypeScript. Compiles a TypeScript subset to native SBF with Anchor-compatible IDLs.",
-  "stars": 6,
-  "created": "2026-10-26T08:25:07Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.1,
-  "age_days": 60,
-  "topics": []
  },
  {
   "full_name": "bulletxyz/bullet-bot-starter",
@@ -933,26 +933,6 @@
   "topics": []
  },
  {
-  "full_name": "b-avb/znr402",
-  "url": "https://github.com/b-avb/znr402",
-  "description": "On-chain Rust firewall & MCP adapter stopping prompt-injection wallet drains for x402 AI agents on Solana.",
-  "stars": 3,
-  "created": "2026-11-23T22:59:02Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.1,
-  "age_days": 31,
-  "topics": [
-   "ai-agents",
-   "anchor",
-   "mcp",
-   "prompt-injection",
-   "rust",
-   "security",
-   "solana",
-   "x402"
-  ]
- },
- {
   "full_name": "falqonwallet/falqon",
   "url": "https://github.com/falqonwallet/falqon",
   "description": "  Post-quantum Solana smart wallet. Falcon-512 authorizes every withdrawal from a program-controlled vault.",
@@ -962,26 +942,6 @@
   "stars_per_day": 0.09,
   "age_days": 22,
   "topics": []
- },
- {
-  "full_name": "tata870333-sudo/solana-auto-dca-python",
-  "url": "https://github.com/tata870333-sudo/solana-auto-dca-python",
-  "description": "Solana auto-DCA bot in Python: buy any token on a schedule via Jupiter. Runs on Android (Termux) or a Linux VPS.",
-  "stars": 2,
-  "created": "2026-12-02T01:54:03Z",
-  "language": "Python",
-  "stars_per_day": 0.09,
-  "age_days": 23,
-  "topics": [
-   "crypto-bot",
-   "dca",
-   "defi",
-   "jupiter",
-   "jupiter-aggregator",
-   "python",
-   "solana",
-   "termux"
-  ]
  },
  {
   "full_name": "tata870333-sudo/solana-dip-sniper-python",
@@ -1003,6 +963,26 @@
   ]
  },
  {
+  "full_name": "b-avb/znr402",
+  "url": "https://github.com/b-avb/znr402",
+  "description": "On-chain Rust firewall & MCP adapter stopping prompt-injection wallet drains for x402 AI agents on Solana.",
+  "stars": 3,
+  "created": "2026-11-23T22:59:02Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.09,
+  "age_days": 32,
+  "topics": [
+   "ai-agents",
+   "anchor",
+   "mcp",
+   "prompt-injection",
+   "rust",
+   "security",
+   "solana",
+   "x402"
+  ]
+ },
+ {
   "full_name": "Crypto-of-Thrones/core",
   "url": "https://github.com/Crypto-of-Thrones/core",
   "description": "Deterministic game rules, public ledger verifier and on-chain program of Crypto of Thrones.",
@@ -1010,7 +990,7 @@
   "created": "2026-11-19T00:46:27Z",
   "language": "JavaScript",
   "stars_per_day": 0.08,
-  "age_days": 36,
+  "age_days": 37,
   "topics": [
    "anchor",
    "audit",
@@ -1038,6 +1018,26 @@
    "jupiter",
    "leverage-trading",
    "open-source"
+  ]
+ },
+ {
+  "full_name": "tata870333-sudo/solana-auto-dca-python",
+  "url": "https://github.com/tata870333-sudo/solana-auto-dca-python",
+  "description": "Solana auto-DCA bot in Python: buy any token on a schedule via Jupiter. Runs on Android (Termux) or a Linux VPS.",
+  "stars": 2,
+  "created": "2026-12-02T01:54:03Z",
+  "language": "Python",
+  "stars_per_day": 0.08,
+  "age_days": 24,
+  "topics": [
+   "crypto-bot",
+   "dca",
+   "defi",
+   "jupiter",
+   "jupiter-aggregator",
+   "python",
+   "solana",
+   "termux"
   ]
  },
  {
@@ -1113,7 +1113,7 @@
   "created": "2026-11-28T04:13:33Z",
   "language": "TypeScript",
   "stars_per_day": 0.07,
-  "age_days": 27,
+  "age_days": 28,
   "topics": [
    "anchor",
    "javascript",
@@ -1177,7 +1177,7 @@
   "created": "2026-10-29T00:30:02Z",
   "language": "Rust",
   "stars_per_day": 0.05,
-  "age_days": 57,
+  "age_days": 58,
   "topics": []
  },
  {
@@ -1198,26 +1198,6 @@
   ]
  },
  {
-  "full_name": "aaronjmars/walletscan",
-  "url": "https://github.com/aaronjmars/walletscan",
-  "description": "walletscan: find the money a wallet forgot (rent, rewards, stuck bridges, airdrops) on EVM, Solana and more chains. Read-only CLI, runs locally.",
-  "stars": 3,
-  "created": "2026-10-26T19:08:02Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.05,
-  "age_days": 60,
-  "topics": [
-   "airdrop",
-   "bridge",
-   "cli",
-   "crypto",
-   "defi",
-   "ethereum",
-   "solana",
-   "wallet"
-  ]
- },
- {
   "full_name": "Sanpeta/trading-crypto-solana",
   "url": "https://github.com/Sanpeta/trading-crypto-solana",
   "description": "Open-source, event-driven Solana memecoin trading pipeline in Rust + Go: real-time pool scanner, on-chain risk engine, Jupiter Ultra executor and TP/SL/trailing position manager.",
@@ -1225,7 +1205,7 @@
   "created": "2026-12-04T03:37:25Z",
   "language": "Go",
   "stars_per_day": 0.05,
-  "age_days": 21,
+  "age_days": 22,
   "topics": [
    "crypto",
    "defi",
@@ -1265,7 +1245,7 @@
   "created": "2026-11-18T01:21:29Z",
   "language": "Rust",
   "stars_per_day": 0.05,
-  "age_days": 37,
+  "age_days": 38,
   "topics": [
    "anchor",
    "mollusk-svm",
@@ -1402,26 +1382,6 @@
   ]
  },
  {
-  "full_name": "StanislavV01/solana-perps-mcp",
-  "url": "https://github.com/StanislavV01/solana-perps-mcp",
-  "description": "Rust MCP server giving AI agents read-only, risk-aware eyes on Solana perps (Drift): margin, health, liquidation prices, what-if simulation. Zero dependencies.",
-  "stars": 1,
-  "created": "2026-11-26T23:44:15Z",
-  "language": "Rust",
-  "stars_per_day": 0.04,
-  "age_days": 28,
-  "topics": [
-   "ai-agents",
-   "defi",
-   "drift-protocol",
-   "mcp",
-   "mcp-server",
-   "perpetuals",
-   "risk-management",
-   "rust"
-  ]
- },
- {
   "full_name": "tata870333-sudo/solana-rebalancer-python",
   "url": "https://github.com/tata870333-sudo/solana-rebalancer-python",
   "description": "Solana portfolio rebalancer bot in Python: keeps your wallet at fixed % (e.g. 50% SOL / 50% USDC) via Jupiter. Runs on Android (Termux) or a Linux VPS.",
@@ -1459,6 +1419,26 @@
    "stop-loss",
    "termux",
    "trading-bot"
+  ]
+ },
+ {
+  "full_name": "tata870333-sudo/solana-swap-lite",
+  "url": "https://github.com/tata870333-sudo/solana-swap-lite",
+  "description": "Swap any Solana token in 3 lines of JavaScript. Zero dependencies, no RPC node. Jupiter Ultra.",
+  "stars": 1,
+  "created": "2026-12-03T01:36:59Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.04,
+  "age_days": 23,
+  "topics": [
+   "crypto",
+   "defi",
+   "dex",
+   "javascript",
+   "jupiter",
+   "nodejs",
+   "npm",
+   "solana"
   ]
  },
  {
@@ -1528,11 +1508,31 @@
   "created": "2026-11-25T00:57:37Z",
   "language": null,
   "stars_per_day": 0.03,
-  "age_days": 30,
+  "age_days": 31,
   "topics": [
    "defi",
    "kamino",
    "solana"
+  ]
+ },
+ {
+  "full_name": "StanislavV01/solana-perps-mcp",
+  "url": "https://github.com/StanislavV01/solana-perps-mcp",
+  "description": "Rust MCP server giving AI agents read-only, risk-aware eyes on Solana perps (Drift): margin, health, liquidation prices, what-if simulation. Zero dependencies.",
+  "stars": 1,
+  "created": "2026-11-26T23:44:15Z",
+  "language": "Rust",
+  "stars_per_day": 0.03,
+  "age_days": 29,
+  "topics": [
+   "ai-agents",
+   "defi",
+   "drift-protocol",
+   "mcp",
+   "mcp-server",
+   "perpetuals",
+   "risk-management",
+   "rust"
   ]
  },
  {
@@ -1571,7 +1571,7 @@
   "created": "2026-11-11T02:43:49Z",
   "language": "Rust",
   "stars_per_day": 0.02,
-  "age_days": 44,
+  "age_days": 45,
   "topics": [
    "ai-security",
    "anchor",

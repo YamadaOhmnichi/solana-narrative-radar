@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T22:57:22+00:00",
+ "generated_at": "2026-12-26T05:55:16+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 330.1,
+   "score": 308.7,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 49,
-    "github_top_velocity": 330.11,
+    "github_repos": 48,
+    "github_top_velocity": 308.74,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -15,18 +15,18 @@
    },
    "member_repos": [
     {
-     "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 127.0,
-     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
-    },
-    {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 86.67,
+     "stars_per_day": 97.67,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
+     "full_name": "Felipeellis/gforce-m-tron-pro",
+     "stars_per_day": 95.0,
+     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
+    },
+    {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 45.56,
+     "stars_per_day": 45.52,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
@@ -36,62 +36,18 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 10.5,
+     "stars_per_day": 10.57,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
-    }
-   ]
-  },
-  {
-   "narrative": "DeFi / Trading Infra",
-   "score": 139.5,
-   "confidence": "High",
-   "evidence": {
-    "github_repos": 54,
-    "github_top_velocity": 107.53,
-    "headline_hits": 4,
-    "sample_headlines": [
-     "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
-    ],
-    "market_avg_7d_pct": null,
-    "sources_confirming": 2
-   },
-   "member_repos": [
-    {
-     "full_name": "Wangdev0/ebti",
-     "stars_per_day": 45.56,
-     "url": "https://github.com/Wangdev0/ebti"
-    },
-    {
-     "full_name": "Solizardking/Crust",
-     "stars_per_day": 12.6,
-     "url": "https://github.com/Solizardking/Crust"
-    },
-    {
-     "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 10.5,
-     "url": "https://github.com/blsssdsavip/ai-trading-desk"
-    },
-    {
-     "full_name": "SrMessiSOL/rootbit",
-     "stars_per_day": 10.2,
-     "url": "https://github.com/SrMessiSOL/rootbit"
-    },
-    {
-     "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 6.94,
-     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 135.1,
+   "score": 146.7,
    "confidence": "High",
    "evidence": {
-    "github_repos": 23,
-    "github_top_velocity": 111.12,
+    "github_repos": 24,
+    "github_top_velocity": 122.67,
     "headline_hits": 3,
     "sample_headlines": [
      "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
@@ -104,17 +60,17 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 86.67,
+     "stars_per_day": 97.67,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 10.5,
+     "stars_per_day": 10.57,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.89,
+     "stars_per_day": 5.69,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -130,12 +86,56 @@
    ]
   },
   {
+   "narrative": "DeFi / Trading Infra",
+   "score": 136.5,
+   "confidence": "High",
+   "evidence": {
+    "github_repos": 54,
+    "github_top_velocity": 104.53,
+    "headline_hits": 4,
+    "sample_headlines": [
+     "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
+    ],
+    "market_avg_7d_pct": null,
+    "sources_confirming": 2
+   },
+   "member_repos": [
+    {
+     "full_name": "Wangdev0/ebti",
+     "stars_per_day": 45.52,
+     "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+     "full_name": "Solizardking/Crust",
+     "stars_per_day": 11.67,
+     "url": "https://github.com/Solizardking/Crust"
+    },
+    {
+     "full_name": "blsssdsavip/ai-trading-desk",
+     "stars_per_day": 10.57,
+     "url": "https://github.com/blsssdsavip/ai-trading-desk"
+    },
+    {
+     "full_name": "SrMessiSOL/rootbit",
+     "stars_per_day": 8.5,
+     "url": "https://github.com/SrMessiSOL/rootbit"
+    },
+    {
+     "full_name": "akshaykdm40-debug/solana-sniper-bot",
+     "stars_per_day": 6.94,
+     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
+    }
+   ]
+  },
+  {
    "narrative": "Security & Threats",
-   "score": 98.6,
+   "score": 98.4,
    "confidence": "High",
    "evidence": {
     "github_repos": 12,
-    "github_top_velocity": 50.6,
+    "github_top_velocity": 50.4,
     "headline_hits": 6,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -153,7 +153,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.89,
+     "stars_per_day": 5.69,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -175,18 +175,18 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 96.4,
+   "score": 89.8,
    "confidence": "High",
    "evidence": {
-    "github_repos": 13,
-    "github_top_velocity": 65.14,
+    "github_repos": 12,
+    "github_top_velocity": 64.99,
     "headline_hits": 3,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
      "Tokenized stocks find an unlikely growth engine in memecoins"
     ],
-    "market_avg_7d_pct": 3.62,
+    "market_avg_7d_pct": -0.38,
     "sources_confirming": 2
    },
    "member_repos": [
@@ -207,7 +207,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.89,
+     "stars_per_day": 5.69,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -253,11 +253,11 @@
   },
   {
    "narrative": "Wallets & UX",
-   "score": 31.2,
+   "score": 30.7,
    "confidence": "High",
    "evidence": {
-    "github_repos": 18,
-    "github_top_velocity": 15.24,
+    "github_repos": 16,
+    "github_top_velocity": 14.68,
     "headline_hits": 2,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -288,9 +288,9 @@
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
-     "full_name": "blundrrr/CheckerNano",
-     "stars_per_day": 0.78,
-     "url": "https://github.com/blundrrr/CheckerNano"
+     "full_name": "Gakmots/Meridia-Wallet",
+     "stars_per_day": 0.79,
+     "url": "https://github.com/Gakmots/Meridia-Wallet"
     }
    ]
   },

@@ -12,6 +12,24 @@
   "flag": "brand-impersonation"
  },
  {
+  "full_name": "flunte-solana/flunte",
+  "url": "https://github.com/flunte-solana/flunte",
+  "description": "Safer memecoin launches on Solana, verifiable on-chain.",
+  "stars": 1,
+  "created": "2026-12-25T17:57:24Z",
+  "language": "Rust",
+  "stars_per_day": 1.0,
+  "age_days": 1,
+  "topics": [
+   "anchor",
+   "memecoin",
+   "meteora",
+   "rust",
+   "solana"
+  ],
+  "flag": "brand-impersonation"
+ },
+ {
   "full_name": "solana-program/pq-key-registry",
   "url": "https://github.com/solana-program/pq-key-registry",
   "description": "Solana's Post-Quantum key registry program",
@@ -30,8 +48,8 @@
   "stars": 2,
   "created": "2026-12-12T23:24:52Z",
   "language": "Rust",
-  "stars_per_day": 0.17,
-  "age_days": 12,
+  "stars_per_day": 0.15,
+  "age_days": 13,
   "topics": [
    "aggregator",
    "amm",

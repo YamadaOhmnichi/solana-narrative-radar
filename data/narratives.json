@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27T22:17:54+00:00",
+ "generated_at": "2026-12-28T06:38:40+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 318.9,
+   "score": 279.5,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 48,
-    "github_top_velocity": 318.87,
+    "github_top_velocity": 279.46,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -16,12 +16,12 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 109.25,
+     "stars_per_day": 90.2,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 109.0,
+     "stars_per_day": 89.0,
      "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
     },
     {
@@ -43,11 +43,11 @@
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 172.3,
+   "score": 153.7,
    "confidence": "High",
    "evidence": {
     "github_repos": 22,
-    "github_top_velocity": 132.32,
+    "github_top_velocity": 113.68,
     "headline_hits": 5,
     "sample_headlines": [
      "The Year in Gaming 2026: AI Changes the Game",
@@ -60,7 +60,7 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 109.25,
+     "stars_per_day": 90.2,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
@@ -70,7 +70,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.5,
+     "stars_per_day": 5.32,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -87,11 +87,11 @@
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 144.1,
+   "score": 141.4,
    "confidence": "High",
    "evidence": {
-    "github_repos": 54,
-    "github_top_velocity": 104.1,
+    "github_repos": 56,
+    "github_top_velocity": 101.45,
     "headline_hits": 5,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -109,7 +109,7 @@
     },
     {
      "full_name": "Solizardking/Crust",
-     "stars_per_day": 19.0,
+     "stars_per_day": 17.62,
      "url": "https://github.com/Solizardking/Crust"
     },
     {
@@ -119,7 +119,7 @@
     },
     {
      "full_name": "SrMessiSOL/rootbit",
-     "stars_per_day": 7.29,
+     "stars_per_day": 6.38,
      "url": "https://github.com/SrMessiSOL/rootbit"
     },
     {
@@ -131,12 +131,12 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 89.5,
+   "score": 97.2,
    "confidence": "High",
    "evidence": {
-    "github_repos": 13,
-    "github_top_velocity": 41.45,
-    "headline_hits": 6,
+    "github_repos": 14,
+    "github_top_velocity": 41.25,
+    "headline_hits": 7,
     "sample_headlines": [
      "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
      "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
@@ -153,7 +153,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.5,
+     "stars_per_day": 5.32,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "full_name": "blixtrade/pump-fun-mcp",
-     "stars_per_day": 0.74,
+     "stars_per_day": 0.72,
      "url": "https://github.com/blixtrade/pump-fun-mcp"
     },
     {
@@ -175,17 +175,17 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 74.8,
+   "score": 73.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 54.91,
+    "github_top_velocity": 54.7,
     "headline_hits": 2,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
      "Tokenized stocks find an unlikely growth engine in memecoins"
     ],
-    "market_avg_7d_pct": -1.95,
+    "market_avg_7d_pct": -1.24,
     "sources_confirming": 2
    },
    "member_repos": [
@@ -206,7 +206,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.5,
+     "stars_per_day": 5.32,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -252,11 +252,11 @@
   },
   {
    "narrative": "Wallets & UX",
-   "score": 22.5,
+   "score": 22.3,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 17,
-    "github_top_velocity": 14.53,
+    "github_top_velocity": 14.3,
     "headline_hits": 1,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition"
@@ -267,7 +267,7 @@
    "member_repos": [
     {
      "full_name": "groupatagde1982/cairnbook",
-     "stars_per_day": 6.05,
+     "stars_per_day": 5.75,
      "url": "https://github.com/groupatagde1982/cairnbook"
     },
     {
@@ -287,7 +287,7 @@
     },
     {
      "full_name": "Gakmots/Meridia-Wallet",
-     "stars_per_day": 0.84,
+     "stars_per_day": 0.94,
      "url": "https://github.com/Gakmots/Meridia-Wallet"
     }
    ]
@@ -336,11 +336,11 @@
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 11.4,
+   "score": 11.1,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 8,
-    "github_top_velocity": 3.37,
+    "github_repos": 7,
+    "github_top_velocity": 3.09,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -360,11 +360,6 @@
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
-     "full_name": "makedotfun/prize-escrow",
-     "stars_per_day": 0.28,
-     "url": "https://github.com/makedotfun/prize-escrow"
-    },
-    {
      "full_name": "Mizd1r/runefi",
      "stars_per_day": 0.17,
      "url": "https://github.com/Mizd1r/runefi"
@@ -373,6 +368,11 @@
      "full_name": "rishi-golla/pluribus",
      "stars_per_day": 0.07,
      "url": "https://github.com/rishi-golla/pluribus"
+    },
+    {
+     "full_name": "startgameauthor/contingency",
+     "stars_per_day": 0.05,
+     "url": "https://github.com/startgameauthor/contingency"
     }
    ]
   }

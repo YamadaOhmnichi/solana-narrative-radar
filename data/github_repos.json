@@ -3,11 +3,11 @@
   "full_name": "nabilfoster1/anchor-browser",
   "url": "https://github.com/nabilfoster1/anchor-browser",
   "description": "Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for automated browsing and data tasks.",
-  "stars": 437,
+  "stars": 451,
   "created": "2026-12-22T22:44:39Z",
   "language": "Rust",
-  "stars_per_day": 109.25,
-  "age_days": 4,
+  "stars_per_day": 90.2,
+  "age_days": 5,
   "topics": [
    "anchor",
    "anchor-browser",
@@ -23,11 +23,11 @@
   "full_name": "Felipeellis/gforce-m-tron-pro",
   "url": "https://github.com/Felipeellis/gforce-m-tron-pro",
   "description": "Monitors and tunes PC performance with real-time hardware telemetry and one-click optimization in the Windows desktop app Gforce M Tron Pro.",
-  "stars": 436,
+  "stars": 445,
   "created": "2026-12-22T22:57:25Z",
   "language": "Rust",
-  "stars_per_day": 109.0,
-  "age_days": 4,
+  "stars_per_day": 89.0,
+  "age_days": 5,
   "topics": [
    "audio",
    "bitcoin",
@@ -83,11 +83,11 @@
   "full_name": "Solizardking/Crust",
   "url": "https://github.com/Solizardking/Crust",
   "description": "A new proof-oriented, Rust-inspired programming language and standard library for blockchain and finance.\ud83e\udd9esolana formal-verification smart-contracts programming-language compiler sbpf z3 lean4 develop",
-  "stars": 133,
+  "stars": 141,
   "created": "2026-12-20T00:42:35Z",
   "language": "Python",
-  "stars_per_day": 19.0,
-  "age_days": 7,
+  "stars_per_day": 17.62,
+  "age_days": 8,
   "topics": []
  },
  {
@@ -117,8 +117,8 @@
   "stars": 51,
   "created": "2026-12-20T01:11:45Z",
   "language": "Python",
-  "stars_per_day": 7.29,
-  "age_days": 7,
+  "stars_per_day": 6.38,
+  "age_days": 8,
   "topics": [
    "compiler",
    "developer-tools",
@@ -156,8 +156,8 @@
   "stars": 115,
   "created": "2026-12-07T22:25:03Z",
   "language": null,
-  "stars_per_day": 6.05,
-  "age_days": 19,
+  "stars_per_day": 5.75,
+  "age_days": 20,
   "topics": [
    "accounting",
    "bitcoin",
@@ -196,8 +196,8 @@
   "stars": 165,
   "created": "2026-11-26T23:56:36Z",
   "language": "HTML",
-  "stars_per_day": 5.5,
-  "age_days": 30,
+  "stars_per_day": 5.32,
+  "age_days": 31,
   "topics": [
    "algorithmic-trading-quantitative",
    "api-client",
@@ -216,8 +216,8 @@
   "stars": 164,
   "created": "2026-11-26T23:56:06Z",
   "language": "HTML",
-  "stars_per_day": 5.47,
-  "age_days": 30,
+  "stars_per_day": 5.29,
+  "age_days": 31,
   "topics": [
    "astralane",
    "async-rust",
@@ -286,7 +286,7 @@
   "description": "AI security audit plugin for Claude Code, Codex and Cursor: secure-coding rules while AI writes code, and full security audits with P0\u2013P3 reports for web apps, smart contracts (Solidity, Solana, Sorob",
   "stars": 97,
   "created": "2026-11-03T07:33:52Z",
-  "language": "JavaScript",
+  "language": "Python",
   "stars_per_day": 1.8,
   "age_days": 54,
   "topics": [
@@ -319,8 +319,8 @@
   ]
  },
  {
-  "full_name": "mgalihpp/binar",
-  "url": "https://github.com/mgalihpp/binar",
+  "full_name": "mgalihpp/tideonix",
+  "url": "https://github.com/mgalihpp/tideonix",
   "description": "Meteora DLMM pool screener for Solana. See a pool's LP returns, its risks, and who holds the token before you open a position. On web, terminal, and Telegram.",
   "stars": 3,
   "created": "2026-12-25T08:30:29Z",
@@ -378,8 +378,8 @@
   "stars": 36,
   "created": "2026-11-22T05:55:38Z",
   "language": "JavaScript",
-  "stars_per_day": 1.03,
-  "age_days": 35,
+  "stars_per_day": 1.0,
+  "age_days": 36,
   "topics": []
  },
  {
@@ -403,6 +403,17 @@
   ]
  },
  {
+  "full_name": "Gakmots/Meridia-Wallet",
+  "url": "https://github.com/Gakmots/Meridia-Wallet",
+  "description": "An Enhanced Solana Wallet, Inspired by Jupiter Wallet",
+  "stars": 29,
+  "created": "2026-11-26T16:47:30Z",
+  "language": "JavaScript",
+  "stars_per_day": 0.94,
+  "age_days": 31,
+  "topics": []
+ },
+ {
   "full_name": "Lean-Client/lean-Solana-client",
   "url": "https://github.com/Lean-Client/lean-Solana-client",
   "description": "Solana validator client written in Lean 4, with the leanc compiler and Lean Verify build tools.",
@@ -419,15 +430,24 @@
   ]
  },
  {
-  "full_name": "Gakmots/Meridia-Wallet",
-  "url": "https://github.com/Gakmots/Meridia-Wallet",
-  "description": "An Enhanced Solana Wallet, Inspired by Jupiter Wallet",
-  "stars": 26,
-  "created": "2026-11-26T16:47:30Z",
-  "language": "JavaScript",
-  "stars_per_day": 0.84,
-  "age_days": 31,
-  "topics": []
+  "full_name": "RetifyLabs/RetifyOS",
+  "url": "https://github.com/RetifyLabs/RetifyOS",
+  "description": "Open-source runtime for safe AI agents: durable memory, scoped tools, policy checks and an isolated signer.",
+  "stars": 25,
+  "created": "2026-11-29T15:08:41Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.89,
+  "age_days": 28,
+  "topics": [
+   "agent-runtime",
+   "ai-agents",
+   "llm",
+   "mcp",
+   "open-source",
+   "security",
+   "solana",
+   "typescript"
+  ]
  },
  {
   "full_name": "donovancraig54/escrow-solana",
@@ -452,12 +472,12 @@
  {
   "full_name": "blixtrade/pump-fun-mcp",
   "url": "https://github.com/blixtrade/pump-fun-mcp",
-  "description": "MCP server for Solana memecoin and pump.fun research: token info, rug checks, top holders, screener, whale and wallet trades for Claude, Cursor and other AI assistants.",
+  "description": "MCP server for Solana memecoin and pump.fun research: token info, rug checks, top holders, screener, whale and wallet trades for Claude, Cursor and other AI assistants. memecoinapi.com",
   "stars": 28,
   "created": "2026-11-18T23:16:44Z",
   "language": "JavaScript",
-  "stars_per_day": 0.74,
-  "age_days": 38,
+  "stars_per_day": 0.72,
+  "age_days": 39,
   "topics": [
    "ai-agent",
    "ai-tools",
@@ -501,17 +521,6 @@
   "topics": []
  },
  {
-  "full_name": "dev3pack/Solana-Rust-Bootcamp-EN-",
-  "url": "https://github.com/dev3pack/Solana-Rust-Bootcamp-EN-",
-  "description": "",
-  "stars": 35,
-  "created": "2026-10-28T11:32:08Z",
-  "language": "Rust",
-  "stars_per_day": 0.58,
-  "age_days": 60,
-  "topics": []
- },
- {
   "full_name": "askglyph/glyph",
   "url": "https://github.com/askglyph/glyph",
   "description": "an ascii manta that guards the $GLYPH reserve",
@@ -530,12 +539,12 @@
  {
   "full_name": "blixtrade/memecoin-paper-trading",
   "url": "https://github.com/blixtrade/memecoin-paper-trading",
-  "description": "Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact.",
+  "description": "Paper trading for Solana memecoins in the terminal: buy and sell any token with fake SOL, filled at real Jupiter quotes with price impact. memecoinapi.com",
   "stars": 14,
   "created": "2026-11-18T23:13:13Z",
   "language": "JavaScript",
-  "stars_per_day": 0.37,
-  "age_days": 38,
+  "stars_per_day": 0.36,
+  "age_days": 39,
   "topics": [
    "backtesting",
    "blockchain",
@@ -579,21 +588,22 @@
   "topics": []
  },
  {
-  "full_name": "makedotfun/prize-escrow",
-  "url": "https://github.com/makedotfun/prize-escrow",
-  "description": "make.fun prize escrow (Solana program source)",
-  "stars": 17,
-  "created": "2026-10-28T18:14:15Z",
-  "language": "Rust",
-  "stars_per_day": 0.28,
-  "age_days": 60,
+  "full_name": "ganjathang/perpup-protocol",
+  "url": "https://github.com/ganjathang/perpup-protocol",
+  "description": "Community-funded perp markets for Solana tokens. Lean 4 programs on Percolator Lean, with proofs you can check in your browser. On Devnet.",
+  "stars": 2,
+  "created": "2026-12-20T15:57:03Z",
+  "language": "Lean",
+  "stars_per_day": 0.29,
+  "age_days": 7,
   "topics": [
-   "ai-agents",
-   "anchor",
-   "bounties",
-   "escrow",
-   "solana",
-   "usdc"
+   "formal-verification",
+   "lean-svm",
+   "lean4",
+   "percolator",
+   "perpetuals",
+   "sbpf",
+   "solana"
   ]
  },
  {
@@ -716,8 +726,8 @@
   "stars": 8,
   "created": "2026-11-06T05:31:45Z",
   "language": "TypeScript",
-  "stars_per_day": 0.16,
-  "age_days": 51,
+  "stars_per_day": 0.15,
+  "age_days": 52,
   "topics": [
    "ai",
    "anchor",
@@ -756,19 +766,8 @@
   "stars": 2,
   "created": "2026-12-13T06:07:04Z",
   "language": "Rust",
-  "stars_per_day": 0.14,
-  "age_days": 14,
-  "topics": []
- },
- {
-  "full_name": "0xNyk/solana-pq-sdk-stack",
-  "url": "https://github.com/0xNyk/solana-pq-sdk-stack",
-  "description": "Post-Quantum Solana TypeScript SDK stack: @solana/wallet-standard-pq, @solana/siws-pq, @solana/anchor-pq (TxV2 + off-curve ATAs), and zero-backend browser demo",
-  "stars": 1,
-  "created": "2026-12-20T03:31:33Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.14,
-  "age_days": 7,
+  "stars_per_day": 0.13,
+  "age_days": 15,
   "topics": []
  },
  {
@@ -835,7 +834,7 @@
   "created": "2026-12-02T01:56:35Z",
   "language": "Python",
   "stars_per_day": 0.12,
-  "age_days": 25,
+  "age_days": 26,
   "topics": [
    "copy-trading",
    "crypto-bot",
@@ -855,7 +854,7 @@
   "created": "2026-12-02T22:29:04Z",
   "language": "TypeScript",
   "stars_per_day": 0.12,
-  "age_days": 24,
+  "age_days": 25,
   "topics": [
    "coingecko",
    "coingecko-api",
@@ -868,20 +867,26 @@
   ]
  },
  {
-  "full_name": "Lean-Client/lean-proofs",
-  "url": "https://github.com/Lean-Client/lean-proofs",
-  "description": "Explore what Solana program proofs cover, compare builds and learn how proof bounties are checked.",
+  "full_name": "0xNyk/solana-pq-sdk-stack",
+  "url": "https://github.com/0xNyk/solana-pq-sdk-stack",
+  "description": "Post-Quantum Solana TypeScript SDK stack: @solana/wallet-standard-pq, @solana/siws-pq, @solana/anchor-pq (TxV2 + off-curve ATAs), and zero-backend browser demo",
+  "stars": 1,
+  "created": "2026-12-20T03:31:33Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.12,
+  "age_days": 8,
+  "topics": []
+ },
+ {
+  "full_name": "tanmay4l/cu-bound",
+  "url": "https://github.com/tanmay4l/cu-bound",
+  "description": "The most compute a Solana program can use, read off its bytecode. Built on the lean-svm model.",
   "stars": 2,
-  "created": "2026-12-08T06:17:28Z",
+  "created": "2026-12-09T06:58:12Z",
   "language": "Lean",
   "stars_per_day": 0.11,
-  "age_days": 19,
-  "topics": [
-   "formal-verification",
-   "lean4",
-   "proof-assistant",
-   "solana"
-  ]
+  "age_days": 18,
+  "topics": []
  },
  {
   "full_name": "vardekxyz/solwhy",
@@ -898,6 +903,22 @@
    "debugging",
    "developer-tools",
    "rust",
+   "solana"
+  ]
+ },
+ {
+  "full_name": "Lean-Client/lean-proofs",
+  "url": "https://github.com/Lean-Client/lean-proofs",
+  "description": "Explore what Solana program proofs cover, compare builds and learn how proof bounties are checked.",
+  "stars": 2,
+  "created": "2026-12-08T06:17:28Z",
+  "language": "Lean",
+  "stars_per_day": 0.1,
+  "age_days": 20,
+  "topics": [
+   "formal-verification",
+   "lean4",
+   "proof-assistant",
    "solana"
   ]
  },
@@ -940,7 +961,7 @@
   "created": "2026-11-23T22:59:02Z",
   "language": "TypeScript",
   "stars_per_day": 0.09,
-  "age_days": 33,
+  "age_days": 34,
   "topics": [
    "ai-agents",
    "anchor",
@@ -960,7 +981,7 @@
   "created": "2026-11-19T00:46:27Z",
   "language": "JavaScript",
   "stars_per_day": 0.08,
-  "age_days": 38,
+  "age_days": 39,
   "topics": [
    "anchor",
    "audit",
@@ -989,7 +1010,7 @@
   "created": "2026-12-02T01:54:03Z",
   "language": "Python",
   "stars_per_day": 0.08,
-  "age_days": 25,
+  "age_days": 26,
   "topics": [
    "crypto-bot",
    "dca",
@@ -1093,29 +1114,13 @@
   "created": "2026-11-28T04:13:33Z",
   "language": "TypeScript",
   "stars_per_day": 0.07,
-  "age_days": 29,
+  "age_days": 30,
   "topics": [
    "anchor",
    "javascript",
    "rust",
    "supabase",
    "typescript"
-  ]
- },
- {
-  "full_name": "won-topiaa/everytick",
-  "url": "https://github.com/won-topiaa/everytick",
-  "description": "A Solana trading workspace to discover, research, and trade on-chain assets.",
-  "stars": 1,
-  "created": "2026-12-09T06:35:50Z",
-  "language": "TypeScript",
-  "stars_per_day": 0.06,
-  "age_days": 18,
-  "topics": [
-   "defi",
-   "onchain-trading",
-   "solana",
-   "trading-terminal"
   ]
  },
  {
@@ -1126,7 +1131,7 @@
   "created": "2026-12-11T06:29:25Z",
   "language": "TypeScript",
   "stars_per_day": 0.06,
-  "age_days": 16,
+  "age_days": 17,
   "topics": []
  },
  {
@@ -1137,8 +1142,24 @@
   "created": "2026-10-29T00:30:02Z",
   "language": "Rust",
   "stars_per_day": 0.05,
-  "age_days": 59,
+  "age_days": 60,
   "topics": []
+ },
+ {
+  "full_name": "won-topiaa/everytick",
+  "url": "https://github.com/won-topiaa/everytick",
+  "description": "A Solana trading workspace to discover, research, and trade on-chain assets.",
+  "stars": 1,
+  "created": "2026-12-09T06:35:50Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.05,
+  "age_days": 19,
+  "topics": [
+   "defi",
+   "onchain-trading",
+   "solana",
+   "trading-terminal"
+  ]
  },
  {
   "full_name": "NeuronNetwork-AI/neuron-network",
@@ -1188,7 +1209,7 @@
   "created": "2026-11-18T01:21:29Z",
   "language": "Rust",
   "stars_per_day": 0.05,
-  "age_days": 39,
+  "age_days": 40,
   "topics": [
    "anchor",
    "mollusk-svm",
@@ -1246,7 +1267,7 @@
   "created": "2026-11-11T22:44:42Z",
   "language": null,
   "stars_per_day": 0.04,
-  "age_days": 45,
+  "age_days": 46,
   "topics": [
    "anchor",
    "course",
@@ -1359,7 +1380,7 @@
   "created": "2026-12-04T03:37:25Z",
   "language": "Go",
   "stars_per_day": 0.04,
-  "age_days": 23,
+  "age_days": 24,
   "topics": [
    "crypto",
    "defi",
@@ -1379,7 +1400,7 @@
   "created": "2026-12-03T01:36:59Z",
   "language": "JavaScript",
   "stars_per_day": 0.04,
-  "age_days": 24,
+  "age_days": 25,
   "topics": [
    "crypto",
    "defi",
@@ -1389,34 +1410,6 @@
    "nodejs",
    "npm",
    "solana"
-  ]
- },
- {
-  "full_name": "fixtheonchain/fix-solana",
-  "url": "https://github.com/fixtheonchain/fix-solana",
-  "description": "The Solana program behind fix. ",
-  "stars": 2,
-  "created": "2026-10-28T21:09:18Z",
-  "language": "Rust",
-  "stars_per_day": 0.03,
-  "age_days": 60,
-  "topics": []
- },
- {
-  "full_name": "keldxd/upgrade-rehearsal",
-  "url": "https://github.com/keldxd/upgrade-rehearsal",
-  "description": "Replay real mainnet transactions against old and new versions of a Solana program before upgrading",
-  "stars": 2,
-  "created": "2026-10-28T07:14:57Z",
-  "language": "Rust",
-  "stars_per_day": 0.03,
-  "age_days": 60,
-  "topics": [
-   "litesvm",
-   "security",
-   "smart-contracts",
-   "solana",
-   "testing"
   ]
  },
  {
@@ -1488,7 +1481,7 @@
   "created": "2026-11-25T00:57:37Z",
   "language": null,
   "stars_per_day": 0.03,
-  "age_days": 32,
+  "age_days": 33,
   "topics": [
    "defi",
    "kamino",
@@ -1503,7 +1496,7 @@
   "created": "2026-11-26T23:44:15Z",
   "language": "Rust",
   "stars_per_day": 0.03,
-  "age_days": 30,
+  "age_days": 31,
   "topics": [
    "ai-agents",
    "defi",
@@ -1513,6 +1506,26 @@
    "perpetuals",
    "risk-management",
    "rust"
+  ]
+ },
+ {
+  "full_name": "letox4/aegis-solana",
+  "url": "https://github.com/letox4/aegis-solana",
+  "description": "Zero-Trust Solana Bug Bounty Vaults (Anchor v3 + Anti-Poaching Arbitration), 3-Mode x402 V2 Security Audit Suite & LI.FI Cross-Chain Router",
+  "stars": 1,
+  "created": "2026-11-27T16:05:32Z",
+  "language": "TypeScript",
+  "stars_per_day": 0.03,
+  "age_days": 30,
+  "topics": [
+   "anchor",
+   "bug-bounty",
+   "dev3pack",
+   "ed25519",
+   "lifi",
+   "security",
+   "solana",
+   "static-analysis"
   ]
  },
  {
@@ -1551,7 +1564,7 @@
   "created": "2026-11-11T02:43:49Z",
   "language": "Rust",
   "stars_per_day": 0.02,
-  "age_days": 46,
+  "age_days": 47,
   "topics": [
    "ai-security",
    "anchor",

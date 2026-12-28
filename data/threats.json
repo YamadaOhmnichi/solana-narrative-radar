@@ -6,8 +6,8 @@
   "stars": 137,
   "created": "2026-12-03T07:57:07Z",
   "language": "TypeScript",
-  "stars_per_day": 5.71,
-  "age_days": 24,
+  "stars_per_day": 5.48,
+  "age_days": 25,
   "topics": [],
   "flag": "brand-impersonation"
  },
@@ -18,8 +18,8 @@
   "stars": 1,
   "created": "2026-12-25T17:57:24Z",
   "language": "Rust",
-  "stars_per_day": 0.5,
-  "age_days": 2,
+  "stars_per_day": 0.33,
+  "age_days": 3,
   "topics": [
    "anchor",
    "memecoin",
@@ -37,7 +37,7 @@
   "created": "2026-12-01T19:21:25Z",
   "language": "Rust",
   "stars_per_day": 0.19,
-  "age_days": 26,
+  "age_days": 27,
   "topics": [],
   "flag": "brand-impersonation"
  },
@@ -70,7 +70,7 @@
   "created": "2026-12-09T20:42:47Z",
   "language": "Rust",
   "stars_per_day": 0.11,
-  "age_days": 18,
+  "age_days": 19,
   "topics": [],
   "flag": "brand-impersonation"
  }

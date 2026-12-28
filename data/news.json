@@ -63,6 +63,46 @@
  ],
  "decrypt": [
   {
+   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+   "pub": "Mon, 28 Dec 2026 22:12:01 +0000",
+   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption"
+  },
+  {
+   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+   "pub": "Mon, 28 Dec 2026 20:29:52 +0000",
+   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules"
+  },
+  {
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "pub": "Mon, 28 Dec 2026 18:56:30 +0000",
+   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+  },
+  {
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "pub": "Mon, 28 Dec 2026 17:50:47 +0000",
+   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
+  },
+  {
+   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+   "pub": "Mon, 28 Dec 2026 16:58:01 +0000",
+   "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
+  },
+  {
+   "title": "Michael Saylor\u2019s Strategy Raises $300 Million, Buys Zero Bitcoin",
+   "pub": "Mon, 28 Dec 2026 16:22:15 +0000",
+   "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin"
+  },
+  {
+   "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+   "pub": "Mon, 28 Dec 2026 15:01:03 +0000",
+   "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand"
+  },
+  {
+   "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+   "pub": "Mon, 28 Dec 2026 12:01:03 +0000",
+   "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks"
+  },
+  {
    "title": "The Year in Gaming 2026: AI Changes the Game",
    "pub": "Sun, 27 Dec 2026 18:01:03 +0000",
    "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game"
@@ -81,49 +121,19 @@
    "title": "Every AI Tool You Need in 2027",
    "pub": "Sat, 26 Dec 2026 15:01:03 +0000",
    "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027"
-  },
-  {
-   "title": "The 10 Most-Hyped Crypto Projects of 2026",
-   "pub": "Fri, 25 Dec 2026 18:01:02 +0000",
-   "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
-  },
-  {
-   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-   "pub": "Fri, 25 Dec 2026 16:01:04 +0000",
-   "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
-  },
-  {
-   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
-   "pub": "Fri, 25 Dec 2026 14:01:03 +0000",
-   "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp"
-  },
-  {
-   "title": "The Best AI Large Language Models of 2026",
-   "pub": "Thu, 24 Dec 2026 18:01:03 +0000",
-   "link": "https://decrypt.co/385403/best-ai-large-language-models-2026"
-  },
-  {
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "pub": "Thu, 24 Dec 2026 16:01:02 +0000",
-   "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026"
-  },
-  {
-   "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-   "pub": "Thu, 24 Dec 2026 14:01:03 +0000",
-   "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
-  },
-  {
-   "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-   "pub": "Wed, 23 Dec 2026 21:01:03 +0000",
-   "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats"
-  },
-  {
-   "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-   "pub": "Wed, 23 Dec 2026 20:01:02 +0000",
-   "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "pub": "Mon, 28 Dec 2026 21:59:07 +0000",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "pub": "Mon, 28 Dec 2026 20:56:12 +0000",
+   "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
    "pub": "Mon, 28 Dec 2026 04:50:19 +0000",
@@ -173,16 +183,6 @@
    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
    "pub": "Thu, 17 Dec 2026 20:05:06 +0000",
    "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-   "pub": "Thu, 17 Dec 2026 13:00:00 +0000",
-   "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
-   "pub": "Thu, 17 Dec 2026 00:44:15 +0000",
-   "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

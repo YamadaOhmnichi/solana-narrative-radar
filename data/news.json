@@ -125,6 +125,11 @@
  ],
  "cryptonews": [
   {
+   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "pub": "Tue, 29 Dec 2026 00:20:45 +0000",
+   "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
    "title": "Here\u2019s what happened in crypto today",
    "pub": "Mon, 28 Dec 2026 21:59:07 +0000",
    "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
@@ -178,11 +183,6 @@
    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
    "pub": "Thu, 17 Dec 2026 21:44:08 +0000",
    "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-   "pub": "Thu, 17 Dec 2026 20:05:06 +0000",
-   "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

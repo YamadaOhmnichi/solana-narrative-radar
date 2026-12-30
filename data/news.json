@@ -63,6 +63,36 @@
  ],
  "decrypt": [
   {
+   "title": "Meta\u2019s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "pub": "Wed, 30 Dec 2026 20:56:52 +0000",
+   "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
+  },
+  {
+   "title": "An Anonymous GitHub User May Have Solved One of Math\u2019s Biggest Problems With Claude",
+   "pub": "Wed, 30 Dec 2026 18:46:04 +0000",
+   "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude"
+  },
+  {
+   "title": "SpaceX Stock Sinks After Musk\u2019s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "pub": "Wed, 30 Dec 2026 17:46:32 +0000",
+   "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+  },
+  {
+   "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+   "pub": "Wed, 30 Dec 2026 17:01:02 +0000",
+   "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs"
+  },
+  {
+   "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+   "pub": "Wed, 30 Dec 2026 16:36:58 +0000",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+  },
+  {
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "pub": "Wed, 30 Dec 2026 11:01:03 +0000",
+   "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits"
+  },
+  {
    "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
    "pub": "Tue, 29 Dec 2026 21:36:03 +0000",
    "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
@@ -91,39 +121,14 @@
    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
    "pub": "Tue, 29 Dec 2026 17:30:20 +0000",
    "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too"
-  },
-  {
-   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-   "pub": "Tue, 29 Dec 2026 16:34:37 +0000",
-   "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends"
-  },
-  {
-   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-   "pub": "Tue, 29 Dec 2026 12:01:46 +0000",
-   "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change"
-  },
-  {
-   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
-   "pub": "Tue, 29 Dec 2026 12:01:04 +0000",
-   "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups"
-  },
-  {
-   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-   "pub": "Mon, 28 Dec 2026 22:12:01 +0000",
-   "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption"
-  },
-  {
-   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-   "pub": "Mon, 28 Dec 2026 20:29:52 +0000",
-   "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules"
-  },
-  {
-   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-   "pub": "Mon, 28 Dec 2026 18:56:30 +0000",
-   "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "pub": "Wed, 30 Dec 2026 11:00:00 +0000",
+   "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Solana lender Save to shut down after exploit, citing AI security risks",
    "pub": "Tue, 29 Dec 2026 21:59:45 +0000",
@@ -178,11 +183,6 @@
    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
    "pub": "Thu, 24 Dec 2026 17:31:54 +0000",
    "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-   "pub": "Thu, 24 Dec 2026 01:28:26 +0000",
-   "link": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

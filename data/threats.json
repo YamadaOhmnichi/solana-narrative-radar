@@ -49,7 +49,7 @@
   "created": "2026-12-12T23:24:52Z",
   "language": "Rust",
   "stars_per_day": 0.12,
-  "age_days": 16,
+  "age_days": 17,
   "topics": [
    "aggregator",
    "amm",
@@ -69,8 +69,8 @@
   "stars": 2,
   "created": "2026-12-09T20:42:47Z",
   "language": "Rust",
-  "stars_per_day": 0.11,
-  "age_days": 19,
+  "stars_per_day": 0.1,
+  "age_days": 20,
   "topics": [],
   "flag": "brand-impersonation"
  }

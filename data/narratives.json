@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T23:19:53+00:00",
+ "generated_at": "2026-12-31T06:24:47+00:00",
  "narratives": [
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 239.1,
+   "score": 238.5,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 49,
-    "github_top_velocity": 239.11,
+    "github_top_velocity": 238.49,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -16,12 +16,12 @@
    "member_repos": [
     {
      "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 72.12,
+     "stars_per_day": 73.25,
      "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
     },
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 72.0,
+     "stars_per_day": 72.62,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
@@ -36,18 +36,18 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.0,
+     "stars_per_day": 11.26,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 136.0,
+   "score": 136.7,
    "confidence": "High",
    "evidence": {
     "github_repos": 21,
-    "github_top_velocity": 96.0,
+    "github_top_velocity": 96.73,
     "headline_hits": 5,
     "sample_headlines": [
      "Solana lender Save to shut down after exploit, citing AI security risks",
@@ -60,17 +60,17 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 72.0,
+     "stars_per_day": 72.62,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.0,
+     "stars_per_day": 11.26,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.0,
+     "stars_per_day": 4.85,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -87,11 +87,11 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 129.1,
+   "score": 128.4,
    "confidence": "High",
    "evidence": {
-    "github_repos": 14,
-    "github_top_velocity": 33.05,
+    "github_repos": 13,
+    "github_top_velocity": 32.43,
     "headline_hits": 12,
     "sample_headlines": [
      "Coinbase confirms $87.5M loss from Christmas Day exploit",
@@ -109,7 +109,7 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.0,
+     "stars_per_day": 4.85,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -123,19 +123,19 @@
      "url": "https://github.com/blixtrade/pump-fun-mcp"
     },
     {
-     "full_name": "fwmu/rat-sdk",
-     "stars_per_day": 0.5,
-     "url": "https://github.com/fwmu/rat-sdk"
+     "full_name": "GuiBibeau/artex-program",
+     "stars_per_day": 0.23,
+     "url": "https://github.com/GuiBibeau/artex-program"
     }
    ]
   },
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 124.7,
+   "score": 120.2,
    "confidence": "High",
    "evidence": {
     "github_repos": 56,
-    "github_top_velocity": 100.68,
+    "github_top_velocity": 96.16,
     "headline_hits": 3,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -153,38 +153,38 @@
     },
     {
      "full_name": "Solizardking/Crust",
-     "stars_per_day": 17.4,
+     "stars_per_day": 15.73,
      "url": "https://github.com/Solizardking/Crust"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.0,
+     "stars_per_day": 11.26,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
-     "full_name": "tangentmathematics/tangent",
-     "stars_per_day": 7.0,
-     "url": "https://github.com/tangentmathematics/tangent"
+     "full_name": "akshaykdm40-debug/solana-sniper-bot",
+     "stars_per_day": 5.29,
+     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
-     "full_name": "SrMessiSOL/rootbit",
-     "stars_per_day": 5.3,
-     "url": "https://github.com/SrMessiSOL/rootbit"
+     "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
+     "stars_per_day": 5.15,
+     "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 92.3,
+   "score": 90.1,
    "confidence": "High",
    "evidence": {
     "github_repos": 14,
-    "github_top_velocity": 51.9,
+    "github_top_velocity": 49.32,
     "headline_hits": 1,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
     ],
-    "market_avg_7d_pct": 16.22,
+    "market_avg_7d_pct": 16.37,
     "sources_confirming": 2
    },
    "member_repos": [
@@ -192,11 +192,6 @@
      "full_name": "ur4ix/SolOS",
      "stars_per_day": 24.58,
      "url": "https://github.com/ur4ix/SolOS"
-    },
-    {
-     "full_name": "tangentmathematics/tangent",
-     "stars_per_day": 7.0,
-     "url": "https://github.com/tangentmathematics/tangent"
     },
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
@@ -210,18 +205,23 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 5.0,
+     "stars_per_day": 4.85,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
+    },
+    {
+     "full_name": "tangentmathematics/tangent",
+     "stars_per_day": 4.67,
+     "url": "https://github.com/tangentmathematics/tangent"
     }
    ]
   },
   {
    "narrative": "Wallets & UX",
-   "score": 16.5,
+   "score": 16.7,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 17,
-    "github_top_velocity": 8.51,
+    "github_top_velocity": 8.72,
     "headline_hits": 1,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition"
@@ -242,7 +242,7 @@
     },
     {
      "full_name": "Gakmots/Meridia-Wallet",
-     "stars_per_day": 1.03,
+     "stars_per_day": 1.12,
      "url": "https://github.com/Gakmots/Meridia-Wallet"
     },
     {

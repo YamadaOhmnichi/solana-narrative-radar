@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T19:52:10+00:00",
+ "generated_at": "2027-01-01T06:57:16+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 266.1,
+   "score": 267.1,
    "confidence": "High",
    "evidence": {
-    "github_repos": 56,
-    "github_top_velocity": 242.11,
+    "github_repos": 54,
+    "github_top_velocity": 243.15,
     "headline_hits": 3,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -30,28 +30,28 @@
     },
     {
      "full_name": "Solizardking/Crust",
-     "stars_per_day": 15.91,
+     "stars_per_day": 14.75,
      "url": "https://github.com/Solizardking/Crust"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.1,
+     "stars_per_day": 11.3,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
-     "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 5.29,
-     "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
+     "full_name": "wishsnaildevastate/solana-anchor-guides",
+     "stars_per_day": 6.0,
+     "url": "https://github.com/wishsnaildevastate/solana-anchor-guides"
     }
    ]
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 236.8,
+   "score": 232.4,
    "confidence": "Medium",
    "evidence": {
-    "github_repos": 49,
-    "github_top_velocity": 236.83,
+    "github_repos": 47,
+    "github_top_velocity": 232.43,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -59,14 +59,14 @@
    },
    "member_repos": [
     {
-     "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 73.25,
-     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
+     "full_name": "nabilfoster1/anchor-browser",
+     "stars_per_day": 68.56,
+     "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
-     "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 72.62,
-     "url": "https://github.com/nabilfoster1/anchor-browser"
+     "full_name": "Felipeellis/gforce-m-tron-pro",
+     "stars_per_day": 68.33,
+     "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
     },
     {
      "full_name": "Wangdev0/ebti",
@@ -75,23 +75,23 @@
     },
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 24.58,
+     "stars_per_day": 22.69,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.1,
+     "stars_per_day": 11.3,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 144.4,
+   "score": 151.9,
    "confidence": "High",
    "evidence": {
-    "github_repos": 21,
-    "github_top_velocity": 96.41,
+    "github_repos": 24,
+    "github_top_velocity": 103.94,
     "headline_hits": 6,
     "sample_headlines": [
      "Solana lender Save to shut down after exploit, citing AI security risks",
@@ -104,38 +104,38 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 72.62,
+     "stars_per_day": 68.56,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.1,
+     "stars_per_day": 11.3,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
+     "full_name": "wishsnaildevastate/solana-anchor-guides",
+     "stars_per_day": 6.0,
+     "url": "https://github.com/wishsnaildevastate/solana-anchor-guides"
+    },
+    {
+     "full_name": "MajestyWidowBeam/solana-spl-anchor-kit",
+     "stars_per_day": 6.0,
+     "url": "https://github.com/MajestyWidowBeam/solana-spl-anchor-kit"
+    },
+    {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 4.85,
+     "stars_per_day": 4.71,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
-    },
-    {
-     "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.0,
-     "url": "https://github.com/setyamickala/airdrop-agent"
-    },
-    {
-     "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 1.67,
-     "url": "https://github.com/57blocks/ai-security-audit"
     }
    ]
   },
   {
    "narrative": "Security & Threats",
-   "score": 120.4,
+   "score": 119.3,
    "confidence": "High",
    "evidence": {
     "github_repos": 13,
-    "github_top_velocity": 32.38,
+    "github_top_velocity": 31.29,
     "headline_hits": 11,
     "sample_headlines": [
      "Coinbase confirms $87.5M loss from Christmas Day exploit",
@@ -148,12 +148,12 @@
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 24.58,
+     "stars_per_day": 22.69,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 4.85,
+     "stars_per_day": 4.71,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
@@ -162,40 +162,40 @@
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
-     "full_name": "blixtrade/pump-fun-mcp",
-     "stars_per_day": 0.74,
-     "url": "https://github.com/blixtrade/pump-fun-mcp"
+     "full_name": "EmblemDestroyerSpark/solana-rust-anchor-audits",
+     "stars_per_day": 1.0,
+     "url": "https://github.com/EmblemDestroyerSpark/solana-rust-anchor-audits"
     },
     {
-     "full_name": "GuiBibeau/artex-program",
-     "stars_per_day": 0.22,
-     "url": "https://github.com/GuiBibeau/artex-program"
+     "full_name": "blixtrade/pump-fun-mcp",
+     "stars_per_day": 0.72,
+     "url": "https://github.com/blixtrade/pump-fun-mcp"
     }
    ]
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 71.2,
+   "score": 65.2,
    "confidence": "High",
    "evidence": {
-    "github_repos": 14,
-    "github_top_velocity": 49.1,
+    "github_repos": 13,
+    "github_top_velocity": 45.58,
     "headline_hits": 1,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
     ],
-    "market_avg_7d_pct": 7.04,
+    "market_avg_7d_pct": 5.8,
     "sources_confirming": 2
    },
    "member_repos": [
     {
      "full_name": "ur4ix/SolOS",
-     "stars_per_day": 24.58,
+     "stars_per_day": 22.69,
      "url": "https://github.com/ur4ix/SolOS"
     },
     {
      "full_name": "akshaykdm40-debug/solana-sniper-bot",
-     "stars_per_day": 5.29,
+     "stars_per_day": 5.05,
      "url": "https://github.com/akshaykdm40-debug/solana-sniper-bot"
     },
     {
@@ -205,12 +205,12 @@
     },
     {
      "full_name": "samrasmail681-sys/solana-pump-fun-sniper-bot",
-     "stars_per_day": 4.85,
+     "stars_per_day": 4.71,
      "url": "https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot"
     },
     {
      "full_name": "tangentmathematics/tangent",
-     "stars_per_day": 4.67,
+     "stars_per_day": 3.5,
      "url": "https://github.com/tangentmathematics/tangent"
     }
    ]
@@ -220,7 +220,7 @@
    "score": 24.5,
    "confidence": "High",
    "evidence": {
-    "github_repos": 17,
+    "github_repos": 15,
     "github_top_velocity": 8.49,
     "headline_hits": 2,
     "sample_headlines": [
@@ -233,7 +233,7 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.0,
+     "stars_per_day": 3.02,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -243,7 +243,7 @@
     },
     {
      "full_name": "Gakmots/Meridia-Wallet",
-     "stars_per_day": 1.09,
+     "stars_per_day": 1.17,
      "url": "https://github.com/Gakmots/Meridia-Wallet"
     },
     {
@@ -253,7 +253,7 @@
     },
     {
      "full_name": "blixtrade/pump-fun-mcp",
-     "stars_per_day": 0.74,
+     "stars_per_day": 0.72,
      "url": "https://github.com/blixtrade/pump-fun-mcp"
     }
    ]
@@ -296,8 +296,8 @@
    "score": 10.8,
    "confidence": "Low",
    "evidence": {
-    "github_repos": 8,
-    "github_top_velocity": 2.85,
+    "github_repos": 7,
+    "github_top_velocity": 2.8,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -322,14 +322,14 @@
      "url": "https://github.com/Mizd1r/runefi"
     },
     {
-     "full_name": "rishi-golla/pluribus",
-     "stars_per_day": 0.07,
-     "url": "https://github.com/rishi-golla/pluribus"
-    },
-    {
      "full_name": "0xjimmy/nanofetch",
      "stars_per_day": 0.07,
      "url": "https://github.com/0xjimmy/nanofetch"
+    },
+    {
+     "full_name": "rishi-golla/pluribus",
+     "stars_per_day": 0.06,
+     "url": "https://github.com/rishi-golla/pluribus"
     }
    ]
   },
@@ -339,7 +339,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 3.9,
+    "github_top_velocity": 3.91,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -348,7 +348,7 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.0,
+     "stars_per_day": 3.02,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
@@ -368,7 +368,7 @@
     },
     {
      "full_name": "startgameauthor/contingency",
-     "stars_per_day": 0.05,
+     "stars_per_day": 0.04,
      "url": "https://github.com/startgameauthor/contingency"
     }
    ]

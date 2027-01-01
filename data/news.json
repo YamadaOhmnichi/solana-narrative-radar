@@ -63,6 +63,21 @@
  ],
  "decrypt": [
   {
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "pub": "Fri, 01 Jan 2027 18:01:03 +0000",
+   "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026"
+  },
+  {
+   "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+   "pub": "Fri, 01 Jan 2027 16:01:04 +0000",
+   "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check"
+  },
+  {
+   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+   "pub": "Fri, 01 Jan 2027 14:01:03 +0000",
+   "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback"
+  },
+  {
    "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
    "pub": "Thu, 31 Dec 2026 18:01:03 +0000",
    "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
@@ -106,24 +121,19 @@
    "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
    "pub": "Wed, 30 Dec 2026 11:01:03 +0000",
    "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits"
-  },
-  {
-   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-   "pub": "Tue, 29 Dec 2026 21:36:03 +0000",
-   "link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
-  },
-  {
-   "title": "FBI Investigates Hack That Stole Code From Google\u2019s Most Powerful AI Model",
-   "pub": "Tue, 29 Dec 2026 20:34:57 +0000",
-   "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
-  },
-  {
-   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-   "pub": "Tue, 29 Dec 2026 20:08:10 +0000",
-   "link": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
   }
  ],
  "cryptonews": [
+  {
+   "title": "Here\u2019s what happened in crypto today",
+   "pub": "Fri, 01 Jan 2027 13:31:03 +0000",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "pub": "Fri, 01 Jan 2027 11:43:13 +0000",
+   "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
+  },
   {
    "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
    "pub": "Thu, 31 Dec 2026 16:59:29 +0000",
@@ -173,16 +183,6 @@
    "title": "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high",
    "pub": "Mon, 28 Dec 2026 04:50:19 +0000",
    "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "pub": "Sun, 27 Dec 2026 18:00:00 +0000",
-   "link": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "title": "US crypto regulation: The year in review and what\u2019s at stake in 2027",
-   "pub": "Sat, 26 Dec 2026 18:00:00 +0000",
-   "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss_tag_defi&utm_campaign=rss_partner_inbound"
   }
  ]
 }

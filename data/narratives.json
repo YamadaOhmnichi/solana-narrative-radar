@@ -1,18 +1,17 @@
 {
- "generated_at": "2027-01-01T06:57:16+00:00",
+ "generated_at": "2027-01-01T19:53:37+00:00",
  "narratives": [
   {
    "narrative": "DeFi / Trading Infra",
-   "score": 267.1,
+   "score": 258.0,
    "confidence": "High",
    "evidence": {
-    "github_repos": 54,
-    "github_top_velocity": 243.15,
-    "headline_hits": 3,
+    "github_repos": 53,
+    "github_top_velocity": 242.04,
+    "headline_hits": 2,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-     "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets"
+     "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
     ],
     "market_avg_7d_pct": null,
     "sources_confirming": 2
@@ -25,7 +24,7 @@
     },
     {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 36.65,
+     "stars_per_day": 35.5,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
@@ -35,7 +34,7 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.3,
+     "stars_per_day": 11.48,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -47,11 +46,11 @@
   },
   {
    "narrative": "Dev Tooling & Infra",
-   "score": 232.4,
+   "score": 242.2,
    "confidence": "Medium",
    "evidence": {
     "github_repos": 47,
-    "github_top_velocity": 232.43,
+    "github_top_velocity": 242.24,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -59,18 +58,18 @@
    },
    "member_repos": [
     {
-     "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 68.56,
-     "url": "https://github.com/nabilfoster1/anchor-browser"
-    },
-    {
      "full_name": "Felipeellis/gforce-m-tron-pro",
-     "stars_per_day": 68.33,
+     "stars_per_day": 73.89,
      "url": "https://github.com/Felipeellis/gforce-m-tron-pro"
     },
     {
+     "full_name": "nabilfoster1/anchor-browser",
+     "stars_per_day": 73.78,
+     "url": "https://github.com/nabilfoster1/anchor-browser"
+    },
+    {
      "full_name": "Wangdev0/ebti",
-     "stars_per_day": 36.65,
+     "stars_per_day": 35.5,
      "url": "https://github.com/Wangdev0/ebti"
     },
     {
@@ -80,19 +79,19 @@
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.3,
+     "stars_per_day": 11.48,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     }
    ]
   },
   {
    "narrative": "AI Agents on Solana",
-   "score": 151.9,
+   "score": 149.2,
    "confidence": "High",
    "evidence": {
-    "github_repos": 24,
-    "github_top_velocity": 103.94,
-    "headline_hits": 6,
+    "github_repos": 22,
+    "github_top_velocity": 109.19,
+    "headline_hits": 5,
     "sample_headlines": [
      "Solana lender Save to shut down after exploit, citing AI security risks",
      "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
@@ -104,12 +103,12 @@
    "member_repos": [
     {
      "full_name": "nabilfoster1/anchor-browser",
-     "stars_per_day": 68.56,
+     "stars_per_day": 73.78,
      "url": "https://github.com/nabilfoster1/anchor-browser"
     },
     {
      "full_name": "blsssdsavip/ai-trading-desk",
-     "stars_per_day": 11.3,
+     "stars_per_day": 11.48,
      "url": "https://github.com/blsssdsavip/ai-trading-desk"
     },
     {
@@ -131,12 +130,12 @@
   },
   {
    "narrative": "Security & Threats",
-   "score": 119.3,
+   "score": 111.3,
    "confidence": "High",
    "evidence": {
-    "github_repos": 13,
-    "github_top_velocity": 31.29,
-    "headline_hits": 11,
+    "github_repos": 12,
+    "github_top_velocity": 31.26,
+    "headline_hits": 10,
     "sample_headlines": [
      "Coinbase confirms $87.5M loss from Christmas Day exploit",
      "Solana lender Save to shut down after exploit, citing AI security risks",
@@ -158,7 +157,7 @@
     },
     {
      "full_name": "57blocks/ai-security-audit",
-     "stars_per_day": 1.67,
+     "stars_per_day": 1.64,
      "url": "https://github.com/57blocks/ai-security-audit"
     },
     {
@@ -175,16 +174,16 @@
   },
   {
    "narrative": "Meme & Speculation",
-   "score": 65.2,
+   "score": 91.0,
    "confidence": "High",
    "evidence": {
-    "github_repos": 13,
-    "github_top_velocity": 45.58,
+    "github_repos": 14,
+    "github_top_velocity": 45.39,
     "headline_hits": 1,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec"
     ],
-    "market_avg_7d_pct": 5.8,
+    "market_avg_7d_pct": 18.82,
     "sources_confirming": 2
    },
    "member_repos": [
@@ -200,7 +199,7 @@
     },
     {
      "full_name": "mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen",
-     "stars_per_day": 5.0,
+     "stars_per_day": 4.86,
      "url": "https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen"
     },
     {
@@ -217,14 +216,15 @@
   },
   {
    "narrative": "Wallets & UX",
-   "score": 24.5,
+   "score": 32.4,
    "confidence": "High",
    "evidence": {
     "github_repos": 15,
-    "github_top_velocity": 8.49,
-    "headline_hits": 2,
+    "github_top_velocity": 8.37,
+    "headline_hits": 3,
     "sample_headlines": [
      "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+     "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
      "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents"
     ],
     "market_avg_7d_pct": null,
@@ -233,22 +233,22 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.02,
+     "stars_per_day": 2.98,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 1.57,
+     "stars_per_day": 1.53,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "Gakmots/Meridia-Wallet",
-     "stars_per_day": 1.17,
+     "stars_per_day": 1.14,
      "url": "https://github.com/Gakmots/Meridia-Wallet"
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 0.9,
+     "stars_per_day": 0.88,
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
@@ -264,7 +264,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 3,
-    "github_top_velocity": 0.28,
+    "github_top_velocity": 0.26,
     "headline_hits": 2,
     "sample_headlines": [
      "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
@@ -276,7 +276,7 @@
    "member_repos": [
     {
      "full_name": "octaquant/intentproof",
-     "stars_per_day": 0.2,
+     "stars_per_day": 0.18,
      "url": "https://github.com/octaquant/intentproof"
     },
     {
@@ -293,11 +293,11 @@
   },
   {
    "narrative": "Payments & Stablecoins",
-   "score": 10.8,
+   "score": 10.7,
    "confidence": "Low",
    "evidence": {
     "github_repos": 7,
-    "github_top_velocity": 2.8,
+    "github_top_velocity": 2.74,
     "headline_hits": 1,
     "sample_headlines": [
      "Japan\u2019s SBI, SMFG launch Solana venture for stablecoins, tokenization"
@@ -308,12 +308,12 @@
    "member_repos": [
     {
      "full_name": "arnabbhowmik07/Ghost",
-     "stars_per_day": 1.57,
+     "stars_per_day": 1.53,
      "url": "https://github.com/arnabbhowmik07/Ghost"
     },
     {
      "full_name": "escro-ai/escro.ai",
-     "stars_per_day": 0.9,
+     "stars_per_day": 0.88,
      "url": "https://github.com/escro-ai/escro.ai"
     },
     {
@@ -339,7 +339,7 @@
    "confidence": "Medium",
    "evidence": {
     "github_repos": 6,
-    "github_top_velocity": 3.91,
+    "github_top_velocity": 3.85,
     "headline_hits": 0,
     "sample_headlines": [],
     "market_avg_7d_pct": null,
@@ -348,17 +348,17 @@
    "member_repos": [
     {
      "full_name": "setyamickala/airdrop-agent",
-     "stars_per_day": 3.02,
+     "stars_per_day": 2.98,
      "url": "https://github.com/setyamickala/airdrop-agent"
     },
     {
      "full_name": "askglyph/glyph",
-     "stars_per_day": 0.53,
+     "stars_per_day": 0.52,
      "url": "https://github.com/askglyph/glyph"
     },
     {
      "full_name": "nibblescreative-afk/darkseek",
-     "stars_per_day": 0.22,
+     "stars_per_day": 0.21,
      "url": "https://github.com/nibblescreative-afk/darkseek"
     },
     {

@@ -6,8 +6,8 @@
   "stars": 71,
   "created": "2026-12-18T03:28:35Z",
   "language": null,
-  "stars_per_day": 5.07,
-  "age_days": 14,
+  "stars_per_day": 4.73,
+  "age_days": 15,
   "topics": [
    "bridge",
    "cryptocurrency",
@@ -61,32 +61,14 @@
   "flag": "brand-impersonation"
  },
  {
-  "full_name": "flunte-solana/flunte",
-  "url": "https://github.com/flunte-solana/flunte",
-  "description": "Safer memecoin launches on Solana, verifiable on-chain.",
-  "stars": 1,
-  "created": "2026-12-25T17:57:24Z",
-  "language": "Rust",
-  "stars_per_day": 0.14,
-  "age_days": 7,
-  "topics": [
-   "anchor",
-   "memecoin",
-   "meteora",
-   "rust",
-   "solana"
-  ],
-  "flag": "brand-impersonation"
- },
- {
   "full_name": "solana-dad/router",
   "url": "https://github.com/solana-dad/router",
   "description": "A Solana swap router built from protocol modules, each proved against its venue's program",
   "stars": 2,
   "created": "2026-12-12T23:24:52Z",
   "language": "Rust",
-  "stars_per_day": 0.11,
-  "age_days": 19,
+  "stars_per_day": 0.1,
+  "age_days": 20,
   "topics": [
    "aggregator",
    "amm",
@@ -107,7 +89,7 @@
   "created": "2026-12-09T20:42:47Z",
   "language": "Rust",
   "stars_per_day": 0.09,
-  "age_days": 22,
+  "age_days": 23,
   "topics": [],
   "flag": "brand-impersonation"
  }

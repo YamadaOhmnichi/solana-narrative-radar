@@ -1,6 +1,6 @@
 # Solana Narrative Radar — Fortnightly Report
 
-Generated: 2027-01-01T19:53:37+00:00  |  Methodology v0.1
+Generated: 2027-01-02T06:20:19+00:00  |  Methodology v0.1
 
 ## On-chain context (live, public RPC)
 
@@ -10,9 +10,25 @@ Generated: 2027-01-01T19:53:37+00:00  |  Methodology v0.1
 
 ## Detected Narratives (ranked)
 
-### 1. DeFi / Trading Infra  —  confidence: High  (score 258.0)
+### 1. Dev Tooling & Infra  —  confidence: Medium  (score 345.1)
 
-- GitHub repos matching: **53**  (top velocity 242.04 stars/day)
+- GitHub repos matching: **47**  (top velocity 345.05 stars/day)
+- Headline mentions (last fortnight): **0**
+- Cross-source confirmation: **1/3**
+
+  Top repos:
+  - [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) — 69.6 stars/day
+  - [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) — 69.4 stars/day
+  - [Courtofredeem/telegram-bot-miniapps](https://github.com/Courtofredeem/telegram-bot-miniapps) — 48.0 stars/day
+
+  **Build ideas:**
+  - Local-first Solana dev container: one command that ships validator, airdropped test keypair, and explorer UI (rides the 47 tooling repos at 345.05 stars/day).
+  - Program-diff explorer: show what changed between two deployed program versions (upgrade authority audit trail) — infra trusts need this as more programs go live.
+  - Free hosted RPC status page with per-method latency/limits across public providers; every new dev hits rate limits on day one.
+
+### 2. DeFi / Trading Infra  —  confidence: High  (score 294.2)
+
+- GitHub repos matching: **53**  (top velocity 278.21 stars/day)
 - Headline mentions (last fortnight): **2**
 - Cross-source confirmation: **2/3**
 
@@ -21,34 +37,18 @@ Generated: 2027-01-01T19:53:37+00:00  |  Methodology v0.1
   - S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base
 
   Top repos:
-  - [heartypicket/solana-rust-arbitrage-bot](https://github.com/heartypicket/solana-rust-arbitrage-bot) — 149.0 stars/day
-  - [Wangdev0/ebti](https://github.com/Wangdev0/ebti) — 35.5 stars/day
-  - [Solizardking/Crust](https://github.com/Solizardking/Crust) — 14.75 stars/day
+  - [heartypicket/solana-rust-arbitrage-bot](https://github.com/heartypicket/solana-rust-arbitrage-bot) — 74.5 stars/day
+  - [Courtofredeem/telegram-bot-miniapps](https://github.com/Courtofredeem/telegram-bot-miniapps) — 48.0 stars/day
+  - [UniteAssembly/solidity-defi-vault-rules](https://github.com/UniteAssembly/solidity-defi-vault-rules) — 41.0 stars/day
 
   **Build ideas:**
-  - Copy-trading guardrail bot: open-source program + bot that mirrors KOL wallets but with hard loss caps and sandwich-protection, riding the 53 trading-infrastructure repos at 242.04 stars/day.
+  - Copy-trading guardrail bot: open-source program + bot that mirrors KOL wallets but with hard loss caps and sandwich-protection, riding the 53 trading-infrastructure repos at 278.21 stars/day.
   - Perp risk dashboard: real-time liquidation-heat map over Solana perps using public RPC; headlines show perp/DeFi coverage (2 hits) while retail seeks clearer risk tooling.
   - Intent-based DEX aggregator SDK with MEV-protection defaults — the aggregator lane is crowded but the intent/MEV-protection angle is under-served based on repo descriptions sampled.
 
-### 2. Dev Tooling & Infra  —  confidence: Medium  (score 242.2)
+### 3. AI Agents on Solana  —  confidence: High  (score 264.5)
 
-- GitHub repos matching: **47**  (top velocity 242.24 stars/day)
-- Headline mentions (last fortnight): **0**
-- Cross-source confirmation: **1/3**
-
-  Top repos:
-  - [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) — 73.89 stars/day
-  - [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) — 73.78 stars/day
-  - [Wangdev0/ebti](https://github.com/Wangdev0/ebti) — 35.5 stars/day
-
-  **Build ideas:**
-  - Local-first Solana dev container: one command that ships validator, airdropped test keypair, and explorer UI (rides the 47 tooling repos at 242.24 stars/day).
-  - Program-diff explorer: show what changed between two deployed program versions (upgrade authority audit trail) — infra trusts need this as more programs go live.
-  - Free hosted RPC status page with per-method latency/limits across public providers; every new dev hits rate limits on day one.
-
-### 3. AI Agents on Solana  —  confidence: High  (score 149.2)
-
-- GitHub repos matching: **22**  (top velocity 109.19 stars/day)
+- GitHub repos matching: **22**  (top velocity 224.5 stars/day)
 - Headline mentions (last fortnight): **5**
 - Cross-source confirmation: **2/3**
 
@@ -58,18 +58,18 @@ Generated: 2027-01-01T19:53:37+00:00  |  Methodology v0.1
   - How AI and Quantum Fears Crashed Bitcoin in 2026
 
   Top repos:
-  - [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) — 73.78 stars/day
-  - [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) — 11.48 stars/day
-  - [wishsnaildevastate/solana-anchor-guides](https://github.com/wishsnaildevastate/solana-anchor-guides) — 6.0 stars/day
+  - [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) — 69.4 stars/day
+  - [Courtofredeem/telegram-bot-miniapps](https://github.com/Courtofredeem/telegram-bot-miniapps) — 48.0 stars/day
+  - [UniteAssembly/solidity-defi-vault-rules](https://github.com/UniteAssembly/solidity-defi-vault-rules) — 41.0 stars/day
 
   **Build ideas:**
-  - Agent-wallet runtime: a Go/Type SDK that gives every AI agent a non-custodial Solana wallet with per-action spend limits and an auditable on-chain action log (rides the 25 new agent repos at 109.19 stars/day).
+  - Agent-wallet runtime: a Go/Type SDK that gives every AI agent a non-custodial Solana wallet with per-action spend limits and an auditable on-chain action log (rides the 25 new agent repos at 224.5 stars/day).
   - Agent-to-agent escrow program: an Anchor program where two agents lock funds against a task hash and release on verifiable completion — targets the trust gap visible in nabilfoster1/anchor-browser-style automation repos.
   - Agent fee rail: x402-style HTTP 402 paywall in Rust/TS that lets any API monetize per-call for AI agents paying in USDC — stablecoin rail already has deep volume/mcap ratio on Solana.
 
-### 4. Security & Threats  —  confidence: High  (score 111.3)
+### 4. Security & Threats  —  confidence: High  (score 109.5)
 
-- GitHub repos matching: **12**  (top velocity 31.26 stars/day)
+- GitHub repos matching: **11**  (top velocity 29.48 stars/day)
 - Headline mentions (last fortnight): **10**
 - Cross-source confirmation: **2/3**
 
@@ -79,38 +79,38 @@ Generated: 2027-01-01T19:53:37+00:00  |  Methodology v0.1
   - Hylo offers 10% bounty to recover funds after $9.86M Solana exploit
 
   Top repos:
-  - [ur4ix/SolOS](https://github.com/ur4ix/SolOS) — 22.69 stars/day
-  - [samrasmail681-sys/solana-pump-fun-sniper-bot](https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot) — 4.71 stars/day
+  - [ur4ix/SolOS](https://github.com/ur4ix/SolOS) — 21.07 stars/day
+  - [samrasmail681-sys/solana-pump-fun-sniper-bot](https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot) — 4.58 stars/day
   - [57blocks/ai-security-audit](https://github.com/57blocks/ai-security-audit) — 1.64 stars/day
 
   **Build ideas:**
-  - Open drainer-signature registry: community-maintained feed of known malicious program IDs + a free API dapps/wallets can query before signing (drainer repos at 31.26 stars/day show industrial-scale scam ops).
+  - Open drainer-signature registry: community-maintained feed of known malicious program IDs + a free API dapps/wallets can query before signing (drainer repos at 29.48 stars/day show industrial-scale scam ops).
   - Pre-sign simulation widget: embeddable, self-hosted tool that runs a tx against a forked state and flags token transfers to unknown owners — targets the phishing/drainer headline cluster (10 hits).
   - Rug-pull early warning for launchpads: on-chain LP-lock + authority-change monitor with public API; pairs with the meme-launchpad narrative instead of fighting it.
 
-### 5. Meme & Speculation  —  confidence: High  (score 91.0)
+### 5. Meme & Speculation  —  confidence: High  (score 74.1)
 
-- GitHub repos matching: **14**  (top velocity 45.39 stars/day)
+- GitHub repos matching: **14**  (top velocity 42.64 stars/day)
 - Headline mentions (last fortnight): **1**
-- Market 7d avg change: **18.82%**
+- Market 7d avg change: **11.74%**
 - Cross-source confirmation: **2/3**
 
   Sample headlines:
   - ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec
 
   Top repos:
-  - [ur4ix/SolOS](https://github.com/ur4ix/SolOS) — 22.69 stars/day
-  - [akshaykdm40-debug/solana-sniper-bot](https://github.com/akshaykdm40-debug/solana-sniper-bot) — 5.05 stars/day
+  - [ur4ix/SolOS](https://github.com/ur4ix/SolOS) — 21.07 stars/day
   - [mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen](https://github.com/mudhinpc-droid/solana-memecoin-pump-fun-volume-booster-befalen) — 4.86 stars/day
+  - [akshaykdm40-debug/solana-sniper-bot](https://github.com/akshaykdm40-debug/solana-sniper-bot) — 4.83 stars/day
 
   **Build ideas:**
-  - Launchpad honesty score: index every pump.fun-style launch by LP lock, mint authority, holder concentration and dev-wallet behavior; surfaces the few credible launches (avg 7d change 18.82%).
+  - Launchpad honesty score: index every pump.fun-style launch by LP lock, mint authority, holder concentration and dev-wallet behavior; surfaces the few credible launches (avg 7d change 11.74%).
   - Anti-sniper launch template: open-source fair-launch program (no-bundle, capped per-wallet buys) that new launchpads can adopt — a counter-position to the sniper-bot repos in the dataset.
-  - Meme-velocity dashboard: tracks avg 7d change 18.82% so traders see which launches have real retention vs. pure rotation.
+  - Meme-velocity dashboard: tracks avg 7d change 11.74% so traders see which launches have real retention vs. pure rotation.
 
 ### 6. Wallets & UX  —  confidence: High  (score 32.4)
 
-- GitHub repos matching: **15**  (top velocity 8.37 stars/day)
+- GitHub repos matching: **15**  (top velocity 8.43 stars/day)
 - Headline mentions (last fortnight): **3**
 - Cross-source confirmation: **2/3**
 
@@ -122,10 +122,10 @@ Generated: 2027-01-01T19:53:37+00:00  |  Methodology v0.1
   Top repos:
   - [setyamickala/airdrop-agent](https://github.com/setyamickala/airdrop-agent) — 2.98 stars/day
   - [arnabbhowmik07/Ghost](https://github.com/arnabbhowmik07/Ghost) — 1.53 stars/day
-  - [Gakmots/Meridia-Wallet](https://github.com/Gakmots/Meridia-Wallet) — 1.14 stars/day
+  - [Gakmots/Meridia-Wallet](https://github.com/Gakmots/Meridia-Wallet) — 1.22 stars/day
 
   **Build ideas:**
-  - One-tap embedded wallet for Telegram mini-apps on Solana, targeting the wallet-UX friction visible in 15 new wallet/onboarding repos at 8.37 stars/day.
+  - One-tap embedded wallet for Telegram mini-apps on Solana, targeting the wallet-UX friction visible in 15 new wallet/onboarding repos at 8.43 stars/day.
   - Session-key wallet: a SPL program that issues 24h scoped keys (spend cap, program allowlist) so dapps never touch the main key — direct answer to onboarding drop-off that wallet repos are attacking.
   - Wallet-drain canary service: continuous simulation that alerts users when a signature request would exfiltrate tokens (security headlines: 3 this period — users clearly need guardrails).
 
@@ -151,7 +151,7 @@ Generated: 2027-01-01T19:53:37+00:00  |  Methodology v0.1
 
 ### 8. Payments & Stablecoins  —  confidence: Low  (score 10.7)
 
-- GitHub repos matching: **7**  (top velocity 2.74 stars/day)
+- GitHub repos matching: **7**  (top velocity 2.73 stars/day)
 - Headline mentions (last fortnight): **1**
 - Cross-source confirmation: **0/3**
 
